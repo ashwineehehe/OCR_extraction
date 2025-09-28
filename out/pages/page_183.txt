@@ -1,0 +1,23 @@
+176        Computer Science : Grade 10function. 
+ Function returns a value whereas Sub-procedure does not return  any value.
+ Function is used to perform only one calculation. Sub-procedur e can be defined 
+for multiple tasks.
+Glossary 
+Modular Programming : Process of writing program in multiple mo dules
+Main Module  : The main part of the program inside which severa l sub-
+modules are created
+Sub-Program : A group of statements written in a separate modul e to 
+perform one or more tasks
+Formal Parameter  : Parameter used while declaring and defining  sub-program 
+or user-defined functions 
+Actual Parameter  : Parameter used while calling sub-procedure or user-
+defined function 
+Local Variable : The variable which is recognized only inside t he module 
+where it is declared 
+Global Variable : The variable which can be accessed from all t he modules
+Exercise
+1. Answer the following questions.
+a) What is Modular Programming? 
+b) What is Procedure? Mention its types. c) Write the difference between sub-procedure and function-proc edure.
+d) Define main-module. e) Differentiate between local and global variable. f) Write anyone QBASIC program to show the difference between c all by 
+reference and call by value.

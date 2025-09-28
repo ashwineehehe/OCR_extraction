@@ -1,0 +1,13 @@
+Computer Science : Grade 10     63 i. encryption program ii. surge protector
+ iii. firewall  iv. UPSd. The system can be damaged by ……………………. i. Faulty wiring  ii. Bad command iii. Illegal password iv. Antivirus software
+5. State whether the statements are 'True' or 'False'.
+a) A threat is anything that can cause harm.b) Power protection devices protect computer software. c) Insurance is one of the computer security measures. d) UPS is a device that maintains a constant voltage level. e) Air conditioning unit is a device that monitors and maintain s the temperature.
+f) We can use a backup copy of our data to restore lost files t o our PC.
+g) Password policy is very important for software security. h) The greatest threat to software is a computer virus.i) A firewall’s main purpose is to prohibit unauthorized access  to our computer 
+via the Internet.
+Project Work
+1. Prepare a presentation on the topic “Some Measures to Protec t from Threats" and 
+present in your class.
+2. Explain "Security mechanisms" in a sheet of chart paper with  figures.
+3. Prepare a presentation file on a topic “Different types of M alware” and present 
+in your class.

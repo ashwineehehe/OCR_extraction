@@ -1,0 +1,17 @@
+2         Computer Science : Grade 10a. Simplex Mode
+Simplex mode is the transmission of data and information that t akes place in only one 
+direction.
+It is a unidirectional mode of data transmission.Radio, newspaper, television broadcasting, books etc. are examp les of simplex mode.
+Simplex Transmission Mode
+b. Duplex Mode
+Duplex is mode of data transmission in which data and informati on flow in both 
+directions. It is bi-directional mode of data transmission. The  two types of duplex 
+modes are:
+i. Half Duplex 
+Half-duplex is the mode of data and information that flows in b oth directions but only 
+one direction at a time. W alky-talky and wireless handset are e xamples of half-duplex 
+mode.
+Half Duplex Transmission Mode
+ii. Full Duplex 
+In full duplex mode, data and information flow in both directio n simultaneously on 
+the transmission path. Mobile and landline phones are examples of full duplex mode.

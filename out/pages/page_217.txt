@@ -1,0 +1,27 @@
+210        Computer Science : Grade 10Payroll Programme
+Read Gross Pay
+Income Tax Provident FundDeduction Write
+LoanModules  A Modules  B
+Sub-Modules  C1Sub-Modules  C2Sub-Modules  C3Modules  C Modules  D
+Top-Down Hierarchical Model
+In the above example, the main program is “Payroll” which is br oken down into several 
+modules and sub-modules.   
+b) Single–Entry, Single–Exit Concept 
+One of the main features of structured programming is that its modules have only one 
+entry and exit points. It does not support Go To statement. Thi s feature makes easier to 
+understand the flow of control of the program. 
+Single-Entry, Single-Exit concept can be achieved from the thre e fundamental Control 
+Structure: 
+i) Sequence Structure
+ii) Selection (Branching) Structure iii) Loop (Iterations) Structure
+Action 1
+Action 2
+Action 3
+ExitEntry
+Sequence
+SelectionAction 1 Action 2
+ExitTrue FalseEntry
+LoopAction 1
+ExitTrue
+FalseLoop
+Condition

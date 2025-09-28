@@ -1,0 +1,11 @@
+Computer Science : Grade 10     233if statement 
+if statement is used to test one or more condition and execute statement(s) if the given 
+condition is True. 
+Syntax:
+if (condition)
+{statements………………… }
+If the condition mentioned in the syntax is True, then the stat ements written inside the 
+parenthesis {   } will be executed. 
+Example:
+#include <stdio.h>#include <conio.h>void main(){ int a; printf ("Type your marks "); scanf ("%d",&a); if(a>=40) {  printf ("You are Pass");  printf ("\nCongratulations!!!"); } getch();}
+Output:

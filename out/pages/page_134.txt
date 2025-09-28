@@ -1,0 +1,16 @@
+Computer Science : Grade 10     127Step 2: Right-Click on the column heading of a field which you want to sort. A 
+pop-up menu will appear.
+Step 3: Click on Sort A to Z option.The data will be sorted in alphabetical order.
+After Sorting Before Sorting
+Field with Memo, Hyperlink and OLE Objects data types cannot be  sorted. After the 
+sorting process, you need to save the table to keep changes.
+Summary
+ There are two views of Table: Design View and Datasheet View.
+ Using the datasheet view, you can add, modify, search or delet e records. 
+ You can hide/column and freeze/unfreeze required column(s) of a table.
+ The process of arranging all the records in a table either asc ending or descending 
+order based on field or fields is known as sorting.
+Exercise
+1. Answer the following questions.
+a) Define datasheet with examples.
+b) Which view is used to modify a table in MS-Access?c) Mention the process to add records in a datasheet.d) Define freezing and unfreezing the column. How is it done?e) Explain data sorting. List any two advantages of using it.

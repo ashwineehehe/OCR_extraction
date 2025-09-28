@@ -1,0 +1,17 @@
+Computer Science : Grade 10     161Call by Reference and Call by Value
+Call by Reference
+Call by reference is a method of calling a procedure in which t he reference (address) 
+of parameters are passed to the calling procedure module instea d of actual value. By 
+default, the parameters are passed using call by reference meth od.
+Example:
+DECLARE SUB test (p, q)
+CLSp = 10q = 5CALL test (p, q)PRINT p, qEND=====================SUB test (a, b)a = a + 5b = b + 5END SUB
+Output: 
+15 10
+In the above program, while calling the sub-program test, the parameter p and q are 
+passed to the sub procedure test using call by reference method. In the sub module, 
+reference/address of p and q are passed to sub module and stored in the local variable 
+a and b respectively. When the value of 'a' is increased by 5, the change occurs in the 
+variable 'p' of main module. In the same way, the value of ‘q’ of main module is also 
+increased by 5.
+So, the values of 'p and q'  are increased by 5 and the output is 15 10 .

@@ -1,0 +1,22 @@
+Computer Science : Grade 10     231List of Relational Operators in C
+If A=5 and B=10,
+Operator Description Example Result
+== Equal to A==B 0
+> Greater than A>B 0< Less than A<B 1!= Not equal to A!=B 1>= Greater than or equal to A>=B 0<= Less than or equal to A<=B 1
+Control structures in C
+C is a structured programming language. Control structures form  the basic entities of a 
+“structured programming language“. C supports three types of ba sic control structures, 
+which are used to alter the flow of execution of the program.  
+a) Sequence structure (straight line paths)
+b) Selection structure (one or many branches)c) Loop structure (repetition of a set of activities)
+a) Sequential Structure
+In sequential structure, the statements are executed 
+one after another sequentially from top to bottom without changing the flow of program. 
+b) Selection Structure
+It is also called branching structure. In this structure, the c ontrol of the program is 
+transferred from one part of the program to another on the basi s of specified condition 
+or without condition.Statement 1
+Statement 2
+Statement 3
+Flowchart of a
+sequential structured program

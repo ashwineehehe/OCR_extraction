@@ -1,0 +1,13 @@
+Computer Science : Grade 10     175Example #7
+REM To calculate area and volume of a room                                                                                                            
+DECLARE FUNCTION area (l, b)DECLARE FUNCTION vol (l, b, h)CLS INPUT "Type length of a room "; l INPUT "Type breadth of a room "; b INPUT "Type height of a room "; h PRINT "Area = "; area(l, b) PRINT "V olume = "; vol(l, b, h)END===============FUNCTION area (l, b) area = l * bEND FUNCTION===============FUNCTION vol (l, b, h) vol = l * b * hEND FUNCTION
+Summary
+ The process of writing a program in more than one module is ca lled modular 
+programming. 
+ We can handle modular programming in QBASIC in two ways: Sub-p rograms 
+and User-Defined Function.
+ SUB ---- END SUB statement is used to define a sub-procedure a nd CALL 
+statement is used to use sub-procedure in main module.
+ FUNCTION ---- END FUNCTION statement is used to define a user- defined Note
+A function can return only 
+one value. Therefore, two functions area and volume are created to calculate area and volume separately.

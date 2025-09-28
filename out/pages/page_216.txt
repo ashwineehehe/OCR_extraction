@@ -1,0 +1,24 @@
+Computer Science : Grade 10     2094.1 Introduction 
+Computer cannot do anything by itself. It requires proper instr uctions to do any sort 
+of tasks. A set of these instructions is called a program. A pr ogram is created to solve 
+a particular task and a group of these programs is called softw are. We have already 
+known that there are different types of programming language to  write programs such 
+as High-Level Language, Assembly Language and Low Level Languag e. There are 
+several approaches of programming which include Structured, Uns tructured, Procedural, 
+Modular, Object Oriented programming etc. 
+4.2 Structured Programming 
+Structured programming (sometimes known as modular programming)  follows a 
+top-down approach, in which programmer separates the overall pr ogram structure 
+into different subsections. A defined function or set of simila r functions is coded in a 
+separate module or sub module, which means that code can be loa ded into memory 
+more efficiently and that modules can be reused in other progra ms. After a module 
+has been tested individually, it is then integrated with other modules into the overall 
+program structure. Some examples of structured programming lang uages are Pascal, 
+C, PLII, Ada etc. 
+4.3 Features of Structured Programming:
+a) Top-Down Design
+The top-down approach is the process of breaking down the compl ex problem into 
+simpler ones. In programming also, top-down approach is the ste pwise process of 
+breaking down large and complex program into several simpler mo dules to organize 
+and code in an efficient way.Unit 4.1
+Structured Programing in C

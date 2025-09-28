@@ -1,0 +1,11 @@
+12        Computer Science : Grade 10
+Gateway
+8. Repeater
+Repeater is a network connectivity device that accepts weak sig nals and regenerates 
+them and after that sends the message on their way. It makes po ssible for long-distance 
+data transfer. So it boosts the data signals that are received from network.
+Repeater
+9. MODEM
+MODEM stands for Modulator and Demodulator. The MODEM turns the  computer's 
+digital signals into analog signals which are then transmitted across the phone line is 
+called modulation phase. The MODEM receives analog signals from  phone line and

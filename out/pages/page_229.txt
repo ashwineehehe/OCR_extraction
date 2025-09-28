@@ -1,0 +1,28 @@
+222        Computer Science : Grade 10C Header Files
+Different library functions are used to do different tasks in C  language. For example, 
+we use scanf() function to ask data from keyboard. Each functio n is defined in a special 
+type of file. These files are called Header File and have exten sion .h. These header files 
+must be included using #include directive otherwise the compile r doesn’t understand the 
+library function we use and gives an error message. Here is the  list of some commonly 
+used Header file and their purposes:
+Header Files Purpose Functions Declared
+stdio.h Used for standard input and 
+output (I/O) operations.printf(), scanf(), getchar(), putchar(), 
+gets(), puts(), getc(), putc(), fopen, fclose(), feof()
+conio.h Contains declaration for console 
+I/O functions.clrscr(), exit()
+ctype.h Used for character-handling or 
+testing characters.isupper(), is lower, isalpha()
+math.h Declares mathematical  
+functions and macros.pow(), squr(), cos(), tan(), sin(), 
+log()
+stdlib.h Used for number conversions, 
+storage allocations.rand(), srand()
+string.h Used for manipulating strings. strlen(), strcpy(), strcm p(), strcat(), 
+strlwr(), strupr(), strrev()
+ii) Global Directives 
+In this section of C program, Global variables and User-defined  function are declared. 
+iii) main () function
+C program must start with main() function. This is the entry po int of the program. 
+iv) { } Parenthesis
+In C language, each function is defined inside parenthesis ({ } ).

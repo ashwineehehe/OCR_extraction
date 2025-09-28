@@ -1,0 +1,6 @@
+178        Computer Science : Grade 10 For C = 1 To LEN (A$) STEP 2
+  X$ = MID$ (A$, C, 1)  PRINT X$ NEXT C END SUB
+c) DECLARE SUB result (n$)
+ n$=”SCIENCE” CALL result (n$) END ================ SUB result (n$)      b= LEN (n$) count = 1 WHILE count < =b   x$ = x$ + MID$ (n$, count, 1)  count = count + 2 WEND PRINT x$ END SUB
+d) DECLARE SUB Series ( )
+ CALL Series  END ================ SUB Series  A = 2  B = 2 FOR ctr = 1 TO 2 PRINT A; B;

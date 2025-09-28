@@ -1,0 +1,23 @@
+56        Computer Science : Grade 10pop-up windows or through a bar that appears on the computer sc reen automatically.
+1.3.3 Antivirus Software
+Antivirus software , nowadays also known as anti-malware , is a computer program used 
+to prevent, detect, and remove malware .
+When there were standalone computers, 
+antivirus software was developed to detect and remove computer viruses. However, with the creation of other kinds of malware, antivirus software now provides protection from other computer threats. Today's antivirus software can protect from browser hijackers, keyloggers, rootkits, Trojan horses, worms, adware, spyware, and many more. 
+Some products also include protection from other computer threa ts, such as infected 
+and malicious URLs, scam and phishing attacks. There are many a ntivirus software 
+available in the market from simple Antivirus software to Inter net Security System. The 
+major consideration to be taken while choosing the antivirus so ftware is its features. We 
+have to see what threats it can protect our system from. Even t he product of the same 
+brand has different variations to provide different types of se curity. Some of the popular 
+antivirus programs are Bitdefender Antivirus Plus 2020, Norton AntiVirus(NA V) Plus, 
+Webroot SecureAnywhere AntiVirus, ESET NOD32 Antivirus, F-Secur e Antivirus 
+SAFE, Kaspersky Anti-Virus, etc.
+There are many viruses and malware being developed every day. O ld Antivirus program 
+cannot detect and clean new virus or malware. So, we have to en sure that the Antivirus 
+software we are using has the latest updates. Most of the Antiv irus software now comes 
+with an online update facility. 
+1.3.4 Backing System
+You never know when or how data may be lost. A simple disk erro r can do just as much 
+damage as a hacker might do. And even the most experienced comp uter user occasionally 
+deletes a file or folder by accident. When such events happen, you’ll be in trouble if

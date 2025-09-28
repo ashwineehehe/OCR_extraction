@@ -1,0 +1,16 @@
+Computer Science : Grade 10     91Examples:
+i. (110010011)2 = (?)8
+3 digits combination = 110 010 011
+Octal Equivalent = 6 2 3(110010011)
+2 = (623)8
+Rough
+4 2 1 4 2 1 4 2 11 1 0 0 1 0 0 1 14 + 2 2 2 + 16 2 3
+ii. (100010011000)2 = (?)8
+3 digits combination = 100 010 011 000Octal Equivalent = 4 2 3 0(100010011000)
+2 = (4230)8
+Rough
+4 2 1 4 2 1 4 2 1  4 2 11 0 0 0 1 0  0 1 1  0 0 04 2 2+1  04 2 3  0
+8. Octal to Binary Number System Conversion
+To convert octal number to binary number follows the following steps:
+a. Write binary triple equivalent to each octal number.
+b. Give the result base 2.

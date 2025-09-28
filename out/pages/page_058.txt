@@ -1,0 +1,21 @@
+Computer Science : Grade 10     51directly onto the computer of someone who visits 
+the site, or it might re-direct the victim to a site controlled by the hackers. Drive-by downloads can happen when visiting a website or viewing an email message or a pop-up window. Unlike many other types of cyber security attacks, a drive-by doesn’t rely on a user to do anything to actively enable the at tack — you don’t 
+have to click a download button or open a malicious email attac hment to become 
+infected. A drive-by download can take advantage of an app, ope rating system 
+or web browser that contains security flaws due to unsuccessful  updates or lack 
+of updates.
+To protect yourself from drive-by attacks, you need to keep you r browsers and 
+operating systems up to date and avoid websites that might cont ain malicious code. 
+ii. Malicious codes
+Malicious code is the kind of harmful computer 
+code or web script designed to create system vulnerabilities leading to back doors, security breaches, information and data theft, and other potential damages to files and computing systems. It's a type of threat that may not be blocked by antivirus software on its own. It is an auto-executable applica tion that can activate itself 
+and take on various forms, including Java Applets, ActiveX cont rols, pushed content, 
+plug-ins, scripting languages or other programming languages th at are designed to 
+enhance Web pages and email.
+The code gives a cybercriminal unauthorized remote access to th e attacked system — 
+called an application back door — which then exposes sensitive company data. By 
+unleashing it, cybercriminals can even wipe out a computer's da ta or install spyware.
+1.3.2. Security mechanisms
+i. Authentication System
+The process of identifying an individual usually based on a use rname and password 
+is called an authentication system. In security systems, authen tication is distinct from

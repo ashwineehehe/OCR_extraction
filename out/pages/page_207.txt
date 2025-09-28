@@ -1,0 +1,25 @@
+200        Computer Science : Grade 10File Management Commands
+a) FILES
+Purpose:  To display the list of  files residing on the specified disk
+Syntax:FILES [filespec]
+ If all arguments are omitted, all files in the current directo ry are listed
+ filespec is a string variable or constant that includes either  a filename or 
+pathname and an optional device name
+Example:
+FILESFILES “*.bas”
+ [Lists all files with .bas extension in the current directory]
+b) CHDIR
+ Purpose:  To change the current default directory for the specified driv e
+ Syntax:
+ CHDIR pathspec
+ pathspec is a string expression that identifies the directory that is to become 
+the default directory
+Example:
+CHDIR “D:\QBASIC”  [Changes the current default directory to D:\QBASIC]
+c) MKDIR
+Purpose:  To create a new directory
+Syntax:MKDIR
+ pathspec
+ pathspec is a string expression that identifies the directory to be created
+Example:
+MKDIR “d:\QBASIC” [Creates a directory named QBASIC in D:]

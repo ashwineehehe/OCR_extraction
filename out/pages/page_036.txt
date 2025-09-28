@@ -1,0 +1,16 @@
+Computer Science : Grade 10     29FTP : Transmitting files between computers.
+Online banking : Internet banking or web banking.
+Exercises
+1. Answer the following questions.
+a) What is a computer network? How it is useful?b) List any four advantages of Computer Network.c) Mention differences between client/server architecture and p eer to peer 
+architecture of the network.
+d) List out three disadvantages of computer network.e) Define bandwidth. How is it measured?f) Differentiate between LAN and WAN.g) "Internet is called network of network." Justify in your own  language.
+h) Explain protocol with its examples.i) What are three models of Network? Write about client/server model of 
+Network.
+j) What is network topology? Write about star topology with sui table diagram.
+k) Draw and briefly explain about client-server network.l) What is communication media? Differentiate between bounded a nd 
+unbounded media.
+m) Give reasons that "Computer network reduces the cost of oper ation." 
+2. Write the full form of.
+i) ARPANET ii) STP iii) UTP iv) SMA v) SC
+vi) NIC vii) MODEM viii) LAN ix) MAN x) WANxi) TCP/IP xii) HTTP xiii) SMTP xiv) WWW xv) POPxvi) FTP xvii) URL xviii) ISP xix) ATM xx) E-mailxxi) E-fax xxii) E-commerce

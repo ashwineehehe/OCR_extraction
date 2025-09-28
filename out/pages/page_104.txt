@@ -1,0 +1,15 @@
+Computer Science : Grade 10     97Binary Multiplication
+Binary multiplication is similar to decimal number multiplicati on. Some rules for 
+multiplying binary numbers are: 
+ 0×0=0
+ 1×0=0 0×1=0 1×1=1
+ 1 0 0 1
+ × 1 0 1 1 0 0 1 0 0 0 0 1 0 0 1 1 0 1 1 0 1Hence 1001 ×101 = 101101
+Binary Division
+Binary division is similar to decimal number division. Some rul es for dividing binary 
+numbers are: 
+0 ÷ 0 = 00 ÷ 1 = 01 ÷ 1 = 11 ÷ 0 = undefine
+1 0 1 ) 1 1 0 1 0 ( 1 0 1    Quotient
+ - 1 0 1      1 1 0    - 1 0 1               1     Remainder
+ Hence, Quotient = 101
+  Remainder=1

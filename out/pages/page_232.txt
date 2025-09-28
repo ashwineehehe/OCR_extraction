@@ -1,0 +1,14 @@
+Computer Science : Grade 10     225"Value of a and b are" → String Constant  
+%d → Format Identifier of int data type  a,b → Arugement List (Variables) 
+The output of the above program: 
+ 
+Note: Each C statement must be terminated by a semicolon(;).
+Input Function in C
+Input function is used to ask data for processing. In C languag e, scanf() is one of the 
+input function defined in <stdio.h> header file. 
+scanf() Function 
+scanf() is one of the most important functions of C Program. Th is function is also defined 
+in the header file <stdio.h> and used to ask value from keyboar d. 
+Syntax:
+scanf("format string", argument list);
+format string is the combination of format identifier, escape s equence or string constant.

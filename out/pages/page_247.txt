@@ -1,0 +1,8 @@
+240        Computer Science : Grade 10Syntax:
+for (intialization, condition, increment/decrement )
+{ statement……………….}
+Example:
+Use of Loop – Example #1
+//Fibonocci series 1 2 3 5 8 13 ...
+#include <stdio.h>#include <conio.h>void main(){ clrscr(); int a=1,b=2,c,n=1; d o {  printf ("%d ",a);  c=a+b;  a=b;  b=c;  n++; }while (n<=10); getch();}
+Output:

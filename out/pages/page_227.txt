@@ -1,0 +1,15 @@
+220        Computer Science : Grade 10Step 2:
+The second step is to compile the source code. During compilati on, syntax error is 
+checked and removed from the source code. After compiling, the source code is changed 
+into binary format and creates a new file with the extension .o bj. It is called object 
+program which cannot be edited. 
+Step 3:
+The third step is called linking process. In this process, the required libraries are linked 
+to the program. Libraries prepare an appropriate environment to  execute the C program. 
+Step 4:
+After the linking process, an executable file is created with t he extension .exe. This 
+executable file can be run in any other computer without compil er. 
+Structure of C Program 
+Pre-Processor directives
+Global Declarationsmain (){  Local declarations  Program Statements   Calling user defined for (optional) }user defined functionsfunction 1 function 2function 3
+[Optional]

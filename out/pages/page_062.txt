@@ -1,0 +1,27 @@
+Computer Science : Grade 10     55a. Virus
+A virus is a program that copies itself and infects a PC, 
+spreading from one file to another , and then from one PC 
+to another when the files are copied or shared. Most viruses attach themselves to executable files, but some can target a master boot record, autorun scripts, MS Office macros, design ed to render your PC 
+completely inoperable, while others simply delete or corrupt yo ur files—the general 
+point is that a virus is designed to cause havoc and break stuf f. 
+b. Spyware 
+Spyware is any software installed on your PC that collects your  information without 
+your knowledge and sends that information back to the creator s o they can use your 
+personal information in some immoral way. This could include ke ylogging to learn your 
+passwords, watching your searching habits. 
+c. Trojan
+Trojan horses are applications that look like they are doing so mething harmless, but 
+secretly have malicious code that does something else. In many cases, Trojans will 
+create a backdoor that allows your PC to be remotely controlled , either directly or as 
+part of a botnet. The major difference between a virus and a Tr ojan is that Trojans don't 
+replicate themselves—they must be installed by an unwitting use r.
+d. Worm
+Computer worms use the network to send copies of themselves to other PCs, usually 
+utilizing a security hole to travel from one host to the next, often automatically without 
+user intervention. Because they can spread so rapidly across a network, infecting every 
+PC in their path, they tend to be the most well-known type of m alware. Some of the 
+most famous worms include the ILOVEYOU worm, transmitted as an email attachment.
+e. Adware
+Adware is a software application used by companies for marketin g purposes; advertising 
+banners are displayed while any program is running. Adware can be automatically 
+downloaded to your system while browsing any website and can be  viewed through

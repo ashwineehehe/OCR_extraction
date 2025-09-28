@@ -1,0 +1,6 @@
+Computer Science : Grade 10     243Use of Loop – Example #4
+//Sum of individual digits
+#include <stdio.h>#include <conio.h>void main(){ int n,r,s=0; clrscr(); printf("Type any one integer "); scanf("%d",&n); while (n!=0) {  r=n%10;  s=s+r;  n=n/10; } printf("Sum of individual digits 
+= %d",s);
+ getch();}
+Output:

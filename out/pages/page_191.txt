@@ -1,0 +1,8 @@
+184        Computer Science : Grade 10 END
+ FUNCTION Num (N) X=INT (17/N)      Y=15 MOD N Num=X+Y END FUNCTION
+ i) Write the name of the function used in the above program? ii) List out the mathematical function (Library) used in the above 
+program?
+e) DECLARE Sub check ()
+ CLS CALL check END SUB check c$ = "APPLE" c = 1 D O  b$ = MID$(c$, c, 1)  d$ = d$ + b$ c = c + 1 LOOP WHILE c <= 5 PRINT d$ END SUB i) What will be the output of the above program?  a) ELPPA    b) Blank Screen c) 0 d) None of them
+ ii)  What will be the output of the above program if the line LOOP W HILE 
+c <= 5 is replace with LOOP UNTIL c >= 5?

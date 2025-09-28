@@ -1,0 +1,11 @@
+198        Computer Science : Grade 10The above program opens the file “MARKS.DAT” in input mode and read the first five 
+record from this file.
+Program #3:
+REM Read data from a file
+OPEN "MARKS.DAT" FOR INPUT AS #7CLSFOR i = 1 TO 5        LINE INPUT #7, n$        PRINT n$NEXT iCLOSE #7END
+The above program opens the file “MARKS.DAT” in input mode. Her e, LINE INPUT 
+statement is used to read record. So, each record (single line)  is read at a time and stored 
+in n$. It is used when the number and types of fields of data f ile are unknown. 
+Example 1:
+REM To store student's name, class and roll
+OPEN "student.txt" FOR OUTPUT AS #5top:INPUT "Student’s name"; n$INPUT "Class "; cINPUT "Roll number "; rWRITE #5, n$, c, rINPUT "More records?", y$IF y$ = "y" THEN GOTO topCLOSE #5END

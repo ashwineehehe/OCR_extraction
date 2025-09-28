@@ -1,0 +1,15 @@
+136        Computer Science : Grade 10Follow the below steps to insert a new record using INSERT SQL statement:
+Step 1: Let’s assume you have already created the below table “ Marks”. If not, 
+create this table first where you are going to insert new recor d using query.
+Step 2: Click Create tab and click Query Design from Queries Gr oup. 
+Step 3: Close the Show Table window.Step 4: From the Design tab, click on the SQL View button in Re sults group. A 
+SQL View window will appear.
+Step 5:  Type the below INSERT statement in the SQL View window  as below 
+figure.
+Table Marks
+In the above INSERT statement, 
+Marks –  Name of the table
+6,'Rabin Shahi',78,54,32  –  Values for 5 fields (Text field va lue is enclosed within 
+single quote 'Rabin Shahi')
+Step 6: Run the query. A message will appear for your confirmat ion. 
+Step 7: Click Yes and open your table to see new records.insert into Marks values (6,'Rabin Shahi',78,54,32) ;

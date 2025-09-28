@@ -1,0 +1,18 @@
+86        Computer Science : Grade 102. Binary to Decimal Number System Conversion
+To convert binary number to decimal number follows the followin g steps:
+a. Multiply each binary digit with its place value ( positive p owers of two that is 20, 
+21, 22, 23, 24 ………)
+b. Add all the products calculated in step 1 and total number i s decimal equivalent 
+number.
+Examples:
+i. (10011)2 = (?)10
+(10011)2 = 1×24 + 0×23 + 0×22 + 1 × 21 + 1 × 20
+  = 1×16 + 0×8 +0×4 +1×2 +1× 1
+  = 16+0+0+2+1  = 19
+ii. (110101)2 = (?)10
+(110101)2 = 1×25+1×24 + 0×23 +1×22+0×21 +1× 20
+  =1×32+1×16 + 0×8 +1×4 +0×2 +1× 1  =32+16+0+4+0+1  =53
+3. Decimal to Octal number system conversion
+To convert decimal number to octal number follows the following  steps:
+a. Divide the given decimal number by 8 and write down the rema inder.
+b. Divide quotient by 8 and write down the remainder.c. Repeat the process until quotient becomes zero.d. Write the remainders from bottom to top.

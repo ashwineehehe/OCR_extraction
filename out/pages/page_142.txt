@@ -1,0 +1,18 @@
+Computer Science : Grade 10     135
+Step 5: You need to give criteria to select records in order to  erase. In this example, 
+we are erasing the records of those students who have got marks  less than 40 
+in each subject. So, we have to apply condition in all the fiel ds of subjects. 
+Bring all the subject fields in the QBE grid by double-clicking  on them. 
+Step 6: Provide condition in the Criteria row as in below figur e.
+Note:  Here, the condition <40 for each subject is given in the diffe rent lines of criteria 
+to use OR operator. If you write the condition in the same line  of Criteria row, 
+AND operator will be applied. 
+Step 7: A message box will appear for your confirmation. Click on Yes. And open 
+the table to check whether the records are deleted or not.
+After Delete – Table Marks Before Delete – Table Marks
+iii) Inserting records into table from queries
+Using a query, you can insert record into a desired table. Let’ s explore the below example 
+to learn how to insert new record using SQL statement.
+SQL (Structured Query Language) is a language used to communica te with database. 
+We can use several SQL statements to do different tasks with yo ur database. Here, 
+INSERT statement is used to insert record into a table.

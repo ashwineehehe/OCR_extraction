@@ -1,0 +1,6 @@
+152        Computer Science : Grade 10Program #4
+Program to check Armstrong or not:
+REM To check Armstrong or notCLSINPUT "Type any number "; na = nWHILE n < > 0        r = n MOD 10        s = s + r ^ 3        n = n \ 10WENDIF a = s THEN        PRINT "Armstrong"ELSE        PRINT "Not Armstrong"END IFEND
+B) Library Functions
+a) LEN () b) LEFT$ () c) RIGHT$ () d) MID$ ()
+e) LCASE$ () f) UCASE$ () g) V AL () h) STR$ ()i) ASC() j) CHR$() i) SQR () j) FIX()k) INT() l) LTRIM$ ()

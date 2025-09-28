@@ -1,0 +1,13 @@
+218        Computer Science : Grade 10type of data is stored in a variable during the input and outpu t operation such as taking 
+data from keyboard and display data on the screen. Some example s are %c, %d, %f, etc.
+Data Type Format Specifier
+short int %hd
+unsigned short int %huunsigned int %uint %dlong int %ldunsigned long int %luchar %cfloat %fdouble %lf
+Variables in C 
+A variable is used to hold data within your program. A variable  represents a location in 
+your computer's memory. Every variable has two parts, a name an d a data type.  
+Variable declaration
+A variable declaration states the types of the variable, variab le name and if necessary 
+initializes the variable to a given value. 
+For e.g.
+int count;int number_of_students = 30;Now, let’s look a whole program in C:

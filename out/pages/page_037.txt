@@ -1,0 +1,12 @@
+30        Computer Science : Grade 103. Give appropriate technical terms of the followings.
+a) Data transmission in one direction only that is to send or r eceive only
+b) Device used to connect a PC with a telephone linec) A network limited with a room or buildingd) The computer on which users run applicationse) Cabling structure of LANf) Each computer or device on a networkg) A device that controls two dissimilar networksh) The amount of data that can be transmitted through communica tion channels 
+in a fixed time period
+i) A server where incoming emails are collected in mailboxj) A computer that provides services to other computerk) Operating system that can handle networkl) A cable that transmits light signalsm) Connection of two or more computers to share informationn) The network of networkso) Sending and receiving messages electronically through the In ternet
+p) Buying and selling of goods, products, or services over the Internet
+q) The websites that search documents for specified keywords in  WWW
+r) A port on the back of the system unit to connect a computer in network
+4. Choose the correct answer
+a. Which is not a communication media? 
+ i) wire ii) microwave iii) satellite iv) NICb. A hub is connected in……..  i) Ring Topology  ii) Bus Topology iii) Star Topology   iv) None of abovec. A ………… is two or more LANs connected together, generally acr oss a 
+large geographical area.

@@ -1,0 +1,21 @@
+104        Computer Science : Grade 10Purpose of Database
+Database is used to store, organize and retrieve data. Database  can be computerized and 
+non-computerize (manual). A database may have single table or m ultiple tables. The 
+data in a database are organized in rows and columns. Some exam ples of database are 
+Telephone directory, mark ledger, attendance register, dictiona ry etc.
+Database Management System (DBMS)
+Database management system (DBMS) is a computerized 
+system that stores data, processes them and provides information in an organized form. DBMS basically deals with the creation of database, its management and retrieval process. Creating, modifying, updating, appending, organizing, sorting, removing, and retrieving are the major tasks performed easily, efficiently and accurately using Database management system. Some of the popular DBMS software a re MS-Access, 
+Oracle, MS-SQL Server, MySQL, PostgreSQL etc.
+These DBMS are capable to handle records in multiple tables on the basis of a key field. 
+It allows a user to view or retrieve records from the multiple linked tables continuously 
+at a time. 
+Features of DBMS
+The following are the features of a DBMS:
+ Large volume of data can be stored and updated easily.
+ Provides data integrity and security.
+ Easy in data administration or data management.
+ Provides the data sharing facility.
+ Reduces the data redundancy (duplication of data).
+ Provides concurrent access, recovers the data from the crashes .
+ Supports centralized control

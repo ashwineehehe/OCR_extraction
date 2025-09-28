@@ -1,0 +1,13 @@
+Computer Science : Grade 10     69M-Commerce
+M-commerce (Mobile commerce) is the extended 
+version of e-commerce. It refers to the process of buying and selling of goods and services through wireless handheld devices such as smartphones, tablets or personal digital assistants (PDAs). It is also known as next-generation e-commerce.
+This includes purchases on websites or apps, 
+paying for travel, hotel, events or bills or any type of commerce that is conducted using a mobile device. 
+Typical examples of M-commerce are
+a) Purchasing airline tickets
+b) Purchasing movie ticketsc) Restaurant/Hotel booking and reservationd) Top-Up Chargese) Balance Enquiryf) Utility Paymentg) Fund Transfer
+Online Payment
+After purchasing something from buyer, we need to pay money. On line payment or 
+E-payment is one of the major components of an e-commerce trans action. It refers to 
+the payment for buying goods or services through the Internet u sing different online 
+payment gateway.

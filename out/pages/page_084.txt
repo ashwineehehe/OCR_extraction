@@ -1,0 +1,29 @@
+Computer Science : Grade 10     77businesses, etc. at National, State and local levels. E-governa nce expands to electronic 
+governance, is the integration of Information and Communication  Technology (ICT) 
+in all the processes, with the aim of enhancing government abil ity to address the needs 
+of the general public.
+Benefits of E-governance
+ Increased convenience for public and businesses to services of  government
+ Reduction in overall cost of transaction as services can be re ndered anywhere
+ Corruption will be reduced as there will be direct interaction  with the system and 
+public without any intermediaries
+ High transparency
+ Direct participation of constituents
+ Expanded reach of government to all public irrespective of rem oteness
+Through e-governance, the government plans to raise the coverag e and quality of 
+information and services provided to the general public, by the  use of ICT in an easy, 
+economical and effective manner.
+1.5.5 Mobile Computing
+Mobile devices like smartphones, tablets, e-readers, wearable d evices that have 
+computing power, battery-powered, portable, and wirelessly conn ected to network 
+have changed the way, we used to access the computing resources  in the past. Due to 
+advancement in technologies, such mobile devices have integrate d various features 
+like cameras, biometrics, sensors etc. Mobile computing is a ge neric term that refers 
+to a variety of devices that allow people to access data and in formation from wherever 
+they are. Sometimes referred to as "human-computer interaction, " mobile computing 
+transports data, voice, and video over a network via a mobile d evice.
+Components of Mobile Computing
+i. Mobile Hardware:  Mobile hardware are generally small in size and highly 
+portable with the ability to process data and give output based  on inputs given 
+by keypad, touch, voices or sensors. These devices are equipped  with sensors, 
+full-duplex data transmission and have the ability to operate o n wireless networks

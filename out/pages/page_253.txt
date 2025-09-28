@@ -1,0 +1,6 @@
+246        Computer Science : Grade 10  scanf ("%f%f%f%f",a,b,c);
+  s=a+b+c  printf("\nSum=",&s); getch();}
+b) //Series 100 95 90 85 ..... 5
+ #include <stdio.h> #include <conio.h> int main() {  cls;  int n=100;  d o  {    scanf("%d ",n);    n=n-5;  }while(n>=5) getch();}
+c) //Reverse of an integer
+ #include <stdio.h> #include <conio.h> void main() {  clrscr();  int n,r,d;  printf("Type an integer ");

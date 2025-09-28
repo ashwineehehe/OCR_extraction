@@ -1,0 +1,24 @@
+124        Computer Science : Grade 10(field name) which you want to hide. A pop-up menu will appear.
+Step 2: Click on Hide Fields option.
+Unhide the hidden fields
+Follow the below steps to unhide the hidden columns:
+Step 1: Open the table in Datasheet 
+View.
+Step 2: Right-Click on any Column 
+heading. A pop-up menu will appear.
+Step 3: Click on Unhide Fields option. 
+An Unhide Columns dialog box will appear with the list of fields.
+Step 4: Click on the check box of 
+required field to unhide. 
+Step 5: Click on Close. 
+Freeze Columns
+You can freeze one or more columns on a 
+datasheet so that they become the leftmost columns and are visible at all times no matter wherever you scroll. Follow the below steps 
+to freeze column(s):
+Step 1: Open the table in 
+Datasheet 
+View .
+Step 2: Right-Click  on the column 
+heading which you want to freeze. A pop-up menu will appear.
+Step 3: Click on 
+Freeze Fields  option.

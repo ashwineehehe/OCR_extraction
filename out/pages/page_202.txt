@@ -1,0 +1,26 @@
+Computer Science : Grade 10     195The above program opens an existing file “MARKS.DAT” and adds t he new records. 
+If the file does not exist, it creates a new file.
+d) Reading Data from a File
+Follow the below steps to read data from a file:
+Open the file in INPUT mode.
+Example:
+OPEN “MARK.DAT” FOR INPUT AS #7
+Or
+OPEN “1” #7, “MARK.DAT”
+The above statements open the file “MARK.DAT” in INPUT mode so that you can 
+read records from this file.
+ii) Read records from the file
+To read records from an existing file, we use INPUT # statement .
+INPUT # statement
+Purpose:  a file I/O statement that reads data items from a sequential f ile and assigns 
+them to variables
+Syntax:
+INPUT #filenumber, variablelist
+ filenumber is the number of an open sequential file
+ variablelist is one or more simple variable names, separated b y commas that will 
+be assigned values from the file. Make sure the data type of ea ch variable in the 
+list matches the data type of the incoming data item.
+Example:
+INPUT #7, n$, add$, a, b, c
+Note:  The number of variables and their types must be matching to th e fields of data 
+stored in the data file.

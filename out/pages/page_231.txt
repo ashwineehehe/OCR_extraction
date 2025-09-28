@@ -1,0 +1,16 @@
+224        Computer Science : Grade 10Format Identifier 
+We need to include format identifier to tell the data type in t he area of format string of 
+printf() function. For example,  
+Variable Type Format Identifier
+char %c
+int %dlong int %ldfloat %f
+String Constant 
+String constant is a message to be displayed along with the oth er values stored in 
+variables. It is enclosed within double quotation (" "). 
+Argument List 
+It is a list of variables to be used in printf ( ) function.
+For example,
+#include <stdio.h>
+#include <conio.h>void main(){int a=5,b=10;clrscr(); printf("\n Value of a and b are %d and %d ",a,b); getch();}
+In the above program,
+\n prints from a new line

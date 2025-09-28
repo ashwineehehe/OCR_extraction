@@ -1,0 +1,27 @@
+1         Computer Science : Grade 10Unit 1.1
+Introduction
+Information and Communication Technology is increasingly at the  core of strategies 
+aimed at securing the goals of sustainable development and stim ulating economic growth 
+around the world.  Among others, these technologies are shaping  the way of social 
+interaction that takes place and public services are delivered in some fundamental ways.
+The transmission of data and information from one place to anot her for the purpose of 
+communication is known as telecommunication. The examples of te lecommunication 
+are mobile phone, Internet phone, television, landline, radio, etc. Network is an 
+interconnection of different devices using wired or wireless me dia to exchange data 
+and information.  
+From 1950 to 1980 AD, developed countries like Germany, England , France, America, 
+etc.  processed data by EDP (Electronic Data Processing Center) . In Nepal, data was 
+processed by National Computer Center (NCC). It was established  in 1974 AD and 
+processed data until 1996. Microcomputer was used to process na tional level census 
+data by Central Bureau of Statistics in 1998 AD. Hotel booking,  air ticketing, banking, 
+email and Internet, etc. are services provided by use of comput er and telecommunication 
+after 1995 AD. 
+The group of computers all over the world is inter-connected th rough different media 
+to transfer information. Nowadays, different types of computer network are used in 
+private as well as government sector in Nepal. 
+The process of sending and receiving data and information betwe en two or more than 
+two people is known as communication.
+Data Communication Mode
+Data communication is the process of transferring data and info rmation between 
+computers and other electronic devices. The two types of data c ommunication are as 
+follows:Networking and Telecommunication

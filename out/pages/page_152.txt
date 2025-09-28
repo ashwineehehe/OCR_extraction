@@ -1,0 +1,9 @@
+Computer Science : Grade 10     145Step 8: On the next wizard, select the required Layout and Page  Orientation. Click 
+Next.
+Step 9: Type the title of the report. In this example, Marks_Re port is typed. 
+Step 10: Click on the Finish button.Now, the Report for the Marks table is created as below:
+Viewing and Printing Reports in Print Preview
+When you create a report with 
+Report Wizard option, the report appears in Print Preview (as shown in above figure). From there, you can print the report if it is ok or go to Report Design view to make changes. In the Print Preview mode, you can zoom in and out on the report using  the Zoom tool (click 
+once to zoom in and click again to zoom out). Using the appropr iate button on the Print 
+Preview toolbar, you can also display the report as one page, t wo pages, or multiple pages.

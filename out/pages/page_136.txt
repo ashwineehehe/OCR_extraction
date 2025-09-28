@@ -1,0 +1,20 @@
+Computer Science : Grade 10     1292.4 Querying Database
+i. Query
+Query is the question asked for the database. Information store d in any database becomes 
+meaningful only when you will be able to retrieve the desired i nformation. So, using 
+the various types of queries you can retrieve the information t hat you desire with some 
+specific purpose. So, query is an object of database that is us ed to view, retrieve, change 
+and analyse records from a table or multiple linked tables base d on specified condition. 
+Using a query, you can answer very specific questions about you r data that would be 
+difficult to answer by looking at table data directly. You can use queries to filter your 
+data, to perform calculations with your data, and to summarize your data. 
+There are two main types of Query used in Access.Select Query : This type of query serve data from the table as per the user’s request 
+without making any change in the underlying data.
+Action Query : This type of query changes data in the source ta ble. The examples of 
+Action Query are Update Query, Delete Query and Append Query.
+a) Select Query
+Select query is simply used to select and display the relevant data from the database. You can select all or part of data from a single or multiple tables or existing queries and display in datasheet. You can also use a select query to group records and calculate sums, counts, averages, minimum, maximum and other types of totals. 
+Creating a Select Query
+Follow the below steps to create a select query:
+Step 1: Open the database file created in MS-Access.
+Step 2: Click on Create tab.

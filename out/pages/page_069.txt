@@ -1,0 +1,21 @@
+62        Computer Science : Grade 103. Give appropriate technical terms of the followings.
+a) The fake attempt to obtain sensitive information
+b) The hardware or software for recording the keys pressed on a  keyboard
+c) Law that governs the legal issues of cyberspaced) The skilled computer expert who uses technical knowledge to overcome a 
+problem
+e) The kind of harmful computer code or web script designed to create system 
+vulnerabilities
+f) The process of identifying an individual usually based on a username and 
+password
+g) A memorized secret used to confirm the identity of a userh) A process of performing variety of tech-enabled activities v ia virtual 
+communities and network
+i) The uniquely identified by evaluating one or more distinguis hing biological 
+traits
+j) The network security systems that monitors and controls the traffic flow
+k) The technology to encode file or messagel) A small destructive program whose intention is harms compute r software 
+and data
+4. Tick ( ) the correct answer.
+1. The term computer security refers to
+ i. Use of antivirus ii. Protection of software iii. Protection to a computer system  iv. Use of firewall2. .................... is the measurement of things such as fi ngerprints and retinal 
+scans used for security access.
+ i. Biometrics  ii. Bio measurement iii. Computer security iv. Smart weapon machinery3. To prevent the loss of data during power failures, use a(n):  ………………

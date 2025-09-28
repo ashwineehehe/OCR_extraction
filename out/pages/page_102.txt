@@ -1,0 +1,19 @@
+Computer Science : Grade 10     95Examples:
+i. (236)8 = (?)16 
+Octal number = 2 3 6
+Binary equivalent = 010 011 1104 digits binary = 1 0 01 1 1 1 0Hexadecimal equivalent= 9 E(236)
+8 = (9E)16
+12. Hexadecimal to Octal number system conversion
+To convert hexadecimal number to octal number follows the follo wing steps:
+a. Write binary equivalent 4 digits group to each hexadecimal n umber.
+b. Now, again form the group of three digits from right to left .
+c. Give the result base 8.
+Examples:
+i. (9A3)16 = (?)8
+Hexadecimal = 9 A 3
+Binary equivalent = 1001 1010 00113 digits binary = 100 110 100 011Octal equivalent = 4 6 4 3(9A3)
+16 = (4643)8
+Binary Calculation
+Generally, there are four types of binary calculation. They are :
+1. Binary Addition,
+2. Binary Subtraction, 3. Binary Multiplication and 4. Binary Division.

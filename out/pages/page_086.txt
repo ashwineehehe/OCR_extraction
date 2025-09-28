@@ -1,0 +1,19 @@
+Computer Science : Grade 10     79by the mobility of the connected nodes.
+iii. Interactivity:  The nodes belonging to a mobile computing system are connected  
+with one another to communicate and collaborate through active transactions of 
+data.
+iv. Individuality:  A portable device or a mobile node connected to a mobile netwo rk 
+often denotes an individual; a mobile computing system should b e able to adopt the 
+technology to cater the individual needs and also to obtain con textual information 
+of each node.
+1.5.6 Internet of Things (IoT)
+Few years earlier only computers and servers were able to communicate with each other by sharing data and information. Due to advancement in technology, computer-like device can be integrated with any electronic devices enabling these devices to share and communicate data to intended users and systems. Devices that can sense or read the values of their surrounding environment are more likely to have application for sharing/communicating information. Such devices when connected with server to communicate data from their surro unding are called 
+Internet of Things (IoT). In a simple way, you have things (dev ices) that can collect 
+data and are capable to send these data via Internet to Server or any intended users. For 
+example, a car with a GPS sensor (thing) continuously transmits  its location information 
+to any user via Internet. A temperature sensor (thing) that is reading temperature of a 
+particular location and transmitting that data via Internet to a Web Server so that anyone 
+from the world can know the temperature of that location/place.  
+Over the past few years, IoT has become one of the most importa nt technologies of 
+the 21st century. Now that we can connect everyday objects—kitc hen appliances, 
+cars, thermostats, baby monitors—to the Internet via embedded d evices, seamless

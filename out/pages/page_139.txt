@@ -1,0 +1,15 @@
+132        Computer Science : Grade 10Calculation in Select Query
+As mentioned earlier, select query can be used for mathematical  calculation and display 
+the result in new field. Let’s explore the below example to und erstand how to perform 
+this.
+Step 1: Create a below table in MS-Access and named as “Marks”
+Design View – Table Marks
+Datasheet View – Table Marks
+Step 2: To create a query, click on Create  tab and click on Query Design  button 
+from Queries group. 
+Step 3: Select the table “Marks”  from the Show Table  dialog box. Click on Add 
+and then Close. 
+Step 4: Bring all the fields of “Marks”  in the QBE  grid. 
+Step 5: In the QBE grid, type a new field name “Total” next to the field “Computer” 
+and use the below expression to calculate Total marks.
+  Total: [English] + [Math] + [Computer]

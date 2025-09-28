@@ -1,0 +1,16 @@
+Computer Science : Grade 10     133
+Step 6: Run the query. You will see the new column with calcula ted total marks.
+b) Action Query
+An action query is a query that makes changes to or removes man y records in just one 
+operation. Here, we discuss only two types of action query. Bel ow are the four different 
+types of action queries.
+i) Update Query
+An update query makes entire changes to a record or group of re cords in one or more 
+tables. For example, you can increase the salary of all staff b y 10% from a single 
+operation in the staff database. With an update query, you can change data in existing 
+tables. 
+Let’s explore the below example to understand how to perform th is.
+Step 1: Create a below table in MS-Access and named as “Staff”
+Design View – Table Staff Datasheet View – Staff
+Step 2: To create a query, click on Create tab and click on Que ry Design button 
+from Queries group.

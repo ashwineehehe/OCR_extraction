@@ -1,0 +1,11 @@
+172        Computer Science : Grade 10Let’s practice some program using function-procedure in compute r lab.
+Example #1
+REM To calculate Simple Interest
+DECLARE FUNCTION SI (a, b, c)CLSINPUT "Type Principal "; pINPUT "Type Time "; tINPUT "Type Rate "; rPRINT "Simple Interest = "; SI(p, t, r)END===============FUNCTION SI (p, t, r)i = (p * t * r) / 100SI = iEND FUNCTION
+Example #2
+REM To calculate circumference
+DECLARE FUNCTION cir (r)CLSINPUT "Type radius of a circle "; rc = cir(r)PRINT "Circumference = "; cEND===============FUNCTION cir (r)circum = 2 * 22 / 7 * rcir = circumEND FUNCTIONNote
+The value returned by the 
+function can be printed directly.
+Note
+The value returned by a function can be assigned to another variable.

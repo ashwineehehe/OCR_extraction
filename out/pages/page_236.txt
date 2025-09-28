@@ -1,0 +1,10 @@
+Computer Science : Grade 10     229Example of Arithmetic Calculation #1
+// Calculate area and volume of a room#include <stdio.h>#include <conio.h>void main(){ clrscr(); int l,b,h,a,v; printf ("Type length, breadth and 
+height ");
+ scanf ("%d%d%d",&l,&b,&h); a=l*b; v=l*b*h; printf("\nArea=%d",a); printf ("\nV olume=%d",v); getch();}// Calcualte area and volume of 
+a room
+// is used to write comment as we 
+used REM statement in QBASIC 
+// is used to write comment in a 
+single line
+Output:

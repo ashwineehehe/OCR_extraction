@@ -1,0 +1,17 @@
+54        Computer Science : Grade 10sender and intended recipient of a message to view its contents . The term is derived 
+from the Greek word “ kryptos”, which means hidden. More genera lly, cryptography 
+is about constructing and analysing protocols that prevent thir d parties or the public 
+from reading private messages. Cryptography includes ensuring t hat data/ message 
+cannot be understood by an unauthorized user. There are differe nt types of cryptography 
+technology used.
+i. Encryption
+Encryption is the technology to encode file or message that is being stored or 
+transferred online in intelligible content which cannot be used by an unauthorized person. The encryption is not meant to prevent interception but it makes the file or message unusable to the hacker. Authorized user can read or use the file or message after decrypting it. Generally, encryption is done with  the help of key and the 
+key is made available to the authorized user by another medium.
+ii. Decryption
+The conversion of encrypted data into its original form is decryption. It is generally a reverse process of encryption. It decodes the encrypted information so that an authorized user can only decrypt the data because decryption requires a secret key or password.
+iii. Malware
+The word Malware is short for malicious software and 
+is a general term used to describe all of the viruses, spyware, worms, adware, nagware, trojan, and pretty much anythi ng that is specifically 
+designed to cause harm to your PC or steal your information. Be low, we discuss, in 
+brief, about different types of Malware:

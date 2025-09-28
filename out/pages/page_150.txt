@@ -1,0 +1,16 @@
+Computer Science : Grade 10     1432.6 Creating and Printing Reports
+Report
+Report is one of the MS-Access database objects used to present  information in an 
+effective and organized format that is ready for printing. Usin g the report, you can 
+display the information the way you want to view it. A report's  record source refers to 
+the fields in the underlying tables and queries. A report need not contain all the fields 
+from each of the tables or queries that it is based on. Creatin g a report is very similar 
+to creating a form. 
+Creating Report by using Wizard
+The wizard enables you to create a report in a desired format. The Report Wizard 
+provides you with more flexibility such as you can choose the t ables and fields, group 
+the data, sort the data, summarize the data, choose a layout an d orientation, apply a 
+style, and title your report. 
+Follow the below steps to create a report using Wizard:Step 1: Open the Access database file. Step 2: Click on Create tab. Step 3: Click on Report Wizard button from Reports 
+group. Report Wizard dialog box will appear.
+Step 4: Choose the required table from the Tables/Queries drop- down list.

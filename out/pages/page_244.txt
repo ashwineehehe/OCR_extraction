@@ -1,0 +1,17 @@
+Computer Science : Grade 10     237Looping in C
+The looping statement allows a set of instructions to be perfor med repeatedly until a 
+certain condition is fulfilled. The looping statements are also  called iteration statements. 
+Looping statements in C 
+C provides three kinds of loops:  
+i) while loop ii) do loop iii) for loop 
+i) while loop
+The w hile loop continues executing a block of code till the gi ven condition is t rue. The 
+loop will be terminated when the condition becomes false. 
+Syntax:
+initial variable declaration 
+while (condition){ statements………………// increment of counter
+}
+Example:
+#include <stdio.h>
+#include <conio.h>void main(){ int num=1; clrscr(); while (num<=10) {  printf ("%d ",num);  num++; } getch();}
+Output:

@@ -1,0 +1,22 @@
+170        Computer Science : Grade 10Definition part
+FUNCTION...END FUNCTION statement
+Purpose:  a non-executable statement that defines the user-defined funct ion
+Syntax:
+FUNCTION <name> [(<Parameter list>)] 
+<Body (Codes)>
+………..<name> =Expression
+END FUNCTION
+ name, name of the function
+ parameter list is one or more variables, separated by commas t hat will be passed 
+to the function when it is called
+ expression is the return value of the function
+Example:
+FUNCTION Area (P, Q)
+A = P * QArea = AEND FUNCTION
+Calling a User-Defined function
+Since the function always returns a value, we can assign this v alue to another variable 
+or print directly on the output screen. CALL statement cannot b e used in user-defined 
+function. 
+Example:
+c = Area(L, B)
+PRINT "Area is "; c

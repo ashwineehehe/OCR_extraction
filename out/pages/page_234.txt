@@ -1,0 +1,15 @@
+Computer Science : Grade 10     227For example,
+#include <conio.h>
+#include <stdio.h>void main(){ char ch; clrscr(); ch=getch(); printf("The typed character is %c.",ch); getch();}
+Note: You can see the use of getch() function in every example of C p rogram in this 
+book. The purpose of using this function in the sample program is to let the user to 
+read output on the screen. If such type of function is not used , the output screen will be 
+closed immediately after showing the output and returns to the coding window. In the 
+above program, after showing the output by printf() function, g etch() asks a character 
+and get chance to see the output until the character is not typ ed. 
+Arithmetic Calculations in C Program  
+There are basically four types of arithmetic operations: 
+i) Addition ii) Subtractioniii) Multiplyiv) DivisionTo perform the above arithmetic operations, C language supports  the below arithmetic 
+operators:
+List of Arithmetic Operators in C
+If A=10 and B=20,

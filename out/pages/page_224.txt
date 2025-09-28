@@ -1,0 +1,24 @@
+Computer Science : Grade 10     217Alphabets
+Uppercase : A,B,C………………………….. X, Y , Z
+Lowercase : a,b,c……………………………. x,y,z 
+Digits:  
+0, 1, 2, 3, 4 …………. 9
+Special characters
+,< >._-
+();$:\
+%[ ] #?~
+'& {}"+
+^!*/ |
+Special Characters in C Language
+Identifiers
+Identifiers are the names given to the entities such as variabl es, functions, arrays 
+structures and unions. 
+For example,
+Here, price and total are called identifiers.
+Rules for naming Identifiers: 
+i) The Identifier must start with an alphabet or an under score  (_). 
+ii) Identifier can be made from the combination of alphabets, d igits and under score.
+iii) No any C keyword can be used as an Identifier. iv) Identifier must be unique and can be used for a single purp ose only. 
+Format Specifier
+The format specifier is used during input and output operation.  It tells the compiler what int price;
+float total;

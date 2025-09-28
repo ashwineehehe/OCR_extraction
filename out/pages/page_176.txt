@@ -1,0 +1,24 @@
+Computer Science : Grade 10     169===============
+SUB calc (l, b, h)a = l * bv = l * b * h PRINT "Area = "; a PRINT "V olume = "; vEND SUB
+b) Creating Function Procedure
+Function-procedure
+There are many functions including LEN( ), MID$( ), ASC( ) etc.  available in QBASIC 
+as library function. But they are not sufficient for programmer s. So, in some cases, 
+we have to make such function ourselves. This type of function is called user-defined 
+function because it is created by the user.
+A user-defined function is written with FUNCTION … END FUNCTION  statement.
+Declaration part
+DECLARE statement
+Purpose:  a non-executable statement that declares references to QBASIC user-defined 
+function
+Syntax:
+DECLARE FUNCTION <name> [(<Parameter List>)]
+ name is the name of the function that will be used to call the  function
+ parameter list indicates the number and type of arguments that  will be used to 
+call the function.
+Note:  DECLARE  statement cannot be used after any executable statements. The same 
+DECALRE  statement for function procedure is used to declare sub-progra m
+Example:
+DECLARE FUNCTION Area (L, B)Note
+Sub-Procedure does not return 
+any value. So, we can define a sub-procedure for multiple output. It can perform more than one calculations.

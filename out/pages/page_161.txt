@@ -1,0 +1,6 @@
+154        Computer Science : Grade 10Program #7
+Program to check perfect square or not:
+REM To check perfect square or not
+CLSINPUT "Type a number "; na = SQR (n)IF a = INT (a) THEN        PRINT "Perfect Square"ELSE        PRINT "Not Perfect Square"END IFEND
+Program #8
+Program to display only composite numbers between 10 and 100:REM To display only composite numbers between 10 and 100CLSFOR a = 10 TO 100        c = 0        FOR b = 2 TO a - 1                IF a MOD b = 0 THEN c = c + 1        NEXT b        IF c > 0 THEN PRINT a;NEXT aEND

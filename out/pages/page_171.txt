@@ -1,0 +1,26 @@
+164        Computer Science : Grade 10A variable in main module which can be accessed from any module  or procedure of 
+a program is known as a global variable. Variable can be made g lobal declaring them 
+with DIM SHARED  or COMMON SHARED  or SHARED  attribute. 
+Declaring global variable in Main module:
+COMMON SHARED  and DIM SHARED  statements are used to declare global 
+variables in main module.
+a) COMMON SHARED Statement
+Syntax:
+COMMON SHARED variable list
+variable list  is a group a one or more variables separated by a comma.
+Example: 
+COMMON SHARED a, b, c
+b) DIM SHARED Statement
+Syntax: 
+DIM SHARED variable list
+variable list is a group a one or more variables separated by a  comma.
+Example: 
+DIM SHARED a, b, c
+Declaring global variable in Sub-module:
+SHARED statement is used to declare global variables in sub-mod ule.
+a) SHARED statement
+Syntax: 
+SHARED variable list
+variable list is a group a one or more variables separated by a  comma.
+Example: 
+SHARED a, b, c

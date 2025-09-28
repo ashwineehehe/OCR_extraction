@@ -1,0 +1,14 @@
+Computer Science : Grade 10     131row, if you want to display the result in sorted order of any f ield. 
+Step 3: Remove the tick (√) mark from the checkbox of the Show row, if you don’t 
+want to show field(s).
+Step 4: Set the criteria in Criteria row. In this example, “10”  is written in the Class 
+field and “A” is written in the Section field. It means only th e records of 
+Class 10A are selected in the query.
+Running the Query
+After making a query, you need to run. Follow the below steps t o run a query:
+Step 1: Click on the Design tab under Query Tools.
+Step 2: Click on Run button from Results group. A new datasheet  
+will be displayed based on the criteria and other settings we provided in the query. 
+Result of the above query
+Details Table – Data source for the Query
+Results

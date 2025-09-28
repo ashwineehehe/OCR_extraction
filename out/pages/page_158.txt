@@ -1,0 +1,6 @@
+Computer Science : Grade 10     151Program #2
+Program to display the multiplication table of any supplied number:
+REM To display the multiple tables of any supplied numberCLSINPUT "Type any number "; nc = 1DO        PRINT n; "x"; c; "="; n * c        c = c + 1LOOP WHILE c <= 10END
+Note: Re-write the above program using other looping statement.
+Program #3
+Program to check prime or compositeREM TO check prime or compositeCLSINPUT "Type any number "; nFOR i = 2 TO n - 1        IF n MOD i = 0 THEN c = c + 1NEXT iIF c = 0 THEN        PRINT "Prime"ELSE        PRINT "Composite"END IFEND

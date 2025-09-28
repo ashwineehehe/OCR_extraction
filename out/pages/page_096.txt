@@ -1,0 +1,13 @@
+Computer Science : Grade 10     896. Hexadecimal to Decimal Number System Conversion
+To convert hexadecimal number to decimal number follows the fol lowing steps:
+a. Multiply each octal digit with its place value ( positive po wers of two that is 160, 
+161, 162, 163, 164 ………)
+b. Add all the products calculated in step 1 and total number i s decimal equivalent 
+number.
+Examples:
+i. (1AC)16 = (?)10
+(1AC)16 = 1 × 162 + 10 × 161 + 12 × 160
+  = 1×256+10×16 +12× 1  = 256+160+12  = 428
+ii. (B0)16 = (?)10
+(B0)16 = 11 × 161 + 0 × 160
+  = 11 × 16 + 0 × 1  = 176 + 0  = 176Note:  B   B D O[÷]  O D[×]  H   H

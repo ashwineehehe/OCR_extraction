@@ -1,0 +1,16 @@
+Computer Science : Grade 10     1473. State whether the following statements are 'True' or 'False' .
+a) The frame work for viewing desired information in a specific  format in 
+database is report.
+b) Reports can be used to enter, retrieve, and display informat ion
+c) Reports are only created with table.d) A report can be used to modify data of a table.e) Reports are the methods of retrieving information in meaning ful way.
+4. In the LAB (Practical Section)
+1(a) Create a database named 'Student' and table named 'Marks' with the 
+following structure : 
+ Field Name Data Type
+ Roll_no Number (Primary Key)
+ Name Text DOB Date/Time English Number  Nepali Number Maths Number
+1(b)  Add any five records in the above table.
+2(a) Create a table with the following structure and save it un der suitable 
+name.
+ Field Name Data Type
+ Roll Number  Name Text DOB Date/Time Eng Number Nep Number Science Number

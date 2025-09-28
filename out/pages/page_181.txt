@@ -1,0 +1,10 @@
+174        Computer Science : Grade 10Example #5
+REM sum of individual digits of an integer
+DECLARE FUNCTION sum% (a%)CLSINPUT "Type an integer "; b%PRINT "Sum of individual digit = "; sum%(b%)END===============FUNCTION sum% (c%)WHILE c% <> 0        r% = c% MOD 10        s% = s% + r%        c% = c% \ 10WENDsum% = s%END FUNCTION
+Example #6
+REM To display the reverse of a string
+DECLARE FUNCTION rev$ (n$)CLSINPUT "Type any string "; s$PRINT "Reverse is "; rev$(s$)END===============FUNCTION rev$ (a$)FOR i = 1 TO LEN(a$)        b$ = MID$(a$, i, 1) + b$NEXT irev$ = b$END FUNCTIONNote
+This function returns 
+an integer value. Therefore, a %  symbol is written after the function while declaring, calling and defining the function.
+Note
+This function returns a string value. Therefore, a $ (dollar sign) symbol is written after the function.

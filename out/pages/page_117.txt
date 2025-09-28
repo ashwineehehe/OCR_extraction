@@ -1,0 +1,4 @@
+110        Computer Science : Grade 10Step 1: Click on the Blank desktop database .
+A Blank desktop database dialog box will appear.
+Step 2: Type the File Name.
+Step 3: Choose the required folder where you want to save.Step 4: Click on Create button.

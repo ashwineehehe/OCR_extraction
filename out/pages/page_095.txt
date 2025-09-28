@@ -1,0 +1,20 @@
+88        Computer Science : Grade 10ii. (702)8 = (?)10
+(702)8 = 7 × 82 + 0 × 81 + 2 × 80
+   = 7 × 64 + 0 × 8 + 2 × 1
+  = 448 + 0 + 2  = 450
+5. Decimal to Hexadecimal Number System Conversion
+To convert decimal number to hexadecimal number follows the fol lowing steps:
+a. Divide the given decimal number by 16 and write down the rem ainder.
+b. Divide quotient by 16 and write down the remainder.c. Repeat the process until quotient becomes zero.d. Write the remainders from bottom to top.
+Examples:
+i. (88)10 = (?)16
+16 88 Remainder
+16 5 8
+05
+(88)10 = (58)16
+ii. (923)10 = (?)16
+16 923 Remainder
+16 57 11(B)16 3 9
+03
+(923)
+10 = (39B)16

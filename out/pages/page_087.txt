@@ -1,0 +1,28 @@
+80        Computer Science : Grade 10communication is possible between people, processes, and things .
+By means of low-cost computing, the cloud, big data, analytics,  and mobile technologies, 
+physical things can share and collect data with minimal human i ntervention. In this hyper 
+connected world, digital systems can record, monitor, and adjus t each interaction between 
+connected things. The physical world meets the digital world—an d they cooperate.
+Summary
+ Cloud Computing is a type of Internet-based computing.
+ Cloud Computing provides online resources (software, platform,  infrastructure) 
+on demand basis. 
+ Google Drive is an example of cloud storage.
+ AI is an emerging branch in computer science, which interprets  the means and 
+method of making computers think like human beings.
+ Siri on the iPhone and Microsoft's Cortana on Windows 8 and Wi ndows 10 are 
+the examples of AI.
+ Amazon, Microsoft, Google, etc. are providing very large serve r farms and data 
+centres over the Internet to multiple customers.
+ Public clouds are ideal for small and medium-sized businesses who can’t afford 
+to fully develop their own infrastructure.
+ Some of the cloud providers are Amazon AWS, Microsoft Azure, i Cloud, Google 
+Cloud, IBM Cloud, VMware Cloud, Oracle Cloud and Alibaba Cloud.
+ There are three basic types of cloud computing services.
+ Virtual Reality (VR) is the use of computer technology to crea te a simulated 
+environment.
+ E-Governance is a set of services provided by the government t o public via 
+electronic media especially using Internet. 
+ Mobile computing is a generic term that refers to a variety of  devices that allow 
+people to access data and information from wherever they are.
+ Office Online is a completely free, web-based version of Micro soft Office.

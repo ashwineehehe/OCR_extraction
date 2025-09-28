@@ -1,0 +1,26 @@
+14        Computer Science : Grade 10Protocol 
+A set of rules followed for interconnection and communication b etween computers 
+in a network is called a protocol. So it is rules followed whil e sending and receiving 
+information using network software. NCP (Network Control Protoc ol) was the first 
+protocol. Some common protocols are as follows:
+ TCP/IP (Transmission Control Protocol/Internet Protocol) is us ed in Internet.
+ HTTP (Hypertext Transfer Protocol) is used to transfer HTML do cuments in 
+WWW. 
+ SMTP (Simple Mail Transfer Protocol) is used in sending e-mail . 
+ POP (Post Office Protocol) is used to retrieve e-mail from a m ail server.
+ FTP (File Transfer Protocol) is used to transmitting files bet ween computers.
+Types of Network
+Computer network can be classified according to its area covere d. The main three types 
+of computer network on the basis of geographical location (area  covered) are:
+1. LAN (Local Area Network)2. MAN (Metropolitan Area Network)3. WAN (Wide Area Network) 
+1. LAN (Local Area Network)
+Local Area Network is a network limited within a small area lik e a room, a building, 
+school, college, etc. generally connected through wire media. I t can cover up to one 
+kilometre for transferring data and information between the com puters. It has high 
+speed data transfer capacity than MAN and WAN. Computer in LAN can be connected 
+through wireless media and is referred to as WLAN (Wireless Loc al Area Network). 
+Computer lab networking and cyber networking are examples of LA N.
+Features of LAN (Local Area Network)
+Coverage area is a generally small geographical area such as ro om, building and few 
+kilometers.
+ LAN runs the multiple devices to share a transmission medium

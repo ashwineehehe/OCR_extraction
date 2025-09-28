@@ -1,0 +1,24 @@
+Computer Science : Grade 10     75Apple iCloud:  Apple's cloud service is primarily used for online 
+storage, backup, and synchronization of your mail, contacts, ca lendar, 
+and more.
+There are three basic types of cloud computing services
+1. Infrastructure as a Service (IaaS):  In this type of cloud service, 
+customer can use processing, storage, networking, and other com puting resources 
+from cloud service providers to run their software system. Cust omers are billed 
+according to the usages of computing power and storage. 
+2. Software as a Service (SaaS):  Customer subscribes the software services from a 
+vendor for an annual subscription fee or sometimes free and use  it over Internet. 
+Services like Gmail, Google Drive, Salesfore.com - very popular  Customer 
+Relationship Management Software (CRM), Office 365 are some of the examples 
+of SaaS.
+3. Platform as a Service (PaaS):  Customer use infrastructure and programming 
+tools and environment supported by the vendors to develop their  own applications. 
+IBM provides Bluemix for software development and testing on it s cloud. 
+1.5.2 Artificial Intelligence (AI)
+In the past, a piece of software is written 
+to do a well-defined task. If the same software has to do another similar task then it has to be re-written. Nowadays, due to advanced mathematical algorithms and high computations power of hardware, software can be designed to learn and adapt the results based on the data fed into it. This means, such software can wo rk similar to human 
+intelligence, such software can identify objects, animals, plac es, detect face, and talk 
+like humans do. They can also suggest and recommend like human experts in respective 
+field. Artificial Intelligence is the study and research of dev eloping such software that 
+can learn and, work like human brain. 
+In other words, Artificial intelligence (AI) refers to systems or machines that mimic

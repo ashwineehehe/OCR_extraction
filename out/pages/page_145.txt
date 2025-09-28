@@ -1,0 +1,23 @@
+138        Computer Science : Grade 10In In("Ram", "Hari")Shows the record that has the field value as 
+Ram or Hari.
+AND >60 And <=80Shows the record that has specific value from 
+61 to 80
+OR "Bus" OR "Car"Shows the record that has specific value Bus 
+or car.
+Is Null Shows the record that has no value.
+IS not NullShows the record that has no null (blank) 
+value.
+Summary
+ Query is the question asked to database. 
+ There are two main types of Query used in Access: Select Query  and Action 
+Query.
+ Select query is simply used to select and display the relevant  data from the database. 
+ An action query is a query that makes changes to or removes ma ny records in 
+just one operation. Examples of action query are update query a nd delete query.
+Exercise
+1. Answer the following questions.
+a) What is query? List the different types of query.
+b) What is the importance of Query in database?c) Differentiate between Select query and Action query.d) Lists the cases in which update query can be used.e) Explain the method of inserting new record into a table usin g query.
+2. Tick the correct answer.
+a) The frame work for viewing records with some criteria in dat abase is ............
+ i. Query ii. Form iii. Report iv. Table

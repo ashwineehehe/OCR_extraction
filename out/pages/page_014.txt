@@ -1,0 +1,15 @@
+Computer Science : Grade 10     7
+Radio Wave
+b. Microwave
+Microwave is high frequency wave which is used to transfer sign als through atmosphere. 
+It is also called line of sight communication. The microwave si gnal cannot bend or pass 
+obstacles like hill and tall buildings. So transmitting and rec eiving devices should be 
+in a clear line of sight fitted on very high towers, repeaters until to amplify the signal 
+for long-distance communication in microwave. Digital modem and  antenna are the 
+important microwave devices.
+Microwave
+Satellite Communication
+Satellite communication is used to transfer information wireles sly worldwide after 1965. 
+It is an artificial satellite placed in outer space for the pur pose of telecommunication, 
+radio, television, Internet, etc. Text, photo, video, etc. can be transferred worldwide 
+using satellite communication. It is like microwave relay stati ons in the space or sky.

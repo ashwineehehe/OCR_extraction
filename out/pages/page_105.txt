@@ -1,0 +1,25 @@
+98        Computer Science : Grade 10Bits, Nibbles, Bytes and Word
+Bits
+Bits stands binary digits. It is the smallest unit of informati on in computer. It represents 
+0 or 1.
+Nibble
+The combination of four bits is called a nibble. Examples: 1001 , 1000, etc.
+Byte
+The combination of eight bits is called a byte. Examples:  1011 1101, 10110110, 
+10011110, etc. 
+Word
+Word is the combination of bits. It is the number of bits which  can process and transfer 
+by processor. Computers usually have word size of 8 bits, 16 bi ts, 32 bits, 64 bits, 128 
+bits, etc.
+The different measurement units of data in a computer are:
+Bit = 1 or 0 1 Kilobyte = 1024byte 1 Petabyte= 1024 TB
+1Crumb =2 bits 1 Megabyte= 1024 KB 1Exabyte = 1024 PB1 Nibble = 4 bits 1 Gigabyte= 1024 MB 1Zettabyte = 1024EB
+1 Byte = 8 bits or 2Nibble or 
+1character1 Terabyte = 1024 GB 1Yottabyte = 1024 ZB
+Summary
+ The group of digits or symbols used to express quantities as t he basis for doing 
+different calculations is called number system.
+ Number system is differentiated by its base or radix.
+ Decimal number system has base 10 as it uses 10 digits from 0 to 9.
+ Binary number system has base 2 as it uses 2 digits 0 and 1.
+ Octal number system has base 8 as it uses 8 digits from 0 to 7 .

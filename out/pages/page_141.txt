@@ -1,0 +1,22 @@
+134        Computer Science : Grade 10Step 3: Select the table “Staff” from the Show Table dialog box . Click on Add and 
+then Close. 
+Step 4: From the Design tab, select Update type from Query Type  group.
+Step 5: As we are going to update the value of Salary field onl y, bring the field 
+“Salary”   of “Marks”  in the QBE  grid by double-clicking on it. 
+Step 6: Type the below expression in the “Update To”  row:
+  [Salary]*1.1
+Step 7: Run the query.
+Step 8: A message box will appear for your confirmation. Click on Yes. And see 
+the below updated result in the table “Staff” .
+Before Update – Table Staff Before Delete – Table Marks
+ii) Delete Query
+A delete query deletes a record or group of records from one or  more tables. For example, 
+you can delete the records of those students who have got marks  less than 40 in each 
+subject in the marks database.
+Let’s explore the below example to understand how to perform th is.
+Step 1: Open the database file that has the table “Marks”
+Step 2: To create a query, click on Create tab and click on Que ry Design button 
+from Queries group. 
+Step 3: Select the table “Marks” from the Show Table dialog box . Click on Add 
+and then Close. 
+Step 4: From the Design tab, select Delete type from Query Type  group.

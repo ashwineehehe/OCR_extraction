@@ -1,0 +1,18 @@
+Computer Science : Grade 10     199Example 2:
+REM To read data from a sequential file
+CLS
+OPEN "student.txt" FOR INPUT AS #7WHILE NOT EOF (7) INPUT #7, a$, b, c PRINT a$, b, cWENDCLOSE #7END
+INPUT$ function
+Purpose:  a file I/O function that returns a string of characters read f rom the specified file
+Syntax:
+INPUT$(n[,[#]filenumber])
+ n, a numeric expression, is the number of characters to read f rom the file
+Example:
+OPEN "student.txt" FOR INPUT AS #2PRINT INPUT$(12, 2)
+Alternative syntax of OPEN statement
+Syntax:
+OPEN FILEMODE, filenum, file
+Examples:
+OPEN “I”, 2,” INFO.DAT” is same as OPEN “INFO.DAT” FOR INPUT AS  #2
+OPEN “O”, 3,” INFO.DAT” is same as OPEN “INFO.DAT” FOR OUTPUT A S #3
+OPEN “A”, 4,” INFO.DAT” is same as OPEN “INFO.DAT” FOR APPEND A S #4

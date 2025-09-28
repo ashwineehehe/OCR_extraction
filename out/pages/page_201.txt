@@ -1,0 +1,9 @@
+194        Computer Science : Grade 10The above program does the same tasks as Program #1. Additional ly, it asks for new 
+records after storing each record. The program will run till th e value of ans$ is “Y” or “y”.
+Program #3
+OPEN "MARKS.DAT" FOR OUTPUT AS #2
+FOR i = 1 TO 5        CLS        INPUT "Type Name of student "; n$        INPUT "Type Address "; a$        INPUT "Marks in English "; E        INPUT "Marks in Math "; M        INPUT "Marks in Science "; S        WRITE #2, n$, E, M, SNEXT iCLOSE #2END
+The above program stores 5 records.
+Program #4
+OPEN "MARKS.DAT" FOR APPEND AS #3
+top:CLSINPUT "Type Name of student "; n$INPUT "Type Address "; a$INPUT "Marks in English "; EINPUT "Marks in Math "; MINPUT "Marks in Science "; SWRITE #3, n$, a$, E, M, SINPUT "More Records (y/n) "; ans$IF UCASE$(ans$) = "Y" THEN GOTO topCLOSE #2END

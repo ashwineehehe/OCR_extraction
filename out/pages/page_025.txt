@@ -1,0 +1,19 @@
+18        Computer Science : Grade 10network.
+ Security is very low in this system.
+ Data recovery or backup is very difficult.
+Peer to Peer Network
+Client-Server Network
+A network model where one or more powerful computers (servers) provide the different 
+network services and all other users of computer network (clien ts) access those services 
+to perform user's tasks is known as client-server network. In s uch networks, there exists 
+a central controller called server. A server is a specialized c omputer that controls the 
+network resource and provides services to other computers in th e network.
+Novell Netware, Windows NT, Linux, etc. are the common examples  of an operating 
+system of client-server network. 
+Advantages of Client-Server Network
+ Centralized back up is possible in client-server computer netw ork.
+ The use of dedicated servers also increases the speed of shari ng resources.
+ Security is better in this network as all the shared resources  are centrally 
+administered.
+Disadvantages of Client-Server Network
+ It requires specialized servers with large memory. This leads to an increase in the

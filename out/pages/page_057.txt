@@ -1,0 +1,25 @@
+50        Computer Science : Grade 10"bot", is created when a device is penetrated by software from a malware (malicious 
+software) distribution. The controller of a botnet is able to d irect the activities 
+of these compromised computers through communication channels f ormed by 
+standards-based network protocols, such as Hypertext Transfer P rotocol (HTTP). 
+Botnets are increasingly rented out by cybercriminals as commod ities for a variety 
+of purposes.
+c) Rootkit:  A rootkit is a malicious code (kit) that hides in system area provides 
+continued Administrator's (root) privileged access to a compute r while actively 
+hiding its presence. Once a rootkit has been installed, the con troller of the rootkit 
+has the ability to remotely execute files and change system con figurations on the 
+host machine. A rootkit on an infected computer can also access  log files and spy 
+on the legitimate computer owner’s usage.
+d) Keylogger:  Keylo gger is hardware 
+or software for recording the keys pressed on a keyboard secretly so that person using the keyboard does not know that their actions are being monitored. Data can then be retrieved by the person operating t he logging program. 
+While the programs themselves are legal, with many of them bein g designed to 
+allow employers to oversee the use of their computers, keylogge rs are most often 
+used for stealing passwords and other confidential information.
+e) Hacker:  A computer hacker is any skilled computer expert who 
+uses his/her technical knowledge to overcome a problem. While "hacker" can refer to any skilled computer programmer, the term  
+has become associated in popular culture with a "security hacke r". 
+Security hackers are people involved with circumvention of computer security. Among security hackers, there are several ty pes, 
+including Whit hats, Black hats and Grey hats hackers.
+f) Drive-by attack: Drive-by download attacks are a common method 
+of spreading malware. Hackers look for insecure websites and pl ant a malicious 
+script into HTTP or PHP code on one of the pages. This script m ight install malware

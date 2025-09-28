@@ -1,0 +1,22 @@
+58        Computer Science : Grade 10network devices and parts inside the computers are should be fi xed. 
+ Faulty devices are detected and replaced. We can do this by br inging our computers 
+and devices to the service centre or by having Annual Maintenan ce Contract 
+(AMC) with a service providing company depending on the policy of organization 
+and number of computers and devices.
+ii. Insurance
+Insurance is a way to get the investment – whole or part of it – back in case, the computer 
+system is damaged because of theft, vandalism or natural calami ties like fire or flood. 
+For insurance of assets we have to contact the agent of a non-l ife insurance company 
+and against the payment of a nominal amount of money as premium  every year we can 
+ensure our computer and other assets. 
+iii. Free from dust
+Often dust build-up occurs in computer case fans, inside the power supply or CPU cooler. When CPU cooler fails to spin because of dust build-up, processor can overheat 
+and become damaged. If the power supply fan blows, this can become a serious fire hazard because of the heat being generated. These components need to be maintained for safety on a regular basis. So, the compute room has to be absolutely free from dust and air pollution.
+iv. Fire extinguisher
+Install fire extinguishers in the computer room. So that in cas e of fire we 
+can extinguish the fire quickly and minimize damage.
+v. Theft
+The computer room should have physical security with proper loc king system, controlled 
+access of authorized persons only by having human guard or biom etric machine.
+vi. Air condition system
+When the computer system is used for a long time, it becomes he ated. If the computer

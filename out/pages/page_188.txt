@@ -1,0 +1,6 @@
+Computer Science : Grade 10     181  B = 1
+ FOR X= 1 TO 10 DISPLAY a;  A = A + B  B = A + B END Fibonic
+d) DECLARE FUNCTION SUM (a, b)
+ REM Program to sum given two numbers INPUT “Enter first number; x INPUT “Enter second number”; y. PRINT SUM (a, b) END ================ FUNCTION SUM (x, y) SUM = a + b END
+e) CREATE FUNCTION Square (A)
+ REM to print square of a number CLS GET “a number”; A CALL Square (A) END ================ FUNCTION Square (A) Ans = A ^ 2 Square = Ans END Square (A)

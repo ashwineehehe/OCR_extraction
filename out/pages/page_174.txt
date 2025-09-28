@@ -1,0 +1,10 @@
+Computer Science : Grade 10     167Example #3
+REM To check odd or even
+DECLARE SUB check (n)CLSINPUT "Type any number "; pCALL check(p)END===============SUB check (w)IF w MOD 2 = 0 THEN        PRINT "Even"ELSE        PRINT "Odd"END IFEND SUB
+Example #4
+REM To display first 10 natural numbers
+DECLARE SUB series ()CLSCALL seriesEND===============SUB seriesFOR i = 1 TO 10        PRINT i;NEXT iEND SUBNote
+We can use different parameter 
+names in declare, call and sub statement. But the number of parameters and theirs types must be same.
+Note
+This sub-procedure is created without parameter. If we don’t need to pass any values to sub-module from main-module, we can leave blank in the place of parameter list.

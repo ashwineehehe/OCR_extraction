@@ -1,0 +1,16 @@
+Computer Science : Grade 10     247  scanf("%d",&n);
+  while(n<>0) {  d=n mod 10;  r=r*10+d;  n=n/10; } printf("\nReversed integer = %d ",d);}
+Lab Activities
+1. Write the below program in C Language. 
+a) Write a program that asks any two numbers and find their sum .
+b) Write a program that asks Principal Amount, Rate and Time an d calculates 
+Simple Interest.
+c) Write a program that asks length & breadth of a room and cal culates its 
+area and perimeter.
+d) Write a program that asks any two numbers and displays the s maller one. 
+e) Write a program to check whether the supplied number is divi sible by 7 or 
+not.
+f) Write a program that asks your marks in Computer Science and  checks 
+whether you are pass or fail if the pass mark is 40. 
+g) Write down C program to generate the below series:
+i) 5, 10, 15, ….. 50ii) 5, 10, 15, ….. up to 50th termsiii) 1,2,4,8,16, …. up to 10th termsiv) 999, 728, 511, …. up to 10th termsv) 1,2,3,5,8,13,21, …. up to 10th terms

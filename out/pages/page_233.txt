@@ -1,0 +1,10 @@
+226        Computer Science : Grade 10For example
+#include <stdio.h>
+#include <conio.h>void main(){ int a; clrscr(); printf ("Type an integer "); scanf ("%d",&a); printf ("\n The value of a is %d.",a); getch();}
+In the above program,
+scanf ("%d",&a);%d → Format Identifier of int data type&a → & – address operator, a – variable  This function in the above program asks an integer form keyboar d and stores in the 
+variable ‘a’.
+The output of the above program
+getch() function
+getch() function is another input function of C language. This function is defined in the 
+header file <conio.h>. This function is used to ask any one cha racter from keyboard.

@@ -1,0 +1,17 @@
+64        Computer Science : Grade 10Introduction
+E-Commerce basically refers to electronic transactions 
+such as buying, selling and exchanging of goods, services and information over computer communication network such as the Internet. It consists of electronic retailing, electronic data interchange and electronic fund transfer. The main goal of e-commerce is to reduce cost, lower the product cycle time, faster customer response and deliver the better quality service. 
+In the present time, E-Commerce is an emerging concept which de scribes the process 
+of buying and selling or exchanging of products, services and i nformation through the 
+Internet. In Nepal too, there are many popular E-Commerce sites  which are providing 
+many online selling and buying services. Nowadays, we can order  food from our 
+Mobile phones or buy clothes or even sell our old television th rough the Internet. It is 
+a modern business methodology that addresses the different draw backs of traditional 
+commerce. So, E-Commerce refers to the paperless exchange of bu siness information 
+using different information systems.  
+Technology used in E-Commerce
+E-commerce is driven by Internet Technology. It’s a modern busi ness concept and uses 
+many different technologies. Some of them include:
+a) E-mail,
+b) Faxc) Online catalogues and shopping cartsd) Electronic Data Interchange (EDI)e) Online Payment Gatewayf) Online Security ToolsUnit 1.4
+E-Commerce

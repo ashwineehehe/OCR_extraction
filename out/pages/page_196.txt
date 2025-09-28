@@ -1,0 +1,24 @@
+Computer Science : Grade 10     189The different modes of opening sequential data files are:
+i. Output mode ii. Input mode iii. Append mode
+Mode Purpose
+Output or “O”To create a new sequential data file and write data in it. It s tarts 
+writing data always from the beginning of the file (BOF).
+Input or “I”To read / display data or information from the existing sequent ial 
+data file.
+Append or “A”To add more records in the existing sequential file. It starts adding 
+of data always from the end of the file (EOF).
+Mode If file exists If file does not exists
+Output or “O” Creates a new file Creates a new file
+Input or “I” Opens the existing fileError Message
+"File not found"
+Append or “A” Opens the existing file Creates a new file
+Example #1: 
+ It creates and opens a new file named “STUDENT.DAT” to store r ecords.
+Example #2:
+It creates and opens a new file “MARKS.DAT” in D: Drive to stor e records.
+Note: When you open the file in OUTPUT mode which is already existed,  your old 
+file will be overwritten by the new one and the records in the old file is not accessible. 
+Example #3:
+ It opens the existing file “MARKS.DAT” to add more records.OPEN “STUDENT.DAT” FOR OUTPUT AS #1
+OPEN “D:\MARKS.DAT” FOR OUTPUT AS #2
+OPEN “MARKS.DAT” FOR APPEND AS #1

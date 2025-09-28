@@ -1,0 +1,19 @@
+Computer Science : Grade 10     157Introduction
+Modular programming is a technique used to divide our program i nto many small 
+logical, manageable and functional modules or blocks. Every mod ular program has 
+one main module and may have many sub modules. The module of a program is also 
+called procedure.
+Advantages of Modular Programming
+Some advantages of modular programming are: 
+ Many programmers can write different program modules independe ntly. 
+ The debugging of the program becomes easier and faster.
+ The same procedure can be used in different places, which redu ces the program 
+codes.
+ It improves the readability of a program.
+ It is easy to design code.
+Main Module
+Sub Module A Sub Module B Sub Module C
+Modular Programming in QBASIC
+We can handle modular programming in QBASIC by two ways:
+a) Sub-procedureb) Function-procedureUnit 3.2
+Modular Programming

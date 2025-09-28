@@ -1,0 +1,18 @@
+Computer Science : Grade 10     67b) We cannot do any transaction without Internet access device.  So, it is heavily 
+dependent on Internet technologies
+c) Not all goods can be purchased onlined) Easy to set up so anyone can start e-commerce site. We need to be careful about 
+the quality of product and service delivery
+e) Security issues of customer’s informationf) Not everyone is connected to the Internet so we cannot accom modate all the 
+people
+g) Technical failures can cause unpredictable effects on the to tal processes
+Types of E-Commerce
+E-commerce can be run in different models. Here, we discuss the  three basic types of 
+E-Commerce
+a) Business-to-Consumer (B2C)
+The most common type of E-Commerce is Business-to-Consumer.  B2 C establishes 
+the electronic business relationships between a business organi zation (merchant) and 
+final consumers. It corresponds to the retail section of e-comm erce, where traditional 
+retail trade normally operates.
+In B2C model, business E-Commerce website is the main platform where all the business 
+transactions take place between a business organization and con sumer directly. Amazon.
+com is a good example of B2C e-commerce.

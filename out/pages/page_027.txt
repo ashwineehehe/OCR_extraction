@@ -1,0 +1,20 @@
+20        Computer Science : Grade 10
+Centralized Network
+Topology
+Network topology is the inter-connected pattern of network comp onents. A network 
+topology may be physical, mapping hardware configuration, or lo gical, mapping the path 
+that the data must take in order to travel around the network. A LAN Topology is cabling 
+structure or pattern of computers in local area. The three main  types of topology are:
+1. Bus Topology 
+2. Ring Topology 3. Star Topology
+1. Bus Topology
+This type of topology uses a segment of single cable to connect  nodes. All nodes and 
+network devices are connected to single cable called bus topolo gy. Terminators are 
+attached at the cable's start and end points. When it has exact ly two end points, it is 
+called linear bus topology. 
+Advantages of Bus Topology 
+ It is cost effective and cable required is least compared to o ther network topology.
+ It is used in small networks and easy to understand.
+ It is easy to expand networks.
+Disadvantage of Bus Topology
+ Break/Failure in main cable will make the whole network to mal function.

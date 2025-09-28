@@ -1,0 +1,13 @@
+188        Computer Science : Grade 10a) Opening the File
+b) Read from the File/Write into the Filec) Close the File
+a) Opening a file
+While writing into the file or reading from file, first we need  to open the file.
+OPEN statement
+Purpose: a file I/O statement that enables I/O to a file
+Syntax:
+OPEN file [FOR mode] AS [#]filenum 
+ spelt is a string expression that specifies a file to be opene d for writing or reading
+ mode is one of the following keywords:
+INPUT - Read only from sequential file
+OUTPUT - Write to a sequential fileAPPEND - Write to the end of a file
+ filename is an integer expression whose value is between 1 and  255

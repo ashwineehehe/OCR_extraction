@@ -1,0 +1,24 @@
+Computer Science : Grade 10     47Introduction
+Computer has become inseparable from 
+our life. It is not only different types of computers that have become part of our life but smaller devices like smartphones and gadgets have become an integrated part of our life. It has opened the door to an infinite amount of information stored in the clouds and, thus, many opportunities. 
+Computer is no more a machine sitting 
+on our desk or our lap. There is no sector of society where com puter or information 
+technology related products are not used. It is now a part of t he global system of cyber. 
+Almost all the computers are connected through the Internet. Wh en we are talking 
+about computer, now, we are talking about the cyberspace where the interconnection 
+of computers throughout the world makes a virtual world of info rmation system. 
+Computer security means protecting our computer and its content  from damage, theft 
+or misuse and action to prevent such incidents. The expansion a nd interconnection of 
+computing system globally has also increased threat in computer  security. Nowadays, 
+computer security becomes a part of broader cyber security. At the present time, almost 
+everything is connected to the Internet and provides services o nline which include banks, 
+government offices, universities, companies and almost everythi ng. This increases the 
+motivation of the culprits to steal information, resources and even money from the 
+banks. That has also increasesd the need of knowledge about cyb ersecurity, commitment 
+to abide by it and legal provisions to prevent and penalize cri mes related to the cyber 
+world. Computer security includes security of:
+ data and information – stored or being transferred
+ computer programs and applications
+ credentials
+Unit 1.3
+Computer Security

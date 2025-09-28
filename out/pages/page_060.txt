@@ -1,0 +1,25 @@
+Computer Science : Grade 10     53controls the traffic flow between the Internet 
+and private network or private computer on the basis of a set of user-defined rules. Firewalls shelter the computer network of an organization against unauthorized incoming or outgoing access and provide the best network security. Firewall can be a hardware firewall, software  firewall or firewall 
+incorporated in Operating System such as Windows Firewall. An O S incorporated 
+firewall is a component of the Operating System and we can enab le its operation by 
+turning its access on. We can enable Windows firewall in our co mputer to protect it 
+from unwanted traffic from the Internet. 
+d. Cryptography
+We share data and information with other people and institution s through the Internet. 
+There are many ways we can share files- we can send them as ema il attachments, we 
+can share them from online storage spaces. We can also share th em from websites. There 
+are data presented in the form of webpages, downloads from and upload to the HTTP 
+or FTP sites and exchange of data using online forms.
+There is a great risk that these data we have shared through th e Internet are accessed 
+by unauthorized users from cloud storage or they are intercepte d by hackers during 
+the transmission. There are also risks that the message or mult imedia like: pictures 
+or video clips that we share, post or stream are copied or reco rded by other party and 
+misused. There are many instances that the private, sensitive o r objectionable picture 
+or video clips that we share with our social media friends are captured or recorded and 
+misused. So the rule of thumb, is not to share personal and obj ectionable data through 
+social media or messaging apps. We will discuss different metho ds of stealing data in 
+the Internet in the following section. Here, let's discuss some  ways of securing data 
+while storing or transferring them online.
+We can protect our files with strong passwords so that the hack er cannot open it. A more 
+reliable way is to use cryptography.
+Cryptography is the study of secure communications techniques t hat allow only the

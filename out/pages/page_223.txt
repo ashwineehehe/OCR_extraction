@@ -1,0 +1,15 @@
+216        Computer Science : Grade 10c) Constants (eg: 10, 20),
+d) Strings (eg: “total”, “hello”),e) Special symbols (eg: (), {}),f) Operators (eg: +, /,-,*)
+C keywords (reserved word)
+Keyboardis a set of special words which are already defined for  some tasks. C has only 
+a set of 32 keywords, which have their predefined meaning and c annot be used as a 
+variable name. These words are also known as “reserved words”. 
+auto double int struct
+break else long switchcase enum register typedefchar extern return unioncontinue for signed voiddo if static whiledefault goto sizeof volatileconst float short unsigned
+Keywords in C Language
+C Character set 
+Character Set is a group of valid characters and symbols suppor ted by a programming 
+language. 
+A character denotes any alphabet, digit or special symbol used to represent information. 
+The below table shows the valid alphabets, numbers and special symbols supported 
+by C language.

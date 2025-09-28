@@ -1,0 +1,18 @@
+94        Computer Science : Grade 10Examples:
+i. (9A3)16 = (?)2
+4 digits combination = 0100 0100 1100
+Hexadecimal number = 9 A 3Binary equivalent = 1001 1010 0011(9A3)
+16 = (100110100011)2
+Rough
+8 4 2 1 8 4 2 1 8 4 2 1
+9 A=10 38 4 2 1 8 4 2 1 8 4 2 11 0 0 1 1 0 1 0 0 0 1 1
+ii. (B0D)16 = (?)2
+Hexadecimal number = B 0 D
+Binary equivalent  = 1011 0000 1101(B0D)
+16 = (101100001101)2
+Rough
+B=11 0 D=138 4 2 1 8 4 2 1 8 4 2 11 0 1 1 0 0 0 0 1 1 0 1
+11. Octal to Hexadecimal number system conversion
+To convert octal number to hexadecimal number follows the follo wing steps:
+a. Write binary triple equivalent to each octal number 
+b. Now, again form the group of four digits from right to left.c. Write respective hexadecimal number for each binary group.d. Give the result  base 16.

@@ -1,0 +1,13 @@
+Computer Science : Grade 10     249Project Work
+Accomplish the following tasks and prepare a project report as per the guideline below. 
+The report should include the following parts:
+a) Title page
+b) Acknowledgementc) Table of contentd) Problem statemente) Problem analysis f) Flowchartsg) Program Codeh) Output (Screenshots)i) Limitation of the programj) Conclusion
+Project 1:
+Develop a menu-based application in QBASIC to do different file  handling tasks. 
+Sample Menu:
+1. Display the records
+2. Insert new records3. Edit a record Enter Your Choice (1/2/3):4. Delete records5. Exit Choose [1-5]:
+Project 2:
+Develop a simple "Contact Management System" in QBASIC with the  following 
+features:

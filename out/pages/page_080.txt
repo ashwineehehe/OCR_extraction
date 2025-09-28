@@ -1,0 +1,16 @@
+Computer Science : Grade 10     73Introduction
+These days technology has become a part of our life. We can’t i magine a life without 
+Internet and Smartphones in urban areas and even in rural envir onments. Most of the 
+services like Email, Social Network, E-Commerce, Chats, on-dema nd videos, live 
+streaming etc. are becoming omnipresent and helping human being s to get connected 
+with each other and get their work done efficiently and effecti vely. Behind all these 
+services, there are many integrated technologies working togeth er like Cloud Computing, 
+Artificial Intelligence, Virtual Reality, IoT, etc. 
+1.5.1 Cloud Computing
+Due to increased number of users, and increased complexity of software systems, demand for hardware resources like processors, memory, storage, network, database, software and other services has also been increased. In order to address this demand, companies like Amazon, Microsoft, Google, etc. are providing very large server farms and data centres over the Internet to multiple customers, who pay only for the resources they use. Because org anizations using public 
+clouds do not own the infrastructure, they don’t have to make l arge investment in 
+their own hardware and software. Public clouds are ideal for sm all and medium-sized 
+businesses who can’t afford to fully develop their own infrastr ucture; for applications 
+requiring high performance, scalability, and availability.  Suc h model of computing in 
+which processing, storage, software and other services are prov ided as a shared pool Unit 1.5
+Contemporary Technology

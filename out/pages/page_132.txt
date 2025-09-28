@@ -1,0 +1,21 @@
+Computer Science : Grade 10     125Unfreeze Columns
+You can unfreeze columns on a datasheet. Follow the below steps  to unfreeze column(s):
+Step 1: Right-Click  on the column heading. A pop-up menu will appear.
+Step 2: Click on Unfreeze All Fields  option. 
+Adjusting Column Width
+In datasheet we can adjust the column width as required to fit the data in the field. In 
+some case field might contain the longer data that might not be  easily visible and in 
+other case field might contain the short data that taking unnec essary longer width. So, 
+to improve from this inefficient view of datasheet we have to a djust the column width. 
+This can be done in the following ways.
+Method #1
+By dragging the field sizing line from the right most corner of the field header.
+Method #2
+By double clicking on the field sizing line.
+Method #3:
+By setting the fixed width in a column width dialog box. 
+Step 1: Right-Click on the header of column.
+Step 2: Click on Field Width option. A Column 
+Width dialog box will appear.
+Step 3: Type the required width value.Step 4: Click on OK.
+GENDER ROLL NO NAME

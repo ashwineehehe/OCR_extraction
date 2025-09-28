@@ -1,0 +1,18 @@
+Computer Science : Grade 10     21 Heavy network traffic or increase in nodes will degrade perfor mance of network.
+ Terminators are necessary at both ends of the cable.
+Bus Topology
+2. Ring/Loop Topology 
+Ring topology forms a closed-loop as each computer is connected  to another computer 
+with the last one connected to the first is called ring topolog y. It uses fiber optic cable 
+to transfer data. Each and every computer has equal responsibil ities. A number of 
+repeaters are used for Ring topology with large number of nodes . Data is transferred 
+in a sequential manner.
+Advantages of Ring Topology 
+ In this topology all computers, in close loop, act as a client  or server to transfer 
+the information.
+ Transmitting network is not affected by high traffic or by add ing more nodes.
+ It is cheap to install or setup and expand.
+Disadvantages of Ring Topology
+ It is difficult for troubleshooting.
+ In ring topology, adding or deleting the computers disturbs th e network activity.
+ Failure of one computer disturbs the whole network in this top ology.

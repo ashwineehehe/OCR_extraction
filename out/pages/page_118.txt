@@ -1,0 +1,9 @@
+Computer Science : Grade 10     111Creating Table in MS-Access
+Follow the below steps to create a table:
+Step 1: From Create tab, click on Table Design button of Tables  group.
+Step 2: Add the required Field Name and Data Type.
+Step 3: Right click on the Table1 tab in the above figure. 
+Step 4: Type Table name. Click on OK.
+Note:  A field name can be up 40 characters long.
+Adding Fields in a table
+Follow the below steps to add a field in an existing table:Step 1: Open the database and open the table. Step 2: Right click on the field above which you want to add a new field.

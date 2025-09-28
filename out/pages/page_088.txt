@@ -1,0 +1,20 @@
+Computer Science : Grade 10     81 Google Drive is a file storage and synchronization service dev eloped by Google.
+ Apple iCloud is a cloud computing solution by Apple Computer I nc. that provides 
+cloud storage and apps for desktop and mobile devices.
+ IoT has become one of the most important technologies of the 2 1st century.
+ IoT is a system of interrelated computing device to exchange i nformation over a 
+network without human-to-human or human to computer interaction .
+Exercises
+1. Answer the following questions.
+a) What is the most futuristic technology?
+b) What are the advantages of cloud computing?c) What are the types of cloud computing services?d) List some areas where AI can help us and how?e) How is AI software different from other software?f) How can public get benefited from the e-governance services?g) Provide some example of e-governance services that exist in Nepal?
+h) What is IoT? Write any two importance of it.i) Give some examples of IoT devices and their applications?j) How do you think, IoT devices can help in our day to day lif e?
+2. Fill in the blanks.
+a) ………..clouds are ideal for small and medium-sized businesses.   
+b) …………. is a pure cloud computing service, with all the storag e found 
+online.
+c) Customers are billed according to the usages of computing po wer and 
+……………. 
+d) ……………. refers to systems or machines that mimic human intell igence 
+to perform tasks.
+e) The various types of ………..  display to experience virtual re ality.

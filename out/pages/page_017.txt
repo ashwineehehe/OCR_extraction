@@ -1,0 +1,15 @@
+10        Computer Science : Grade 103. Hub
+Hub is a network connectivity device with multiple ports for co nnecting different 
+computers on network. It connects computers in star topology. I t is simple, easier to 
+install, low in cost, as compared to other devices. It can rece ive or send information 
+between the computers. Nowadays, hub is replaced by a switch.
+Hub
+4. Switch 
+Switch is a network connectivity device which joins multiple co mputers together to 
+share information among them. It co-ordinate file server and co mputers. The selected 
+computer can get information through switch. It works faster th an hub.
+Switch 
+The difference between hub and switch are:
+Hub Switch
+It is cheaper than switch. It is more expensive than hub.
+It transmits data slower than switch. It transmits data faster t han hub.

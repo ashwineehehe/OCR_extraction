@@ -1,0 +1,27 @@
+112        Computer Science : Grade 10Step 3: Click on Insert Rows. A new blank field is inserted abo ve the selected field.
+Step 4: Type Field Name and Data Type.
+Deleting Fields in a table
+Follow the below steps to add a field in an existing table:
+Step 1: Open the database and open the table. 
+Step 2: Right click on the field which you want to delete.Step 3: Click on Delete Rows.
+Defining Data types
+Data type determines the kind of values that you can store in 
+the field. After you enter the valid field name, it allows a us er 
+to select the data type for the field. You can use the Data Typ e 
+property to specify the type of data stored in a table field su ch 
+as text for name field, number for class field, Date and time f or 
+DOB field etc. Each field can store data consisting of only a single data type. MS-Access supports the following data types: 
+Table - MS-Access Data types
+Data Type DescriptionMaximum   
+Data / SpaceDefault Field 
+Size
+Short TextUsed for text or combinations of text 
+and numbers, as well as numbers those don't require calculations, such as phone numbers.Up to 255 
+Characters255
+Long TextLengthy text or combinations of text 
+and numbers.Up to 64,000 
+Characters_
+NumberUsed for data to be included in 
+mathematical calculations.1,2,4 or 8 Bytes Long Integer
+  - ByteStores numbers from 0 to 255 
+without decimals.1 byte

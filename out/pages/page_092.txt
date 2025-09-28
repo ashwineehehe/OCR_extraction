@@ -1,0 +1,19 @@
+Computer Science : Grade 10     85understand binary number system like this way computer can't un derstand decimal 
+number system. So there are different methods to convert one nu mber system to another 
+as follows: 
+1. Decimal to Binary Number System Conversion
+To convert decimal number to binary number follows the followin g steps:
+a. Divide the given decimal number by 2 and write down the rema inder.
+b. Divide quotient by 2 and again write down the remainder.c. Repeat the process until quotient becomes zero.d. Write the remainders from bottom to top.
+Examples:
+i. (46)10 = (?)2
+2 46 Remainder
+22 3 021 1 125 122 121 0
+01
+(46)
+10 = (101110)2
+ii. (25)10 = (?)2
+2 25 Remainder
+21 2 126 023 021 120 1
+(25)
+10 = (11001)2

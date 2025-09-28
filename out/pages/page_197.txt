@@ -1,0 +1,20 @@
+190        Computer Science : Grade 10Note: When you open an existing file in APPEND mode, the same file wi ll be opened. 
+If the file does not exist, then it creates a new file as by OU TPUT mode.
+Example #4
+OPEN “STAFF.DAT” FOR INPUT AS #1
+ It opens the existing file “STAFF.DAT” to read records from th is file.
+Note:  The error message will be shown if the file does not exist. 
+Alternative Syntax of OPEN Statement
+We can use OPEN Statement in alternative way as well. 
+Syntax:  PEN <filemode>, #<file number >, <filename> 
+Example #5:
+OPEN “O”, #1, "MARK.DAT”   - Opens the file in output mode.
+OPEN “I”, #1, “MARK.DAT”  - Opens the file in input mode.
+OPEN ”A”, #1, “MARK.DAT”  - Opens the file in append mode.
+b) Storing Records into a Data File 
+Follow the below steps to store records into a data file:
+i) Open the file in output mode for new file and open the file in append file if you 
+want to add records in an existing file
+ii) Ask the data from the user
+OPEN “ MARKS.DAT” FOR OUTPUT AS #1 
+INPUT “NAME”, N$INPUT “ADDRESS”, A$ INPUT “ENGLISH”, EINPUT “MATH”; MINPUT “SCIENCE”; S

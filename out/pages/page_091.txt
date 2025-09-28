@@ -1,0 +1,26 @@
+84        Computer Science : Grade 10Decimal number system has base 10 as it uses 10 digits from 0 t o 9. In decimal number 
+system, the successive positions to the left of the decimal poi nt represent units, tens, 
+hundreds, thousands, and so on.
+Each position represents a specific power of the base (10). For  example, the decimal 
+number 539 consists of the digit 9 in the units position, 3 in the tens position and 5 in 
+the hundreds position. Its value can be written as
+(539)10 =(5×100)+(3×10)+(9×1)
+  = (5×102) + (3×101) + (9×100)
+  = 500 + 30 + 9  = 539
+2. Binary Number System 
+The number system that is used in computer system to hold any d ata on bits is the 
+binary number system. Binary number system has base 2 as it use s 2 digits 0 and 1. For 
+example 100012 , 111012 , 1012 , etc.
+3. Octal Number System
+The number system that is used in computer system to hold any d ata on byte is the 
+octal number system. Octal number system has base 8 as it uses 8 digits from 0 to 7. 
+For example 1208 , 65708 , 320708 , etc.
+4. Hexadecimal Number System
+The number system that is used in computer system to hold any d ata is the hexadecimal 
+number system. Hexadecimal number system has base 16 as it uses  16 digits (10 digits 
+from 0 to 9 and 6 letters from A to F). Letters represent the n umbers starting from 10 
+that is A = 10, B = 11, C = 12, D = 13, E = 14 and F = 15. For example (7A2)16, (1AC)16, 
+(56B)16, (BOD)16 etc.
+Number System Conversion
+People commonly use decimal number system in their daily life. Computer use binary, 
+octal and hexadecimal number system according to its model or b rand. We cannot easily

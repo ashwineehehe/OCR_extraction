@@ -1,0 +1,11 @@
+90        Computer Science : Grade 10Decimal Hexadecimal Octal Binary
+00 0 0
+11 1 122 2 1 033 3 1 14 4 4 1005 5 5 10166 6 1 1 07 7 7 1118 8 10 10009 9 11 1001
+10 A 12 1010
+11 B 13 1011
+12 C 14 110013 D 15 110114 E 16 111015 F 17 1111
+Binary Table
+7. Binary to Octal Number System Conversion
+To convert binary number to octal number follows the following steps:
+a. Arrange binary digits in group of three from right to left.
+b. Write respective octal number for each binary group.c. Give the result  base 8.

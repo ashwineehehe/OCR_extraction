@@ -1,0 +1,27 @@
+196        Computer Science : Grade 10LINE INPUT # statement
+Purpose:  a file I/O statement that reads an entire line without delimit ers from a sequential 
+file to a string variable
+Syntax:
+LINE INPUT #filenumber, stringvariable
+ filenumber is the number of an open sequential file
+ stringvariable will hold all characters from the current line of the sequential file
+Example:
+LINE INPUT #7, s$
+How to read all the records from a data file?
+INPUT # statement reads one record at a time. Therefore, we hav e to use a loop to read 
+all the records. The loop should be terminated after reading al l the records. 
+EOF (check end of file) 
+EOF means END of FILE. It is a function used to check whether t he record pointer 
+reaches at end of file or not. When you open a file in INPUT mo de, the record pointer 
+points the first record and it is moved to the second record on ce the first record is read 
+by INPUT # statement. In the same way, if the record reaches at  end of file, the EOF 
+function returns TRUE. 
+EOF Statement
+Syntax:
+EOF (file number) 
+iii) Display the records on output screen
+Once you read the records using INPUT # statement, they are sto red in variables. The 
+next step is to display the data on screen. You can simply use PRINT statement for this 
+purpose. 
+Example:
+PRINT n$, add$, a, b, c

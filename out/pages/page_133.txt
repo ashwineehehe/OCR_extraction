@@ -1,0 +1,23 @@
+126        Computer Science : Grade 10Adjusting Row Height
+In datasheet we can also adjust the height of row as required t o fit the records in the 
+row. This can be done in below mentioned two ways.
+Method #1
+By dragging the row sizing line from the bottom most corner of the row.
+Method #2
+By setting the row height in a Row Height dialog box. 
+Step 1: Right-Click on the square box left to the required row.  
+A pop-up menu will appear.
+Step 2: Select Row Height option. A Row Height dialog box 
+will appear.
+Step 3: Type the required row height.Step 4: Click on OK.
+Sorting Records
+The process of arranging all the records in a table either asce nding or descending order 
+based on field or fields is known as sorting. 
+ Text types of data are sorted in alphabetical order (i.e. A to  Z or Z to A). 
+ Date and Time data are sorted from oldest to newest or newest to oldest.
+ Number/Currency types of data are sorted in smallest to larges t or largest to 
+smallest.
+Follow the below steps to sort data of Short 
+Text field:
+Step 1: Open the table in Datasheet 
+View.

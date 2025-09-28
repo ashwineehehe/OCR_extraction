@@ -1,0 +1,26 @@
+Computer Science : Grade 10     105Components of Database
+Table
+Database is composed of one or more tables. Tables are the buil ding block of database. 
+A single table is used to store data of a specific purpose or s ubject such as telephone 
+directory, book records in library etc. Since entire data is ma naged and kept in a table 
+for the future retrieval process it is also called the primary object of database. Table 
+stores large volume of data into rows called records and column  called field. When 
+fields and records are combined forms a complete table.
+Table - Book Records
+Code Book Name Level AuthorYear of 
+Publication
+B302 Computer Science Secondary Jyoti Jha 2009 AD
+B304 Elementary Maths Higher Secondary Keshav Pant 2010 ADC209 DBMS Bachelor Hari Bhattrai 2012 ADM405 Micro Economics Masters Govinda Rana 2007 AD
+Record
+A record or row contains information about single items in a da tabase. It is also called 
+tuple. For example, in Table – Book Records, all the informatio n about a book is record. 
+Here, the combination of Code, Book Name, Level, Author, Year o f Publication values 
+forms a record. 
+Code Book Name Level Author Year of Publication
+B302 Computer Science Secondary Jyoti Jha 2009 AD
+Field
+A field or column contains information about a certain type 
+for all records. It is also known as attributes. For example, i n 
+Table – Book Records, Code, Book Name, Level, Author, Year of Publication are the fields of book records table. Book Name
+Computer Science
+Elementary MathsDBMSMicro Economics

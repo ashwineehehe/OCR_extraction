@@ -1,0 +1,28 @@
+208        Computer Science : Grade 10as per his/her need.
+3. Write a program to ask students’ name, class, and marks secu red in three subjects. 
+Store the data in a sequential data file “RESULT. DAT” along wi th the total marks. 
+Make a provision to ask the user to enter another record.
+4. A sequential data file “student.dat” contains few records un der the fields Name, 
+English, Nepali & Computer. Write a program to add few more rec ords in the 
+same sequential data file.
+5. A sequential data file “EMP.DAT” contains name, post and sal ary fields of 
+information about employees. Write a program to display all the  information of 
+employee along with tax amount also (tax is 15% of salary)
+6. Write a program to create a sequential data file “Employee.D at” to store employees’ 
+Name, Age, Gender and Salary.
+7. Write a program to read the data from "INFO.DAT" that contai ns student name, 
+class, roll no. DOB and address. Write/copy all the data whose DOB is current 
+month to the data file "INFO.DAT".
+8. Read information as name, address, roll and salary from "SAL ARY.DAT" file 
+and display them.
+9. A sequential data file    ”sales.txt” has several records with fields item’s name, rat e 
+and quantity. Write a program that reads its first 10 records a nd displays them.
+10. A sequential data file “pass.dat” has several records havin g fields student’s name 
+and marks in English, Math and Computer. Write a program that r eads all the 
+records and displays only those records whose name starts with ‘A’ and also 
+counts the total number of records stored in the file.
+11. Write a program that asks item’s name, rate and quantity an d stores into “sales.
+txt”. The user can supply 10 records in each execution of the p rogram.
+12. A sequential data file “class.dat” has several records with  fields students’ name, 
+roll and class. Write a program that reads all the records and displays only those 
+records whose roll number is less than 10.

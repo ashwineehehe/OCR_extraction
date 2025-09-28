@@ -1,0 +1,18 @@
+Computer Science : Grade 10     213g) Modern Programs 
+h) DBMSi) Utilities etc.
+Data Types in C
+C Language supports two types of data: a) Basic Data Types b) Derived Data Types 
+Basic Data Types Derived Data Types
+Int (Integer) Arrays
+Char (Character) Pointers Float Structure Double Unions V oid Enums (Enumerations)
+Basic Data Types of C Language
+i) int (Integer)
+An Integer is a whole number either positive, negative or zero but no decimal values. 
+For example, 0, -5, 10
+Sub-types of Integer
+C supports the different types of integer. Different integer ty pes also have different ranges 
+upto which they can store numbers. These ranges may vary from c ompiler to compiler. 
+Below is list of ranges along with the memory requirement and f ormat specifies on 
+32-bit gcc compiler.
+Data Types Storage Size Range Format Specifier
+short int 2 Bytes -32,768 to 32,767 %hdunsigned short int 2 Bytes 0 to 65,535 %huunsigned int 4 Bytes 0 to 4,294,967,295 %uint 4 Bytes -2,147,483,648 to 2,147,483,647 %d

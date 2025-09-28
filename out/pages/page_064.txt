@@ -1,0 +1,21 @@
+Computer Science : Grade 10     57your data aren’t backed up. Backup is the system of 
+copying data and programs into another location or creating a duplicate copy of it’s in a secured place. Backups are essential to computer security system to save important data and programs from the accidental or intentional harm. Any organization that does not maintain backups of data and information would need to spend resources in recreating data if data is corrupted. Whe n data and software are 
+corrupted or lost, we can recover them from the backup copy. Ba ckups can be kept in 
+different locations such as hard disks, compact disc, external hard drive and on the cloud 
+(Internet). So, Backups are important methods of data and softw are security measures 
+against data corruption or loss. 
+1.3.5 Hardware Security
+Computer is made of electronic boards, chips, electromagnetic d evices like hard disk, 
+electromechanical parts like CPU Fan, DVD-Drive motors etc. The  hardware can be 
+damaged by:
+ dust dirt on mechanical parts;
+ water and moisture on the electronic circuits;
+ irregular electricity on the circuit boards;
+ overheating of the device 
+ fire burning the machine
+ theft of the computer and its devices
+ So, to protect the computer hardware we can take the following  measures;
+i. Regular Maintenance
+ Keep the computer room clean. 
+ Arrange regular maintenance of the 
+computer system and devices. During the periodic maintenance dust and dirt should clean off the computer’s devices, loose connections of e lectricity and

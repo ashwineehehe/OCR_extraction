@@ -1,0 +1,19 @@
+162        Computer Science : Grade 10Call by value
+Call by value is a method of calling a procedure in which actua l data are passed to 
+the calling procedure module. It is done by enclosing each para meter by a separate 
+parenthesis ( ).
+Example:
+DECLARE SUB display (n)
+CLSn = 5CALL display ((n))PRINT n;END==================SUB display (p)p = p + 5END SUB
+In the above program, while calling the sub-program 
+display , the parameter 'n' is passed 
+to the sub procedure display using call by value method. In the  sub module, value of 
+'n' is passed to sub module and stored in the local variable 'p'. When the value of 'p' 
+is increased by 5, the change occurs in the variable 'p' of sub module as 'p' does not 
+contain the reference of 'n'. 
+So, the value of 'n' is not increased by 5 and the output is: 5
+Formal and Actual Parameter
+Formal parameters are variables which are used to specify or de clare types of data to be 
+passed to the procedures either sub or function. A formal param eter is always variable(s).
+Actual or Real parameters are arguments which are used to pass real value or data to the 
+procedure. Actual parameters may be variables or constant value s. An actual parameter

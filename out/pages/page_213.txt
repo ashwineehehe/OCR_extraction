@@ -1,0 +1,8 @@
+206        Computer Science : Grade 10d) OPEN STUDENT.DAT for INPUT #1
+ DO WHILE NOT EOF (1)
+ INPUT NAME$, ADD$, TELNO$, AGE IF AGE is greater than 15 then PRINT NAME$, ADD$, TELNO$, AGE LOOP CLOSE #1 END
+e) REM to add record in an existing file 
+ CLS OPEN "Record.Dat" FOR OUTPUT AS #1 AA: INPUT "Enter Name, Class and  Roll No. "; Nm$, Cl, Rn INPUT #2, Nm$, Cl, Rn INPUT "More records "; Y$ IF UCASE$(Y$) = "Y" THEN GOTO aa CLOSE “Rrecord.dat” END
+4. Study the following program and answer the given questions:
+a) OPEN "data.txt" FOR OUTPUT AS #1
+ top: INPUT "Student's Name "; n$ INPUT "Class "; c INPUT "Roll "; r WRITE #1, n$, c, r INPUT "More records ?"; y$

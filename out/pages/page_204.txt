@@ -1,0 +1,13 @@
+Computer Science : Grade 10     197iv) Close the file
+Use CLOSE # statement to close the file.
+Let’s practice some file handling program in the computer lab.
+Program #1:
+REM Read data from a file
+OPEN "MARKS.DAT" FOR INPUT AS 
+#7
+CLSWHILE NOT EOF(7)        INPUT #7, n$, add$, a, b, c        PRINT n$, add$, a, b, cWENDCLOSE #7END
+The above program opens the file “MARKS.DAT” in input mode and read and displays 
+all the records on the screen.  
+Program #2:
+REM Read data from a file
+OPEN "MARKS.DAT" FOR INPUT AS #7CLSFOR i = 1 TO 5        INPUT #7, n$, add$, a, b, c        PRINT n$, add$, a, b, cNEXT iCLOSE #7END

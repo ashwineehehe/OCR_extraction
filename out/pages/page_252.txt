@@ -1,0 +1,15 @@
+Computer Science : Grade 10     245……….....
+d) ……………. is the name given to any variable, function etc.e) A group of valid characters and symbols supported by C langu age is called 
+……………. . 
+f) The printf() function is defined in ……………. header file.g) There are basically …………… types of arithmetic operations. h) C language has …………… keywords. 
+3. State whether the following statements are 'True' or 'False' .
+a) Top-Down Design is the process of breaking down the complex problem 
+into simpler ones. 
+b) Format specifier tells the type of data stored in a variable  during input and 
+output operations.    
+c) C is not a case-sensitive language. d) C Language has all the features of Object Oriented Programmi ng Language 
+such as Classes, Objects, Inheritance etc. 
+e) C language is far closer to the hardware than most other lan guages.  
+f) We use printf() function to ask data from keyboard. g) C is a Structured Programming Language.
+4. Re-Write the below programs after correcting the bugs.
+a) // Calculate sum of any three numbers #include <stdio.h> #include <conio.h> void main() {  clrscr();  int a,b,c,s;  printf ("Type any three numbers ");

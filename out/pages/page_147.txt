@@ -1,0 +1,21 @@
+140        Computer Science : Grade 102.5 Creating and Using Forms
+Forms
+Form is one of the MS-Access database objects that is primarily  used to create an 
+interface for entering data in a table or multiple linked table s. Forms are basically GUI 
+(Graphical Users Interface) using which users interact with MS- Access database. Form 
+also displays complete record one at a time, so you can view an d modify records using 
+the form. 
+Creating form by using the wizard
+The wizard enables you to select the fields from a table or mul tiple linked tables, layout, 
+and user interface for the form.   Follow the below steps to cr eate forms using the wizard 
+option:
+Step 1: Open the Access  database file. 
+Step 2: Click on Create  tab. 
+Step 3: Click on Form Wizard  button from 
+Forms  group. Form Wizard  dialog 
+box will appear.
+Step 4: Choose the required table from the Tables/Queries drop- down list.
+Step 5: A list of fields of the selected table will be displaye d. Now, you have to select 
+the fields that you want to keep in the form from the Available  Fields box. To 
+select fields as per the requirement, click on single arrow 
+  button to select

@@ -1,0 +1,24 @@
+Computer Science : Grade 10     137
+In the above table, one new record is added.
+Wildcard Characters and Operators in Query
+Wildcards/
+OperatorsExample Description
+? ?????UPIt represents a single character. ?????UP shows 
+the records from the specified field that has first any five character before UP.   
+*/ S* / Like S*Represents the number of characters. S* 
+retrieves the record from the field that starts from the character S.  
+# Represents any single digit, 0-9. 
+> >100Shows the record where the specified field is 
+greater than 100.
+> <200Shows the record where the specified field is 
+less than 200.
+>= >=100Shows the record where the specified field is 
+greater than or equal to 100.
+<= <=200Shows the record where the specified field is 
+less than or equal to 200.
+<> <>50Shows the record where the specified field is 
+not equal to 50.
+Between....
+AndBetween #02/04/10# 
+And #04/07/12#Shows the record between 02/04/10 to 
+04/07/12 date.

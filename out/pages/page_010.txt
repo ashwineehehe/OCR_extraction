@@ -1,0 +1,15 @@
+Computer Science : Grade 10     3
+Full Duplex Transmission Mode
+Components of Data Communication 
+The five basic components (data, sender, medium, receiver and p rotocol) are required 
+to make data communication. 
+Data (message) :  Data is to be communicated between sender and receiver. 
+Sender :  Sender is a device used to transfer data.
+Medium:  Medium is a channel through which sender and receiver make com munication.
+Receiver:  Receiver is a device used to receive data.
+Protocol:  Protocol is a set of rules followed by sender and receiver.
+Communication Media 
+A channel or path through which data and information are transm itted between connected 
+devices in a network environment is called communication media.  Communication media 
+is also called transmission media. It acts as a communication c hannel for connecting 
+different devices. Wire or wireless media is used for communica tion. The two main Data Communication

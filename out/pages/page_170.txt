@@ -1,0 +1,15 @@
+Computer Science : Grade 10     163can also be in the form of expression.
+Example:
+DECLARE SUB SUM (A, B)
+M=10N=20CALL SUM (M, N)END==================SUB SUM (P, D) S=P+D PRINT “Sum of Two numbers”; SEND SUB
+Local variable and Global variable
+A variable which is defined in a module and is not accessible t o any other modules is 
+known as local variable. It is only accessible to the module wh ere it is defined. Value 
+of local variable is destroyed when execution of module is over .
+Example:
+DECLARE SUB test ()
+CLSa = 10CALL testEND===========SUB test PRINT aEND SUBIn this example,
+M and N are actual parameters or Arguments
+A, P, B and D are formal parameters
+Output:
+     0The variable ‘a’ used in this program is a local variable and declared in main module. So, its scope is limited to main module only. It is not recognized in sub-module. That’s why the statement PRINT a statement displays 0 on the screen.

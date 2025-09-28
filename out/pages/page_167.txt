@@ -1,0 +1,18 @@
+160        Computer Science : Grade 10Executing sub-programs
+To run a sub-program, you need to use CALL statement in the mai n-module.
+CALL statement 
+Purpose: a statement that transfers control to another sub proc edure from main module.
+Syntax:
+CALL <name> [(<argument list>)]
+ name is the name of the SUB
+ argument list lists the variables or constants passed to the S UB
+Example:
+CALL Sum (P, Q)
+Let’s see the whole program now:
+DECLARE SUB Sum (a, b)
+CLSINPUT "First Number "; aINPUT "Second Number "; bCALL Sum (a, b)ENDSUB Sum (P, Q) c = P + Q PRINT "Sum = "; cEND SUB
+Output: 
+Type First Numer ? 45Type Second Number ? 6Main Module
+Sub ModuleDeclaration part
+Calling Sub-procedure
+Definition part

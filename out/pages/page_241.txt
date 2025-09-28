@@ -1,0 +1,12 @@
+234        Computer Science : Grade 10if … else statement
+The previous if statement executes the statement only if the gi ven condition is True. 
+This statement is used to check one or more condition and execu te the condition either 
+the condition is True or False. 
+Syntax :
+if (condition) 
+{ statements………….. }else { statements ………….. 
+}
+Example:
+#include <stdio.h>
+#include <conio.h>void main(){ int a; clrscr(); printf ("Type your marks "); scanf ("%d",&a); if(a>=40) {  printf ("You are Pass"); } else {  printf ("You are Fail"); } getch();}
+Output:

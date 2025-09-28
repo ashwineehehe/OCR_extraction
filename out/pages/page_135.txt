@@ -1,0 +1,9 @@
+128        Computer Science : Grade 102. Tick ( ) the correct answer.
+a) In a datasheet, what does each column represent?
+ i. Record ii. Field iii. Database iv. Tableb) In a datasheet, what does each row represent? i. Record ii. Field iii. Database iv. Tablec) A table structure can be modified in ……….. i.   Datasheet view    ii. Wizard      iii. Design view       iv. None of them
+d) The process of arranging all the records in a table either a scending or 
+descending order
+ i. Sorting ii. Indexing iii. Filtering  iv. All of them
+3. State whether the following statements are 'True' or 'False' .
+a) We cannot change the structure of a table once it is made.
+b) We can enter the data using datasheet view.c) You cannot unhide the hidden columns in a table.d) Data can be modified in datasheet view.e) Field with Memo, Hyperlink and OLE Objects data types cannot  be sorted.

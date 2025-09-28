@@ -1,0 +1,37 @@
+Computer Science : Grade 10     117Expression Example Description
+Validation expression for numbers
+< <100 Entered value must be less than 100.
+> >50 Entered value must be greater than 50.
+<> <>0 Entered value must be not equal to 0.
+<= <=100 Entered value must be less than or equal to 100.
+>= >=50 Entered value must be less than or equal to 50.
+= =10 Entered value must be equal to 10.
+Between .... 
+and ...Between 0 and 
+100Entered value must be within the range of 0 to 100.
+Validation expression for dates
+< # 1/30/2012 # Entered date must be before January 30, 2012.
+> # 1/30/2010  
+5:30 PM #Entered date must be after January 30, 2010 and 
+after 5:30 PM.
+<= #1/30/2012 # Entered date must be before or on January 30, 2012.
+>= # 1/30/2010  Entered date must be after or on January 30, 2010.
+> Date() Entered date must be after the current date.
+< Date() Entered date must be before the current date.
+> Now()Entered date must be today after the current time or 
+any other day in future.
+< Now()Entered date must be today before the current time 
+or any other day in past.
+Validation expression for texts
+LikeLike "B*"Here * represents zero or more characters. It checks 
+that the value starts with B (or b), followed by zero or more characters.
+Like "*up" It checks whether text ends with characters "up".
+Like "?????UP"Here? represents one character. It accepts 7 characters 
+and ends with UP.
+Like "####CSX"Here # also represents one character but it is number. 
+It accepts 7 characters and ends with CSX and preceded by five numbers.
+Like "[BO]????"It accepts 5 characters and first character is either 
+B or O.
+Like "[A-Z] [A-
+Z] [A-Z] [A-Z]It accepts four characters (Only letters). [A-Z] 
+represents characters ranges from A to Z.

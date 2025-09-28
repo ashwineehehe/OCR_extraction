@@ -1,0 +1,20 @@
+70        Computer Science : Grade 10Different modes of Electronic Payments
+a) Credit Card
+b) Debit Cardc) Smart Cardd) E-Moneye) Electronic Fund Transfer (EFT)f) E-Cheque
+Likewise, different forms of e-payment in Nepal include
+a) Credit Cards (introduced by Nabil Bank in 1990)
+b) Debit Cards (all commercial banks)c) Automated teller machines (introduced by Himalayan Bank Ltd.  in 1995)
+d) Electronic fund transfers at points of sale (EFTPOS)e) Internet banking (introduced by Kumari Bank Ltd. in 2002)f) Mobile banking; (introduced by Laxmi Bank Ltd. in 2004).g) Digital Wallet such as e-sewa, Khalti etc.h) Cash on Delivery (CoD) – if you don’t have any online paymen t system then you 
+can pay cash when you receive the product from delivery person.
+Summary
+ E-Commerce refers to the buying and selling of goods and produ cts over computer 
+communication network such as the Internet.
+ Technology used in E-Commerce includes E-mail, Fax, Online cat alogues and 
+shopping carts, EDI, Online Payment Gateway, Security tools, ne twork protocol 
+and different web services.
+ The three basic types of E-Commerce models are Business-to-Con sumer (B2C), 
+Business-to-Business (B2B) and Consumer-to-Consumer (C2C). 
+ Business-to-Consumer is conducted between merchant companies a nd individual 
+consumers. This is the most common e-commerce type.
+ Business-to-Business (B2B) e-commerce is conducted between com panies. 
+Individual customer cannot buy from this type of e-commerce.

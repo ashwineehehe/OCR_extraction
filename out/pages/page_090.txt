@@ -1,0 +1,23 @@
+Computer Science : Grade 10     83Many years ago, the concept of number system evolved when peopl e used their fingers, 
+sticks, pebbles, knots of rope and different symbols for counti ng and simple addition 
+or subtraction. In course of time, people use calculator device  and then computers for 
+calculation.  The group of digits or symbols used to express qu antities as the basis for 
+doing different calculations is called number system.
+Types of Number System
+Nowadays, different types of number system have developed. Numb er system is 
+differentiated by its base or radix. The base is defined as the  total number of digits 
+available in the number system. So, the number system is divide d into main four types 
+on the basis of base value. They are: 
+1. Decimal number system,
+2. Binary number system, 3. Octal number system and4. Hexadecimal number system.
+Numbers Systems
+Decimal Binary Octal Hexadecimal
+Digits: 0 to 9
+Base 10Digits: 0 to 1
+Base 2Digits: 0 to 7
+Base 8Digits: 0 to 9 and A to F
+Base 16
+Number System
+1. Decimal Number System
+The number system that we use in our day to day life is the dec imal number system. Unit 1.6
+Number System

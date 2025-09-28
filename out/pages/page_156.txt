@@ -1,0 +1,15 @@
+Computer Science : Grade 10     149f.  Prepare a report using wizard (use table staff in report).
+5(a) Create a database with the following structure and save it  under suitable 
+name.
+ Field Name Data Type
+ Roll Number (PK)
+ Name Text DOB Date/Time ENG Number NEP Number Science Number
+b. Add any five records to the table. 
+c. Create a query to display name, ENG and NEP fields. d. Increase marks of the subject Nepali (NEP) 5% of every stude nt. 
+e. Prepare a report consisting of Roll, Name, DOB and Nepali Fi elds.  
+6(a) Create a table ‘student’ having following structure:  
+ Field Name Data type
+ ROLL  Number (Primary key) NAME Text ADDRESS Text GENDER Yes/No DOB Dateb.  Add five records in the table.c Make a query ‘Disp’ to display all the records in ascending o rder by their 
+Names. 
+d. Create a query to display all the records having the Roll No  greater than 3.
+e. Create a report including all the fields using wizard.f. Delete all the male records using a delete query.

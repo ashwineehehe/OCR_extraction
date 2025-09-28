@@ -1,0 +1,15 @@
+Computer Science : Grade 10     5
+Twisted Pair Cable
+b. Co-Axial Cable 
+Co-axial cable is made of copper or aluminium wire with an inne r conductor surrounded 
+by an insulating layer and again surrounded by conducting shiel d. So it consists of two 
+conductors inner and outer conductors. It has high bandwidth an d noise immunity. It 
+is widely used in long-distance telephone lines. BNC and T conn ectors are the most 
+popular connector used in co-axial cable.
+Co-Axial Cable
+c. Fiber Optic Cable 
+Fiber optic cable is made of plastic or glass fiber to transmit  data. It uses light wave 
+to carry data signal from one end of the cable to other end. It  is of high quality and 
+transmits data signals at very high speed. It is more powerful than twisted pair cable and 
+co-axial cable. So it is widely used cable especially in ISP (I nternet Service Provider). ST 
+(Straight Tip) connector, SMA (Screw-Mounted Adaptors), SC (Sub scriber Connector)

@@ -1,0 +1,19 @@
+192        Computer Science : Grade 10c) Closing file(s)
+You must close the file after read or write into the data file.  CLOSE # statement is used 
+to close a data file.
+CLOSE statement
+Purpose:  a file I/O statement that concludes I/O to a file
+Syntax:
+CLOSE [[#]filenumber[,[#] filenumber]...]
+ If all arguments are omitted, all open files are closed
+ filenumber is the number of an open file
+Example #1:
+CLOSE #1 
+ It closes the file having file number #1.
+Example #2:
+CLOSE #1, #2 
+ It closes both files having file number #1 and #2. 
+Example #3:
+CLOSE
+ It closes all the files opened in the entire program.
+Now, let’s practice some programs in computer lab.

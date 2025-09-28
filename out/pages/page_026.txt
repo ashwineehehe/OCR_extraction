@@ -1,0 +1,19 @@
+Computer Science : Grade 10     19cost.
+ The cost of network operating system that manages the various clients is also 
+high.
+ It requires network administrator.
+Client-Server Network
+3. Centralized Network 
+In this network, the main computer is known as host or server c omputer. Workstation 
+is just used for input/output operations, which has no processi ng capabilities and are 
+connected to server or host computer. Linux or UNIX operating s ystem is used in 
+centralized network.
+Advantages of Centralized Network 
+ It saves cost of installation of network system. 
+ It secures all data and information on host computer which wor ks on IPOS (input 
+process output system).
+ Host Computer gives facilities like Disk storage and software to workstation. 
+Disadvantages of Centralized Network
+ The malfunctioning of host computer affects other workstation.
+ It takes long time for data processing.
+ It is difficult to add more workstation.

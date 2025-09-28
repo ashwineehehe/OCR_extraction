@@ -1,0 +1,26 @@
+Computer Science : Grade 10     185Lab Activities
+1. Write QBASIC programs using sub-procedure: 
+a) Write a program that asks any two numbers and find their dif ference using 
+a sub-procedure.
+b) Write a program using SUB…END SUB that asks the temperature in Celsius 
+and calculates its Fahrenheit equivalent. [Hint:[F=(9C)/5+32]
+c) Write a sub program to display numbers -10, -5, 0, 5, 10, …… ... up to  
+12th terms.
+d) Write a sub procedure program TRIANGLE( A, B, C) to input th ree angles 
+of a triangle and determine whether a triangle is right angle t riangle or not.
+e) Write a sub program to find smallest number among 3 differen t numbers.
+f) Write a sub program to check whether input number is prime n umber or 
+not.
+g) Write a sub program to supply percentage from the keyboard a nd print 
+grade. Use the following conditions to display the result.
+ Percentage   Grade
+ < 40   Fail >= 40 to < 60   C >= 60 to < 80   B > = 80 to <= 100   A > 100  Out of Range
+h) Create a sub procedure to display cube of the numbers betwee n 1 to 50.
+i) Create a sub procedure program REVERSE (S$) to display rever se of the 
+input string.
+j) Write a sub program PALIN ( ) to check whether input number is palindrome 
+or not using argument passing by value method.
+k) Write a program using SUB…END SUB to reverse an integer numb er input 
+by a user.
+l) Write a sub program to convert decimal number into its equiv alent binary 
+number.

@@ -1,0 +1,26 @@
+122        Computer Science : Grade 102.3 Entering and Editing Data 
+Table Datasheet and its Formatting
+Table datasheet is simply the display of records in row and col umn format. Using the 
+datasheet view, you can add, modify, search or delete records. There are mainly two 
+views of Table.
+a) Design View –  Related with table structure. You can add, edit or delete fiel d and 
+its properties.
+b) Datasheet View –  Related with records. You can add, modify, search or delete 
+records.
+Switching to Datasheet View:
+Follow the below steps to switch from Design View to Datasheet View:
+Step 1: Click on the Design Tab.
+Step 2: Click on View drop-down button from Tools 
+group.
+Step 3: Click on Datasheet View.
+Adding Records in a Datasheet
+After the table is created through design view option, you open  it in datasheet to enter 
+the records. Follow the below steps to add records in datasheet :
+Step 1: After you, open datasheet mouse cursor will be placed i n the first field of 
+first record. Type the required data in the field.
+Step 2: Press Tab or Arrow to move to the next field. Or, simpl y place the mouse 
+cursor in the desired field.
+Step 3: While entering the data in a field, next row for new record wil l be 
+automatically displayed. For example, if you are entering the r ecord in first 
+row, second row automatically appears. Repeat the above steps t o enter the 
+data in fields till required.

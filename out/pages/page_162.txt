@@ -1,0 +1,14 @@
+Computer Science : Grade 10     155Exercise
+1. Write the below programs in QBASIC: 
+a) Write a program that asks any number and checks whether it i s divisible by 
+3 or not.
+b) Write a program that accepts an alphabet and tells whether i t is a vowel or 
+a consonant.
+c) Write a program that asks student’s roll numbers and tells h im/her room 
+number where he/she has to sit to give the exam as below the cr iteria
+ Roll No. Room No. 1-10 5 11-20 6 22,25,29,31 7 Above 35 8 Others 9 d) Write a program that asks your name and displays it 10 times .
+e) Write a program to display the first 100 natural numbers wit h their sum.
+f) Write a program to generate the following series:
+i) 1,4,7, …, up to 10th termsii) 100,95,90,85,…..,5iii) 1,2,4,8,16,…., up to 10th termsiv) 1,2,4,7,11,16,22, … , up to 10th termsv) 1,4,9,16,…, up to 10th termsvi) 1,8,27,64,…, up to 10th termsvii) 999,728,511,342,…, up to 10th termsviii) 1,11,111,1111,1111ix) 1,2,3,5,8,13,21,…, up to 10th terms
+g) Write a program that checks whether the supplied number is p alindrome or 
+not. [Note: Example of palindrome number is 424]

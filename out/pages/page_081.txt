@@ -1,0 +1,26 @@
+74        Computer Science : Grade 10of virtualized resources is called cloud computing. 
+Companies offering these computing services are called cloud pr oviders and typically 
+charge for cloud computing services based on usage, similar to how we paid the bill 
+for water, electricity, telephone at home. Some of the cloud pr oviders are Amazon 
+AWS, Microsoft Azure, Google Cloud, IBM Cloud, VMware Cloud, Or acle Cloud and 
+Alibaba Cloud.
+You are probably using cloud computing right now, even if you d on’t realise it. If you 
+use an online service to send an email, edit documents, watch m ovies or TV , listen to 
+music, play games or store pictures and other files, it is like ly that cloud computing is 
+making it all possible behind the scenes.
+Here are a few of the things you can do with the cloud
+ Create new apps and services,
+ Store, back up and recover data,
+ Host websites and blogs,
+ Stream audio and video,
+ Deliver software on demand.
+Examples of Services over Cloud
+Microsoft Office 365:  Internet versions of Word, Excel, 
+PowerPoint, and OneNote accessed via your Web browser without installing anything.
+Google Drive:  This is a pure cloud computing service, with 
+all the storage found online. So it can work with the cloud apps  
+like: Google Docs, Google Sheets,  and Google Slides . Google 
+Drive is also available on more than just desktop computers; yo u 
+can use it on tablets like the iPad or on smartphones, and ther e 
+are separate apps for Docs and Sheets, as well. In fact, most o f 
+Google's services could be considered cloud computing; Gmail, Google Calendar, Google Maps, and so on.

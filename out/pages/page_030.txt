@@ -1,0 +1,21 @@
+Computer Science : Grade 10     23
+Star Topology
+The Internet and its services
+Internet is a network of networks. The worldwide connection of computer networks that 
+use TCP/IP protocols to communicate with one another using wire  or wireless media 
+as well as network devices is called the Internet. 
+Internet was originated in 1969 AD by ARPANET (Advanced Researc h Project Agency 
+Network). ARPANET provides communication among various bodies o f government 
+which was developed by United States Department of Defense. 
+In 1992 AD, the Internet was openly used throughout the world. In Nepal, Internet 
+service was started by Mercantile Company in 1994 AD.
+Internet Services
+Internet is the interconnection of computers that are spread al l over the world. It is used 
+to get information and is used in many sectors such as educatio n, business, entertainment, 
+news, etc. The main internet services are as follows:
+1. World Wide Web
+World Wide Web was developed by Tim-Berners-Lee of European Lab oratory for 
+Particle Physics; Switzerland in 1989 AD tested on 200 computer s. 
+It is also called the web. It is a term used to describe the in terlinked collection of 
+hypertext documents and multimedia content available on interne t. Web is a collection 
+of internet host systems that make these services available on the Internet using the

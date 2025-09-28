@@ -1,0 +1,20 @@
+202        Computer Science : Grade 10g) SHELL
+Purpose:  To execute a DOS command
+Syntax:
+SHELL [commandstring]Example 1:SHELL
+[It displays the DOS prompt window. Now, you can run any DOS co mmand]
+Example 2:
+SHELL "dir/p"
+[It executes the DOS  command "dir/p"  from QBASIC window without opening 
+DOS prompt windows and displays the list of files and sub-direc tories from the 
+current location page wise.]
+h) SYSTEM 
+This command is used to close QBASIC program window.
+Example: SYSTEM
+A sample program using file management commands in File handlin g:
+Program #1:
+A sequential data file “class.txt” has several records having f ields student’s name, class 
+and roll number. Write a program to copy all the records from “ class.txt” into another 
+new file “student.txt”.
+OPEN "class.txt" FOR INPUT AS #1 
+OPEN "student.txt" FOR OUTPUT AS #2 WHILE NOT EOF (1) INPUT #1, N$, C, R WRITE #2, N$, C, R

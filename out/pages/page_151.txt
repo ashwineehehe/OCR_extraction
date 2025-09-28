@@ -1,0 +1,13 @@
+144        Computer Science : Grade 10Step 5: A list of fields of the selected table will be displaye d. Now, you have to select 
+the fields that you want to keep in the form from the Available  Fields box. To 
+select fields as per the requirement, click on single arrow 
+  button to select 
+a single field or you can also select all the available fields at once by clicking 
+on double arrow 
+  button. After selecting fields click on Next button
+Step 6: On the next wizard screen, you can further group record s in the report by a 
+particular field. To group by a field, click the field and then  click the arrow 
+button. You can select several grouping levels in the order you  want them. 
+Then click Next to move on.
+Step 7: The wizard then asks 
+whether you would like to sort the records in the report as in the below figure If you want to sort the records by a particular field or fields, open the top drop-down list and select a field by which to sort. Click Next to move on.

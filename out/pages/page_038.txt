@@ -1,0 +1,11 @@
+Computer Science : Grade 10     31 i) CAN ii) MAN iii) WAN iv) SAN
+d. A term relating to sending data to a satellite is…… i) downlink ii) modulate iii) uplink iv) downloade. Which communication media is the highest bandwidth?  i) Twisted pair  ii) Co-axial cable iii) Fiber optics  iv) Microwavef. Which is the service of Internet?  i) IRC ii) Telnet iii) Email iv) All of aboveg. Which is bounded media?  i) fiber optic ii) microwave iii) infrared iv) laserh. ……… is used to transfer file from one computer to another th rough Internet. 
+ i) FAQ ii) IRC iii) FTP iv) TPFi. Which is the service of remote login?  i) Video Conference ii) FTP iii) Telnet  iv) TCP/IPj. The connection pattern of computers in network is……. i) protocol ii) topology iii) twisted pair iv) all of themk. Which is the network software? i) POP ii) FTP iii) TCP/IP iv) Unix
+5. Fill in the blanks.
+a) ………..is a unidirectional mode of data transmission.b) BNC and T connectors are the most popular connector used in ……………. 
+cable.
+c) ……………. are used to amplify the signal for long distance comm unication 
+in microwave.
+d) The interconnection of many computers to share information i s 
+……………….
+e) NIC stands for………………

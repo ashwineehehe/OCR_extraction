@@ -1,0 +1,14 @@
+Computer Science : Grade 10     61to avoid irregular electric supplies.
+ Frequents power cuts not only may cause damage to the computer  hardware but 
+also causes data loss.
+Exercises
+1. Answer the following questions.
+a) What is computer security?
+b) Define hardware security.c) What is data and information security?d) List some points about how we can protect our data.e) What is a backup? Why is backup vital to computer security s ystem?
+f) Write down any six possible threats to computer security.g) What is the password? Why is password used in a computer?h) Define Encryption and Decryption.i) What are the security threats? Explain any two in brief.j) What are malicious codes?k) Define antivirus software with four examples.l) Define Firewall with examples.m) What is biometric verification?n) Write down any four preventive measures of computer hardware  security.
+o) Point out any four computer software security measures.p) What is software security? Write any four measures of hardwa re security.
+q) What is a power protection device? Write its role in compute r security.
+r) Why is it important to protect computer system from dust?
+2. Write the full form of.
+i) CD ii) DVD iii) IoT iv) HTTP v) PIN
+vi) PC vii) NA V viii) AMC ix) CPU x) UPS

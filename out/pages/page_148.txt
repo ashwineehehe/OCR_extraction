@@ -1,0 +1,14 @@
+Computer Science : Grade 10     141a single field or you can also select all the available fields at once by clicking on 
+double arrow 
+  button. After selecting fields click on Next button.
+Step 6: Select the desired layout. In this example, Columnar is  chosen. Click Next.
+Step 7: Type the title of the form. In this example, Marks_Form s is typed. 
+Step 8: Click on Finish button.Now, the form for the Marks table is created as below:
+    
+Click here and type 
+to edit field values
+New (blank) Record
+Last Record
+Next RecordPrevious 
+RecordFirst 
+Record

@@ -1,0 +1,19 @@
+Computer Science : Grade 10     17
+Wide Area Network
+Network Architecture/Model
+Network architecture defines how the computer communicates and interacts with each 
+other on network. It is combined form of topologies and data tr ansmission mode between 
+the different computers in the network. The three types of netw ork architecture are:
+1. Peer to Peer Network 
+In this type of network, all nodes on the network have an equal  relationship with each 
+other. It is also called workgroup. It can share data, hardware  and software with each 
+other. It is suitable for a small area such as small offices, s mall room, building, etc. It 
+uses many operating systems such as Windows 2000, Windows 8, Ma cintosh Operating 
+System etc., have built-in features to support peer to peer net work.
+Advantage of Peer to Peer Network
+ All resources and contentions can be shared in this network.
+ System administrator is not required and each user can control  their shared 
+resources.
+ The failure of one computer doesn't affect the functioning of other peers.
+Disadvantages of Peer to Peer Network
+ It is difficult for administrator and control as resources are  decentralized in this

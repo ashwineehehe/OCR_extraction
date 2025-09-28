@@ -1,0 +1,27 @@
+Computer Science : Grade 10     101k. Octal to Hexadecimal Conversion.
+ i. (64)8 ii. (124)8 iii. (205)8 iv. (5434)8 v. (1150)8
+ vi. (345)8 vii. (734)8 viii. (7314)8
+l. Hexadecimal to Octal Conversion.
+ i. (894)16 ii. (1AC)16 iii. (BAD)16 iv. (10001)16 v. (AB6)16
+ vi. (B00)16 vii. (ABC)16
+3. Calculate the following as indicated.
+a. Perform the following binary addition. i. (10100)
+2 + (1101)2 ii. (1011)2 + (1101)2
+ iii. (10111)2 + (1111)2 iv. (1110)2 + (1110)2
+ v. (10100)2 + (10011)2 vi. (111001)2 + (101100)2
+ vii. (100111)2 + (11010)2 viii. (100100)2 + (110011)2
+b. Perform the following binary subtraction. i. (1100)
+2  - (1000)2 ii. (1100)2 - (100)2
+ iii. (10100)2 - (110)2 iv. (101100)2 - (10011)2
+ v. (1100111)2 - (1011)2 vi. (110011)2 - (10100)2
+ vii. (100100)2 - (11010)2 viii. (1000010)2 - (110101)2
+c. Perform the following binary multiplication. i. (110)
+2 × (11)2 ii. (101)2 × (10)2
+ iii. (111)2 × (11)2 iv. (1100)2 × (101)2
+ v. (11010)2 × (110)2 vi. (101100)2 × (100)2
+ vii. (11001)2 × (1100)2 viii. (11000)2 × (1001)2
+d. Perform the following binary division. i. (111)
+2  ÷ (10)2 ii. (10110)2 ÷ (10)2
+ iii. (1101)2 ÷ (11)2  iv. (101101)2 ÷ (101)2
+ v. (111010)2 ÷ (110)2 vi. (100101)2 ÷ (110)2
+ vii. (1000100)2 ÷ (1100)2 viii. (1110011)2 ÷ (1010)2

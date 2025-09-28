@@ -1,0 +1,19 @@
+150        Computer Science : Grade 10Review of QBASIC Programming
+Introduction to QBASIC
+QBASIC (Quick Beginner’s All-purpose Symbolic Instruction Code)  is a high-level 
+programming language developed by Microsoft Corporation in 1985 .  It is a modular 
+programming language, where program is divided into different m odules or procedure. 
+QBasic is simple and easy to learn. It uses English like keywor ds and mathematical 
+symbols to write a program.
+Different Control Statements
+Branching
+i) IF … ELSEIF … END IF statement
+ii) SELECT ... END SELECT statement
+Looping
+i) FOR … NEXT statementii) DO … LOOP statementiii) WHILE … WEND statement
+Lab Activities
+Program #1
+Program to display first 100 natural numbers:
+REM To display first 100 natural numbersCLSFOR i = 1 TO 100        PRINT i;NEXT iEND
+Note: Re-write the above program using other looping statements .Unit 3.1
+Programming in QBASIC

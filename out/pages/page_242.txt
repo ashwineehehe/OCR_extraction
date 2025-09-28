@@ -1,0 +1,5 @@
+Computer Science : Grade 10     235In the above program, if the value of a is greater than or equa l to 40 then the message 
+“You are Pass” will be printed, otherwise, the program shows “Y ou are Fail”.
+Example of Logical Calculation #1
+//Check ODD or EVEN#include <stdio.h>#include <conio.h>void main(){ clrscr(); int n; printf("Type any number "); scanf("%d",&n); if (n%2==0) {  printf ("\nIt is even."); }else{  printf ("\nIt is odd."); } getch();}
+Output:

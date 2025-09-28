@@ -1,0 +1,18 @@
+Computer Science : Grade 10     99 Hexadecimal number system has base 16 as it uses 16 digits (10  digits and 6 
+letters, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, F).
+ Computer uses binary, octal and hexadecimal number system acco rding to its 
+model or brand.
+ A bit is the smallest unit of information on computer.
+Technical Terms
+Number system : A set of symbols used to express quantities
+Binary number : Number system consisting of digits 0 and 1Octal number : Number system consisting of digits 0 to 7Decimal number : Number system consisting of digits 0 to 9Hexadecimal number : Number system consisting of 16 digits (0 t o 9 and 6 letters-A 
+to F)
+Base : The total number of digits available in the number syste m
+Byte : The combination of eight bits
+Exercises
+1. Answer the following questions.
+a) What is the number system? b) Define base or radix of the number system.c) What is hexadecimal number system?d) What is computer word?e) Write different types of number system.f) How many bytes are there in 2GB?
+2. Convert the given numbers as indicated.
+a. Decimal to Binary Conversion.i. (45)
+10 ii. (88)10 iii. (180)10 iv.(207)10 v. (444)10
+vi. (875)10 vii. (1406)10 viii. (920)10 ix. (2090)10 x. (555)10

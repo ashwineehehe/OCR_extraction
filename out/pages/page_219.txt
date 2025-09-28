@@ -1,0 +1,19 @@
+212        Computer Science : Grade 10d) Case Sensitive 
+C is a case-sensitive programming language. It understands the capital alphabets and 
+small alphabets as different values. For example, “Computer” an d “COMPUTER” are 
+different values for C Language. 
+e) Extendable 
+C is also an Extendable Programming Language.  We can develop f unctions in C 
+Language and can be added in library for the purpose of using i n other programs.
+Limitation of C Language 
+C has some limitation though it is a powerful programming langu age. Some of its 
+limitation are: 
+a) No Run Time Type Checking b) Does not support object oriented programmingc) C doesn't have the feature of reusability of source code ext ensively 
+d) C language has only 32 Keywordse) C provides no data protectionf) C compilers can only identify errors and are incapable of ha ndling exceptions 
+(run-time errors).
+Application of C Language 
+C was initially used for system development work, in particular , the programs that 
+make-up the operating system. It is mainly because it produces code that runs nearly 
+as fast as code written in assembly language. But C language is  not limited to develop 
+system software. 
+a) Operating System b) Language Compilers/Interface c) Assemblers d) Text Editors e) Print Spoolers f) Network Devices

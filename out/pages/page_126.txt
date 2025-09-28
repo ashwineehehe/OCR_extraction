@@ -1,0 +1,22 @@
+Computer Science : Grade 10     119Table - Indexed property settings
+Setting Description
+No No indexing.Yes (Duplicates OK) The index allows duplicates.Yes (No Duplicates) The index does not allow duplicates.
+Summary
+ MS-Access is DBMS software developed by Microsoft Corporation.  It is 
+distributed with MS-Office package.
+ Tables, Queries, Reports and Forms are the four main objects o f MS-Access 
+database.
+ Tables are the primary building block of database.
+ Data type determines the kind of values that you can store in the field.
+ Data Type supported by MS-Access are Short Text, Long Text, Nu mber, Date/
+Time, Currency, AutoNumber, Yes/No, OLE Object, Hyperlink, Atta chment and 
+Lookup Wizard.
+ Primary Key is a special field or group of fields in the table  that uniquely identifies 
+each record from the database. 
+ Caption is the alternative name given for any field.
+ Indexed property speeds up searching and sorting of records ba sed on a field. 
+Exercises
+1. Answer the below questions
+a) List any four features of MS-Access. 
+b) What is a database? Give any two examples.c) What is database object? List any four database objects.d) What does data type? Name any four data types in MS-Access.e) Which data type is used to store numeric characters or speci al symbols in 
+MS-Access?

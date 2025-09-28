@@ -1,0 +1,18 @@
+Computer Science : Grade 10     215Declaring double type variable
+double x;x = 67823.34456;
+iv) char
+It holds only one character at a time. 
+Data Types Storage Size Format Specifier
+char 1 Byte %c
+Declaring char type variable
+char m; 
+void 
+void means “nothing” or “null value”. We cannot create any vari able of void type.
+For example, void hello (void) {………………….}The above function “hello” does not require any parameter and a lso does not 
+return any value. 
+C Token
+C tokens are the basic buildings blocks in C language which are  constructed together to 
+write a C program. Each and every smallest individual unit in a  C program are known 
+as C tokens.
+C tokens are of six types. They are:a) Keywords (eg: int, while),
+b) Identifiers (eg: main, total),

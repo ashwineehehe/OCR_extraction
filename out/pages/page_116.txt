@@ -1,0 +1,14 @@
+Computer Science : Grade 10     109tables. Forms are also used to display the information in speci fic manner, as well as it 
+permits user to add, modify and delete data in a table. Primari ly, fields in the table or 
+query are made available to place in the forms that we create. 
+d) Reports
+Reports are the presentation of information in desired format. Reports are generally 
+created for the printing purpose of any desired information. Wi th Access, we can create 
+reports of any table or query. For example, report card of your  final examination.
+Starting MS-Access
+Follow the below steps to run MS-Access:
+Step 1: Press Windows Key and R at the same time. Run window ap pears.
+Step 2: Type ‘msaccess’ as shown in the figure alongside.Step 3: Finally click on OK button.
+Creating a new database file
+When MS-Access is started, it gives user a choice of either cre ating a new database 
+or opening an existing database. Follow the below steps to crea te a new database file:

@@ -1,0 +1,9 @@
+Computer Science : Grade 10     1772. Write the syntax and use of the following statements:
+a) DECLARE statement
+b) FUNCTION ... END FUNCTION statementc) SUB ... END SUB statementd) CALL statemente) COMMON SHARED statementf) SHARED statement
+3. Write down the output of the below programs:
+a) DECALRE SUB Series ()
+ CALL Series
+ END ================ SUB Series  X = 1  Y = 1 FOR Z = 1 TO 4 PRINT X;  Y = Y + 1  X=X*10+Y NEXT Z END SUB
+b) DECLARE SUB result (A$)
+ A$ = “education” CALL Result (A$) END ================ SUB Result (A$)

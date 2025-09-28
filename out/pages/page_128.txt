@@ -1,0 +1,14 @@
+Computer Science : Grade 10     1214. Match the following
+a. Group A  Group B
+ Number i. 255
+ Yes/No ii. 8 Bytes Currency iii. Long integer Text  iv. 1 bit   v. Short integer
+b.   Group A  Group B
+ Data Redundancy i. Error message Validation Text ii. Pattern of data in a field Input Mask iii. Lookup wizard Validation Rule iv. Data duplication   v. Limits the values 
+C.  Group A  Group B
+ Indexing data i. Retrieves data  Long text ii. Caption FoxPro iii. Memo field Label for a field iv. DBMS   v. Searching fast
+5. Write the most appropriate technical term of following state ments.
+ Field property that limits the values that can be entered into  a field
+ The value automatically enters for the new record
+ A field or a group of fields that uniquely identifies the reco rds in database.
+ A message displayed after data is entered and checked into a f ield.
+ Field property that defines label for the field

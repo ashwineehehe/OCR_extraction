@@ -1,0 +1,21 @@
+148        Computer Science : Grade 102(b) Create a form and add any 10 records using it.
+3(a) Create a database named 'Employee' and table named 'Record s' with 
+the following structure:
+ Field Name Data Type
+ Name Text
+ Post Text Salary Number DOB Date/Time Extra Memo
+3(b) Add any five records in the above table.
+c.  Make a Query “Query1” that displays all the records whose p ost is  
+“Manager”.
+d.  Make a Query “Query2” that displays all the records whose s alary is 
+greater than 10000 and less than 50000.
+e.  Make a Query “Query3” that increases the salary of every em ployee 
+by 3000 in the table.
+4(a) Create a database named 'company' and table named "staff"' with  the 
+following structure:
+ Field Name Data Type
+ ID Auto number (PK) Name Text Address Text DOB Date/Time Marital status Yes/No Salary Number
+b. Create a form and add any 10 records using it.
+c. Prepare a query to display all the unmarried staff.d.  Prepare a query to calculate the tax amount. Tax amount is 1% of  
+salary
+e.  Prepare an update query to increase Salary by 10% of all th e staffs.

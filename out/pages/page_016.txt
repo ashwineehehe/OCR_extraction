@@ -1,0 +1,23 @@
+Computer Science : Grade 10     93. The initial setup cost is very high to build computer networ k.
+4. Cybercrimes are originated from computer network.
+Basic Elements of the Network 
+Nowadays, the use of computer network is growing all over the w orld. So a computer 
+network is used for Internet, e-mail, chat, e-banking, etc. The  hardware, software and 
+medium are components of computer network. NOS (Network Operati ng System) and 
+application software are the software used as network software.  The hardware used in 
+the network are computer set, modem, hub, NIC card, bridge, rep eater, etc.
+1. NIC Card 
+NIC stands for Network Interface Card. It connects all computer s in network. It is 
+placed on expansion slot of the motherboard. It provides a port  on the back of system 
+unit to connect a computer in network. It controls flow of data  to and from computers in 
+network environment. It is used in LAN (Local Area Network). To ken ring and Ethernet 
+are the examples of NIC card. 
+NIC Card
+2. Connectors
+Connectors are used to connect communication media with network  devices. It provides 
+data communication through NIC card. The different types of con nectors are:
+ RJ- 45 connector for UTP cable
+ BNC connector for co-axial cable
+ ST connector for fiber optics cable
+RJ- 45 connector BNC connector ST connector
+Connector

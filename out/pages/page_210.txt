@@ -1,0 +1,12 @@
+Computer Science : Grade 10     203WEND
+CLOSE #1, #2 END
+Program #2:
+A sequential data file "records.txt" has several records having  fields Employees’ Name, 
+Post and Salary. Write a program to increase the salary of all employees by 10%. 
+OPEN "records.txt" FOR INPUT AS #1 
+OPEN "temp.txt" FOR OUTPUT AS #2 WHILE NOT EOF (1) INPUT #1, E$, P$, S WRITE #2, E$, P$, S*1.1 WEND CLOSE #1, #2 KILL "records.txt" NAME "temp.txt" AS "records.txt" END
+It’s not possible to update the records directly in QBASIC. So,  a temporary file “temp.
+txt” is created where all the records of “records.txt” are copi ed after increasing its salary 
+field by 10%. Finally, the original file “records.txt” is erase d and the temporary file 
+“temp.txt” is renamed as “records.txt”.
+Note: Press F6 key to switch between the Main Window and Immediate Wi ndow.

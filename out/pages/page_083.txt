@@ -1,0 +1,15 @@
+76        Computer Science : Grade 10human intelligence to perform tasks and can iteratively improve  themselves based on 
+the information they collect.
+AI technology is improving performance and productivity by auto mating processes or 
+tasks that once required human intelligence. 
+Some of the examples of AI are speech recognition (like Siri, M icrosoft Cortana, 
+Amazon Echo, Google Home etc.), spam email filter, self-driving  cars, face recognition 
+etc.  
+1.5.3 Virtual Reality (VR)
+In virtual reality, you experience a simulated environment that doesn’t actually exist, created through computer-based technologies that can give you a feel of near real world with all or some of your senses experiencing the virtually simulated environment. You can also interact with virtual objects within the virtual environment. You can swim with whales in oceans, fight with aliens, fly aeroplanes, visit distance places 
+without being there and much more within the VR. 
+These days, you can find various types of head-mounted display to experience virtual 
+reality. You can also experience virtual reality in specialized  cinema halls as well. 
+1.5.4 E-Governance
+E-Governance is a set of services provided by 
+the government to public via electronic media especially using Internet. Examples of such services include paying their taxes online, requesting various services from government though governmental websites, providing information to public via government’s websites. The basic purpose of e-governance is to simplify processes for all, i.e. government, citizens,

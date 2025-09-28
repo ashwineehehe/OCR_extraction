@@ -1,0 +1,18 @@
+8         Computer Science : Grade 10Nowadays, most of the countries use their own satellite to comm unicate.
+Satellite Communication
+Computer Network
+Computer network is a group of two or more computers and device s connected to each 
+other through wired or wireless media to exchange data and info rmation and share 
+hardware, software and other resources. In other word, the inte rconnection of many 
+computers to share information is called computer network. It c an share resources like 
+scanner, printer, hard disk, operating system software, applica tion software, etc. within 
+the networking computer. The services provided by computer netw ork are print service, 
+message service, application service, file service, database se rvice, etc.
+Advantage of Computer Network 
+1. A network connected computers can share hardware devices suc h as scanner, 
+printer, hard disk, etc.
+2. It can communicate and share information all over the world through Internet.
+3. Computer network supports centralized administration.4. Networking also provides the facility of data and software b ackup system.
+Disadvantage of Computer Network
+1. Computer network can be route for computer virus and malware  transmission.
+2. Skilled manpower is required to manage and operate computer network.

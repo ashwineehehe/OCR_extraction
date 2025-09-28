@@ -1,0 +1,29 @@
+186        Computer Science : Grade 10m) Write a program to check whether the input number is negativ e, positive 
+or zero using SUB …….. END SUB.
+n) Write a program to check whether the supplied number is perf ect square or 
+not using a sub procedure.
+o) Write a program to display only prime numbers between 1 and 500 using 
+a sub procedure.
+2. Write QBASIC programs using function-procedure: 
+a) Write a program to find the area of four walls using a funct ion procedure.
+b) Write a program to define a function procedure that returns simple interest.
+c) Write a program using a function procedure to check whether input number 
+is even or odd.
+d) Write a program using a function procedure to calculate the square of all 
+digits of input number.
+e) Create a user-defined function REV$(S$) to display reverse o f the input 
+string.
+f) Create user defined function SMALL (A, B, C) that accepts th ree different 
+numbers and returns the smallest number.
+g) Write a program to check whether supplied number is perfect square number 
+or not using FUNCTION ….. END FUNCTION.
+h) Write a program to create a function that returns the square  of a supplied 
+number.
+i) Write a function procedure COUNT (N) to count the number of digits in a 
+number entered by the user.
+j) Write a user-defined function to check whether input number is Armstrong 
+or not.
+k) Write a program to check whether the supplied number is prim e or not using 
+a function procedure.
+l) Write a program FACTOR (N) to display sum of factors of a su pplied 
+number using a function procedure.

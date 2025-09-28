@@ -1,0 +1,12 @@
+232        Computer Science : Grade 10Statement 1
+Statement 1ConditionTrue
+False
+Flowchart of a
+selection structured program
+c) Looping Structure
+Looping is the process of repeating the execution of a statemen t or a block of statements 
+guided by a condition. A loop is terminated when the given cond ition is satisfied.
+n<=5?Print"Nepal"Start
+Stopn = 1
+Flowchart of a
+looping structured program

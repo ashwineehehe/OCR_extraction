@@ -1,0 +1,22 @@
+Computer Science : Grade 10     187Introduction 
+The collection of different data or information or instructions , which is stored in 
+secondary storage devices under a unique file name, is known as  file. In QBasic, two 
+different files are used they are program files and data files.
+File handling is a process to create a data file, write data to  the data file and read data 
+from the specified data file.
+Data file is a collection of data such as name, address, class,  etc. required for data 
+processing.
+Name Address Class Section Roll
+Raju Sherpa Jumla 10 A 15
+Nira Chaudhary Sarlahi 9 B 12Rina Sharma Kathmandu 10 B 19
+The set of instruction written in a computer language for data processing under unique 
+file name is known as program file.
+QBASIC supports two types of file handling: Sequential and Rand om Access files 
+handling.
+Sequential Access to a data files means that the computer syste m reads or writes 
+information to the file sequentially, starting from the beginni ng of the file and proceeding 
+step by step. On the other hand, Random Access to a file means that the computer system 
+can read or write information anywhere in the data file.
+In this lesson, we will discuss sequential file handling.
+Basic File Operation
+There are basically three file operations we can perform in QBA SIC. They are:File Handling in QBASICUnit 3.3

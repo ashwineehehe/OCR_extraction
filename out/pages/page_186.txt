@@ -1,0 +1,7 @@
+Computer Science : Grade 10     179  A = A + B
+  B = A + B NEXT ctr  END SUB
+e) DECLARE SUB show (X)
+ CLS N = 87 CALL show (N) END ================ SUB show (A) D O  b = A MOD 6 + 3  IF b MOD 4 = 0 THEN GOTO aa  PRINT b; aa:  A = A - 10 LOOP WHILE A >= 50 END SUB
+4. Re-Write the below programs after correcting the bugs:
+a) REM to display greater among 2 numbers
+ DECLARE SUB great (p, q) CLS INPUT "Any two numbers "; a, b DISPLAY great (p, q) END ================

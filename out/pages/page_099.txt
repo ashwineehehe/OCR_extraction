@@ -1,0 +1,17 @@
+92        Computer Science : Grade 10Examples:
+i. (236)8 = (?)2 
+Octal number = 2 3  6
+Binary equivalent  = 010 011  110(236)
+8 = (0100 11110)2
+Rough
+2 3 6
+4 2 1 4 2 1 4 2 10 1 0 0 1 1 1 1 0
+ii. (704)8 = (?)2 
+Octal number = 7 0 4Binary equivalent  = 111 000 100(704)
+8 = (111000100)2
+Rough
+2 3 67 0  44 2 1 4 2 1  4 2 11 1 1 0 0 0   1 0 0
+9. Binary to Hexadecimal number system conversion
+To convert binary number to hexadecimal number follows the foll owing steps:
+a. Arrange binary digits in group of four from right to left.
+b. Write respective hexadecimal number for each binary group.c. Give the result  base 16.

@@ -1,0 +1,20 @@
+48        Computer Science : Grade 10 computer hardware
+Let's discuss about them here.
+1.3.1 Information Security
+We use computers to process different types of data, store them, share and transfer them. Data and information are we can say, the purpose of we using computer systems. It is 
+crucial that the data and information stored in the computer system are protected and they are securely transferred to or shared with intended person or place without interference or theft. 
+First, let's talk about the security of stored data. We store d ata in our computer's hard 
+disk – also in CD, DVD or pen drives at times. The data should be protected from loss 
+or unauthorized access. The data is lost when we accidentally d elete, our hard disk 
+crashes or the whole computer is damaged due to fire, flood or natural calamities or 
+the machine is stolen.
+We can protect our data:
+ by periodically checking the hard 
+disk and replacing it if it shows failure symptoms;
+ by copying the data in another 
+disk in the system to avoid accidentally erasing or erasing data by unauthorized person;
+ Nowadays, we can copy important 
+data into online storage devices which is also called cloud sto rage. There are many 
+providers who provide space in the cloud for online storage of our data which 
+include Dropbox, Google Drive, OneDrive, iCloud. Some of them a re free up to 
+the certain size of storage space.

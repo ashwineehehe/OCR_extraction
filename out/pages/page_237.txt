@@ -1,0 +1,18 @@
+230        Computer Science : Grade 10Example of Arithmetic Calculation #2
+/* Calculate total marksand percentage */#include <stdio.h>#include <conio.h>void main(){ clrscr(); int e,m,c,t; float p; printf("Marks in English, Math & 
+Computer ");
+ scanf("%d%d%d",&e,&m,&c); t=e+m+c; p=t/3; //Full mark for all subject is 
+100
+ printf("\nTotal Marks = %d ",t); printf("\nPercentage = %f ",p); getch();}
+Logical Calculation in C 
+The calculation that is done based on one or more conditions is  called logical calculations. 
+Several relational or comparison operators are used to check th e condition which gives 
+True or False as a calculated result. 
+Relational Operators in C
+Relational Operator checks the relationship between two operand s and returns either 1 
+(True) or 0 (False). In C programming, relational operators can  be used to take decisions 
+and provide condition in looping statements. /* Calculate total marks
+and percentage */
+/* … */ is also used to write comment 
+in C Language. It is used to write comments in one or more lines.
+Output:

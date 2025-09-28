@@ -1,0 +1,26 @@
+158        Computer Science : Grade 10Creating Sub-procedure
+Sub-procedure
+A sub-procedure is a small manageable and functional part of a program that performs 
+specific tasks and does not return any value to the calling mod ule. A sub procedure is 
+needed to define before it is used in a program. A CALL  statement is used to call the 
+sub procedure in a program. 
+A sub program is written with SUB…..END SUB  statement.
+There are two parts of sub-program in QBASIC:a) Declaration Part
+b) Definition Part
+Declaration Part of Sub-Procedure
+To create a sub-program in QBASIC, we need to declare at first.  We use DECLARE 
+statement for this purpose.
+DECLARE statement
+Purpose: a non-executable statement that declares references to  QBASIC sub-program
+Syntax:
+DECLARE SUB <name> [(<Parameter List>)]
+ name is the name of the sub-program (sub-procedure or procedur e) that will be 
+used to call the procedure
+ parameter list  indicates the number and type of arguments tha t will be used to 
+call the procedure
+Example:
+DECLARE SUB Sum (A, B)
+In the above example, Sum is the name of the procedure whereas A and B indicates 
+the parameter list.
+Definition part of Sub-Program
+The second step of creating a sub-program is to include the sta tement associated with

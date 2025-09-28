@@ -1,0 +1,29 @@
+Computer Science : Grade 10     27Summary
+ The process of sending and receiving data and information betw een two or more 
+than two person is known as communication.
+ Simplex mode is transmission of data or information that can t ake place in only 
+one direction.
+ The five basic components (data, sender, medium, receiver and protocol) are 
+required to make data communication. 
+ Twisted pair wire is made up of copper and a pair of wires are  twisted together 
+and insulated with plastic.
+ Co-axial cable is made up of copper or aluminium wire with an inner conductor 
+surrounded by insulating layer and again surrounded by conducti ng shield.
+ Fiber optic cable uses light wave to carry data signal from on e end of cable to 
+other end.
+ Nowadays, wireless technology is used in communication technol ogy and uses 
+radio signal for receiving and transmitting electronic data.
+ In Nepal, radio wave transmission is used in rural and hilly a reas.
+ Microwave is high frequency wave which is used to transfer sig nals through 
+atmosphere.
+ Text, photo, video, etc. can be transferred worldwide by using  satellite 
+communication.
+ Computer network is two or more than two computers connected t o each other 
+through wire or wireless media to share data or information, ha rdware, software 
+and other resources.
+ The hardware used in network are computer set, modem, hub, NIC  card, bridge, 
+repeater, etc.
+ NIC card provides a port on the back of system unit to connect  a computer in 
+network.
+ The different types of connectors are RJ- 45 connector, BNC co nnector and ST 
+connector.

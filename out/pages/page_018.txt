@@ -1,0 +1,20 @@
+Computer Science : Grade 10     11It broadcasts the information packets to 
+all computer connected network.It transfers packets to only those selected 
+computers connected in network.
+It is half duplex device. It is full duplex device.
+5. Bridge
+Bridge is a network connectivity device that interconnects two computer networks 
+having similar protocol. It inspects incoming signals and decid es whether to forward 
+or discard it. It connects similar networks.
+Bridge
+6. Router 
+Router is a network connectivity device that joins multiple wir ed or wireless networks 
+together. Like a bridge, router also inspects and forwards data  among different networks 
+having similar protocol. It works on the principle of IP (Inter net Protocol) address. 
+It is an intelligent device that has ability to determine the b est possible path for data 
+transmission. Nowadays, different types of router are available  in market.
+Router
+7. Gateway 
+Gateway is a network connectivity device that interconnects two  networks having 
+dissimilar communication protocols. It is also called protocol converters. It sends data 
+in any network layer. Generally, it is more complex than a swit ch or router.

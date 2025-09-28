@@ -1,0 +1,17 @@
+Computer Science : Grade 10     115Field Properties Pane
+Field properties pane displays list of properties associated wi th each field data type. To 
+control over the contents of a field we can set the field size,  format, validation rule etc. 
+The general properties of fields are given below:
+Field Properties – Number Field Properties – ShortText
+a. Field Size
+You can use the Field Size property to set the maximum size for  data stored in the field 
+that is set to the Text or Number data type. 
+For Text data, the amount of data that you can store can be det ermined by the number 
+of characters you wish to store on it. Maximum is 255 character s.
+For numeric data, the field size can be set depending upon the type and range of value 
+you wish to store. Below table explains about the numeric data range and storage.
+Field Size Setting Range of ValuesDecimal 
+PlacesStorage Size 
+(in Bytes)
+Byte 0 to 255 None 1
+Integer -32768 to 32767 None 2Long Integer 2147483648 to +2147483647 None 4Single -3.4 x 10-38 to 3.4 x 1038. 7 4Double -1.797 x 10-308 to 1.797 x 10308 15 8

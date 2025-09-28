@@ -1,0 +1,26 @@
+52        Computer Science : Grade 10authorization, which is the process of giving individuals acces s to system objects based 
+on their identity. Let’s discuss about the different authentica tion system:
+a. Password
+A password is a memorized secret used to confirm the 
+identity of a user. In general, a password is a string of characters including letters, digits, or other symbols. If only  
+numbers are allowed in the secret code, then it is called a Personal Identification Number (PIN). In computer system password normally comes with a username. The combination of use rname and password 
+that is used to access a resource is offer called credentials. Credentials are required to 
+gain access to our email, restricted sites, banks website to ma nage our account, open our 
+computer, and so many other places. We have to keep the passwor d secure and strong 
+so that unauthorized users may not gain access to the resource and misuse it with our 
+identity. Following are some of the tips to make our password s ecure and strong:
+ Never share your credentials online. 
+ Don't use easily guessable the name of a pet, child, family me mber, birthdays, 
+birthplace, name of a favourite holiday.
+ Don't use a sequence like abcd or 1234 which are, again, easil y guessable.
+ Mix characters, numbers and symbols. Also, mix small and capit al letters.
+ Avoid using the same password in all applications.
+ Change password periodically.
+b. Biometric
+Nowadays, the character or numeric passwords are being replaced  
+by biometric authentication. Fingerprints, face detection or re tina 
+detection are being used as biometrics authentication. Biometri cs 
+authentication is considered more secure than string password. 
+c. Firewalls
+When it comes to preventing unauthorized access of the third pa rty in a private 
+network, firewalls are used. A firewall is the network security  systems that monitors and

@@ -1,0 +1,19 @@
+Computer Science : Grade 10     13converts into digital signals for the computer is called demodu lation phase. It can convert 
+analog signal to digital signal and the vice versa. So, it is a  device which connects 
+computers to ISP (Internet Service Provider) by the help of tel ephone line or router 
+device. The MODEM which is placed inside the CPU Casing is call ed internal modem. 
+MODEM which is placed outside the Casing is called an external modem.
+External MODEM
+Bandwidth
+The amount of data that can be carried from one point to anothe r in a given time period 
+is called bandwidth. It is measured in bits per second (bps). A  MODEM that works at 
+57600 bps has twice the bandwidth of a MODEM that works at 2880 0 bps.
+Network Software
+Network software is an important software which controls and ma nages computer 
+network. It is also called NOS (Network Operating System). Nove ll Netware is a popular 
+NOS. Windows NT, Windows XP, Linux, Banyan Vinex, etc. are othe r example of NOS. 
+The main functions of NOS are:
+ It helps to setup and install network.
+ It allows administration to add or remove users from computer network.
+ It enables users to have access to network resources. 
+ It manages and controls all the resources of computer network.

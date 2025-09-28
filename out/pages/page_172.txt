@@ -1,0 +1,10 @@
+Computer Science : Grade 10     165Example #1
+DECLARE SUB test ()
+COMMON SHARED aCLSa = 10CALL testEND===========SUB testPRINT aEND SUB
+Example #2
+DECLARE SUB test ()CLSCALL testPRINT MEND===========SUB testSHARED MM = 5END SUBOutput:
+10In this program, the variable ‘a’ is declared as global in 
+main module using COMMON SHARED statement. So, it is recognized in sub-module also. Therefore, the statement PRINT a gives 10 on the output screen.
+Output:
+5In this program, the variable ‘M’ is declared as 
+global in sub module using SHARED statement. So, it is recognized in main-module also Therefore, the statement PRINT M gives 5 on the output screen.

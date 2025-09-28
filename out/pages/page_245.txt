@@ -1,0 +1,14 @@
+238        Computer Science : Grade 10In the above program, the value of variable (counter) num is in itialized as 1. The loop 
+continues till the values of num is less than or equal to 10. I n each iteration (loop), the 
+current value of num is printed and the value of num is increas ed by 1. When the value 
+of num becomes 11, the condition becomes false and the loop wil l be terminated. 
+ii) do loop 
+The d o loop also executes a block of code as long as a conditi on is satisfied. The 
+difference between a "do" loop and a "while" loop is that the w hile loop tests its condition 
+before the execution of loop; the "do" loop tests its condition  after the execution of loop.
+Syntax:
+initial value declaration 
+do { statement ………………// increment of counter} while (condition);
+#include <stdio.h>
+#include <conio.h>void main(){ int num=1; clrscr(); d o {  printf ("%d ",num);  num++; } while (num<=10); getch();}
+Output:

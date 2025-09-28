@@ -1,0 +1,7 @@
+Computer Science : Grade 10     107e) In a table, row is called .................. and column is c alled .................
+ i. record, field ii. field, record iii. record, tuple iv. None  of them
+3. State whether the following statements are 'True' or 'False' .
+a) Collection of any data can be a database. 
+b) MS-Access is an example of DBMS. c) Every record in a table is unique. d) A group of related field that describes a person, place, or thing is called a 
+field. 
+e) DBMS is an application softwaref) Deleting a field does not delete data in the field.

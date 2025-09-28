@@ -1,0 +1,22 @@
+114        Computer Science : Grade 10
+Primary Key field
+Primary Key
+Primary Key is a special field or group of fields in the table that uniquely identifies each 
+record from the database. To distinguish one record from anothe r, table must contain 
+a unique field named as primary key. The primary key does not a ccept duplicate value 
+for a field and it does not allow a user to leave the field bla nk or null. The primary key 
+is an identifier such as a student ID, a Product code, Exam rol l no. etc. Hence, primary 
+key is unique to each record.
+Importance of Primary Key
+ To identify each record of a table uniquely.
+ To reduce and control duplication of the record in a table.
+ To set the relationship between tables.
+Setting the Primary Key
+Follow the below steps to create a primary key field:
+Step 1: Open the table in Design View .
+Step 2: Click on the field in which you want to apply primary 
+key. 
+Step 3: Click on Design  tab.
+Step 4: Click on Primary Key  button from Tools  group.
+A key icon will be displayed on the left side of the primary ke y 
+field.

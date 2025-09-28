@@ -1,0 +1,20 @@
+Computer Science : Grade 10     123Step 4: After finishing the adding records in the datasheet, you can cl ose the 
+datasheet simply by clicking on close button.
+Modify Records in a Datasheet
+You can open the existing table and can modify the date in data sheet. Follow the below 
+steps to modify records in datasheet: 
+Step 1: Open the table in Datasheet View.
+Step 2: Put the mouse cursor in the desired cell.Step 3: Type new value or edit the existing value of the desire d cell.
+Delete Records from a Datasheet
+You can remove the unwanted records of the 
+datasheet. Follow the below steps to delete records in datasheet:
+Step 1: Open the table in a Datasheet View.
+Step 2: Right-click on the square box left to 
+the record which you want to delete. A pop-up menu will appear.
+Step 3: Click on Delete Record option. A 
+message box will appear.
+Step 4: Click on Yes.
+Hiding the columns or fields
+You can temporarily hide a column(s) or field(s) 
+so that you can view more columns in a larger datasheet. Follow the below steps to hide fields:
+Step 1:  Right-click on the column heading

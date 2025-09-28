@@ -1,0 +1,5 @@
+182        Computer Science : Grade 105. Study the following program and answer the given questions:
+a) DECLARE FUNCTION XYZ ( N)
+ FOR I = 1 To 5  READ N   Z = xyz (N)    S = S + Z NEXT I PRINT S DATA 10, 13, 15, 4, 6 END ================ FUNCTION xyz (N) IF N MOD 2 = 0 THEN xyz = N END FUNCTION i) What is the name of function used in the above program? ii) How many times will the function be called?
+b) DECLARE FUNCTION count (N$)
+ INPUT “Enter a word”; R$ C = count (R$) PRINT C END FUNCTION count (N$) FOR K = 1 TO LEN (N$) X$ = MID$ (N$, K, 1)  IF UCASE$ (X$) = “A” Then   X = X + 1 END IF

@@ -1,0 +1,11 @@
+166        Computer Science : Grade 10Now, let’s practice some program using sub-procedure in compute r lab. 
+Example #1
+REM to calculate area of a circle
+DECLARE SUB area (r)CLSINPUT "Type radius "; rCALL area(r)END===============SUB area (r)a = 22 / 7 * r ^ 2PRINT "Area = "; aEND SUB
+Example #2
+REM To display multiple table
+DECLARE SUB MT (n)CLSINPUT "Type a number "; nCALL MT(n)END===============SUB MT (a)FOR i = 1 TO 10        PRINT a; "x"; i; "="; a * iNEXT iEND SUBNote
+Unlike Function procedure, Sub-
+Procedure does not return any value. So, we do not give any symbol after the sub-procedure while declaring and defining it.
+Note
+Sub-Procedure does not return any value. So, we can use PRINT statement inside sub-procedure.

@@ -1,0 +1,15 @@
+Computer Science : Grade 10     139b) Which query do you use to answer the question “Which employe es earn 
+more than $5000 a month”?
+ i. Search query ii. Append query iii. Select query iv. Update query
+c) Which criteria in query return only those names beginning wi th the letter 
+“S”?
+ i. name = “S” ii. name = “S*” iii. name = “S?” iv. name = “S#”d) ............... query is used to display the relevant data f rom the database without 
+making any changes.
+ i. Select ii. Parameter iii. Crosstab iv. Append e) A(n) ............... query makes entire changes to a record or group of records 
+in one or more tables
+ i. Select ii. Make Table iii. Update iv. Append
+3. State whether the following statement are 'True' or 'False'.
+a) A query is used to select fields and records from one or mor e tables.
+b) A query can be created without tables.c) You can select all or part of data from a single or multiple  linked tables 
+using query.
+d) Update query can even make changes to the auto number field.

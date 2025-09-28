@@ -1,0 +1,26 @@
+130        Computer Science : Grade 10Step 3: Click on Query Design button from Queries group. QBE (Query By 
+Example) grid will appear. Also, a Show Table dialog box will a ppear with 
+the list of tables and queries created in the database.
+Step 4: Select the required table based on which you are creati ng query. Click on 
+Add.
+Step 5: Click on Close button.
+QBE Grid
+The QBE grid appears with two sections. The upper section shows  the list of fields in 
+the selected table and the lower section shows the grid with ro ws and columns where 
+we define the query.
+The first row in the grid shows the fields that we have selecte d from the table. 
+The second row shows the table from which the field is selected . 
+The third row is ‘Sort’. We can select ‘Ascending’, ‘Descending ’ or ‘Not sorted’ for 
+sort. If we set sorting option (ascending or descending) for mo re than one field then 
+the leftmost field for which sorting is enabled becomes the pri mary sort key and other 
+sorting enabled fields subsequently become the secondary sort k eys.
+Show row has check box for each field. The fields that are chec ked at this row are 
+displayed and those not checked are not displayed. 
+The fifth row is ‘Criteria’. Here, we can provide criteria or c ondition to select the 
+records from the table. 
+The last row is ‘or’. Here, we provide the criteria which are t ested with OR logical 
+operator with the above condition or criteria mentioned in the row ‘Criteria’. 
+Now, do the following tasks in the QBE grid:Step 1: First you need to bring the required field of table in the grid. We can drag 
+or double click each field to bring them in the grid. So, bring  the required 
+field of the selected table from the upper section of QBE. 
+Step 2: Choose the fields and select either Ascending or Descen ding from the Sort

@@ -1,0 +1,11 @@
+120        Computer Science : Grade 10f) What is primary key? Why is it important to specify?
+g) List any four advantages of primary key.h) What are field properties? Name any four of them.i) Define indexing. Mention its importance.
+2. Choose the best answer.
+a) What is extension of access database file? i. .DBF  ii. .ACCDB iii. .MBD iv. ii & iii b) Object primarily used to store the data in database. i. Table ii. Form iii. Query iv. Reportc) A field name can be up to ..................  characters lon g.
+ i. 40 ii. 46 iii. 64 iv. 2048d) .................. is a data type used for lengthy text and numbers
+ i. Text ii. Long Text iii. OLE Object iv. Lookup Wizarde) Data type that requires 8 bytes of storage. i. Yes/No ii. Currency iii. Long Integer iv. All of themf) The name of caption can be declared up to ……….. characters.  i. 1024 ii. 2024 iii. 2048  iv. 2005g) Memory Space used by an auto number data type is ………………. i. 1 Byte ii. 2 Bytes iii. 4 Bytes iv. 8 Bytes
+3. State whether the following statements are 'True' of 'False' .
+a) Lookup Wizard is a tool that automates many database tasks.
+b) Default field size of text type of data is 65535 characters.c) Date/Time type of data requires 8 bytes of memory.d) Removing a primary key does not delete a field. e) Validation rule is used to specify whether a value is requir ed in a field.
+f) Indexed field property speeds up searching and sorting of re cords based on 
+a field.

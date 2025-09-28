@@ -1,0 +1,33 @@
+Computer Science : Grade 10     113  - IntegerStores numbers from -32768 to 
++32768 without decimals.2 bytes
+  - Long  
+    IntegerStores numbers from -2147483648 
+to +2147483647 without decimals.4 bytes
+  - SingleSingle precision floating point 
+numbers from -3.4 x 10-38 to 3.4 x 1038.4 bytes, 7 
+decimal places
+  - DoubleDouble precision floating point 
+numbers from -1.797 x 10-308 to 1.797 x 10308.8 bytes, 15 
+decimal places
+Date/Time Used for dates and time data. 8 Bytes
+Currency Used for currency values. 8 Bytes -
+Auto NumberUsed for unique sequential 
+(incrementing by 1).4 Bytes _
+Yes/NoUsed for data that can be only one of 
+two possible values, such as Yes/No.1 Bit _
+OLE ObjectUsed for OLE objects (such as MS-
+Word documents, MS-Excel spread sheets, pictures, sounds).Up to about 2 
+GB_
+Hyperlink Used for hyperlinks.Up to 2048 
+Characters_
+Attachments To attach any supported type of fileUp to about 2 
+GB_
+Lookup 
+WizardUsed to create a field that allows you 
+to choose a value from another tableDependent on 
+the data type of 
+the lookup field_
+Field Description
+You can enter the description of each field in the Description column. It helps you to 
+remember the use and purpose of a particular field. This is an optional part in a database. 
+It is displayed in the status bar when you select this field on  a form.

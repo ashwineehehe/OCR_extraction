@@ -1,0 +1,6 @@
+180        Computer Science : Grade 10 SUB great (a, b)
+ IF a < b THEN         PRINT a; ELSE         PRINT b; END IF END SUB
+b) REM to display the reverse of a string
+ DECLARE SUB rev$ (n$) CLS INPUT "Any string "; s$ CALL rev$(s$) END ================ SUB rev$ (s$) FOR i = 1 TO LEN(s$)         b$ = MID$(s$, i, 1)         r$ = r$ + b$ NEXT i rev$ = r$ END SUB
+c)  DECLARE SUB Fibonic( )
+ REM *Fibonacci series* CALL CUB Fibonic END ================ SUB Fibonic  A = 1

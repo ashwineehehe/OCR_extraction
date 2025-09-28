@@ -1,0 +1,16 @@
+Computer Science : Grade 10     71 Consumer-to-Consumer (C2C) e-commerce platform provides opport unities for 
+individual consumers to buy or sell goods or services online.
+ M-Commerce refers to the process of buying and selling of good s and services 
+through smartphones, tablets or personal digital assistants (PD As).
+ Online payment refers to the payment for buying goods or servi ces through the 
+Internet using different online payment gateway. 
+Tecchnical Terms
+E-Commerce : Buying and Selling online 
+M-Commerce : Commercial transaction through mobile devices Online Payment : Paperless payment through Internet B2C E-Commerce : Online purchases between a business and a cons umer
+B2B E-Commerce : Online purchases between business C2C E-Commerce  : Online purchases between consumers
+Exercises
+1. Answer the following questions.
+a) Define E-Commerce. b) What is the business done through the internet?c) Mention the benefits and limitations of E-Commerce.d) Explain the different types of E-Commerce.e) What is M-Commerce? Give some examples.f) What is Online Payment? Write the different forms of e-payme nt in Nepal.
+2. Write 'True' for the correct and 'False' for the incorrect s tatement.
+a) Alibaba.com is an example of C2C e-commerce.
+b) Cash on Delivery is one of the options of online payment.c) There are basically four types of e-commerce model.d) E-commerce is driven by internet technology.e) E-commerce provides a global audience.

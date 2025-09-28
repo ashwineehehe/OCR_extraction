@@ -1,0 +1,20 @@
+106        Computer Science : Grade 10Summary
+ A collection of systematically organized inter-related data is  called a database.
+ Raw form of any facts, figures or entities are known as data.
+ The processed form of data is known as information. 
+ Database management system (DBMS) is a computerized system tha t stores data 
+process them and provide information in an organized form.
+ Some of the popular DBMS software are MS-Access, Oracle, MS-SQ L Server, 
+MySQL, PostgreSQL etc.
+ Tables are the building block of database. 
+ A record or row contains information about single items in a d atabase. 
+ A field or column contains information about a certain type fo r all records.  
+Exercises
+1. Answer the below questions.
+a) What is database? Give some examples of database.
+b) Differentiate between data and information.c) What is DBMS? Name any four DBMS software.d) What are the components of database?
+2. Choose the correct answer.
+a) .................... is the collection of related informatio n.
+ i. Data ii. Meta data iii. Database iv. Factsb) .................... is the raw form of any facts and figure s.
+ i. Information ii. DBMS iii. Records iv. Data c) .................... is a DBMS software. i. MS-Access ii. MS-Excel iii. bdase iv. None of themd) A .................. is a collection of data about a specifi c topic.
+ i. DBMS ii. Database iii. Table iv. All of them

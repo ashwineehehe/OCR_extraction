@@ -1,0 +1,20 @@
+204        Computer Science : Grade 10Summary
+ File handling is a mechanism to work with file so that we can read and write data 
+from and into a disk file through QBASIC program.
+ There are three basic file operations: a) Open the file b) Rea d/Write data and c) 
+Close the file.
+ Output mode creates a new file and opens it to store data.
+ Append mode opens an existing file to add records.
+ Input mode opens and existing file to read records.
+ File must be closed after read or write data.
+ Some file management commands are FILES, MKDIR, CHDIR, RMDIR, 
+NAME...AS, KILL and SYSTEM.
+Exercise
+1. Answer the following questions.
+a) Define Program File and Data File.  
+b) Explain the different modes used for opening the file. c) What are “Read” and “Write” in data file?d) Explain the below points in short: 
+i) Opening Data Fileii) Closing Data File
+e) Mention the need of data file in programming.
+2. Write the syntax and uses of the following statements.
+a) OPEN g) FILES m) SHELL
+b) CLOSE h) KILL n) SYSTEMc) WRITE # i) MKDIRd) PRINT # j) CHDIRe) INPUT # k) RMDIRf) LINE INPUT # l) NAME … AS

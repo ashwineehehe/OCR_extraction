@@ -1,0 +1,14 @@
+96        Computer Science : Grade 101. Binary Addition
+Binary addition is similar to decimal numbers addition. Some ru les for adding binary 
+numbers are: 
+0 + 0 = 0
+0 + 1 = 11 + 0 = 11 + 1 = 10 (Write '0' here, carry 1 to next column)
+Example:
+ 1  0  1  0
+ + 1  1  0  1 1 0  1  1  1
+Hence, 1010  + 1101 =  1  0  1  1  1.
+Binary Subtraction
+Binary subtraction is similar to decimal number subtraction. So me rules for subtracting 
+binary numbers are: 
+0 - 0 = 01 - 0 = 11 - 1 = 00 - 1 = 1 (with borrow 1 from the left column) 1  0   1  1  1 - 1  0  1 1  0  0  1  0
+Hence, 10 111 – 101 =  1  0  0  1  0.

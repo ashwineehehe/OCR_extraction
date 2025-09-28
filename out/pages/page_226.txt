@@ -1,0 +1,10 @@
+Computer Science : Grade 10     219/* This is my C program */
+#include <stdio.h>#include <conio.h>void main(){ int a,b,c; printf ("Enter the first number "); scanf("%d",&a); printf ("Enter the second number "); scanf("%d",&b); c=a+b; printf("Sum = %d",c); getch();}
+C Program
+There are four steps of writing program in C. Each step has its  own importance and 
+must be completed stepwise.
+Step 1:
+At first, the program is written in C Compiler editor. It is ca lled source code. This source 
+code can be saved as a program file and its extension is .C. Th is source code can be 
+edited at any time. The above C program asks any two 
+numbers from the keyboard and displays their sum. In this program, three variables a,b and c are used and their types are declared as integer (int). Unlike QBASIC, we need to declare the type and name of the variables in the beginning of the program.

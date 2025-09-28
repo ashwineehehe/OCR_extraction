@@ -1,0 +1,10 @@
+102        Computer Science : Grade 10e. Perform the following binary simplification.
+ i. (11 ×10)2  + (11)2 ii. (10 ×11)2 + (101)2
+ iii. (1001 + 110)2 - (1000)2 iv. (1010 × 110)2 ÷ (10)2
+ v. (100110 + 110)2 ÷ (110)2 vi. (10011)2 × (101)2
+ vii. (1000 + 100)2 ÷ (11)2 viii. (11100-11)2 × (100)2
+Project Work
+1. Draw the “conversion of different number system” on a sheet of chart paper and 
+paste it in your class room.
+2. Prepare a presentation about different types of number syste m on computer and 
+present in your class as group work.

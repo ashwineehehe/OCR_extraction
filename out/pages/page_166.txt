@@ -1,0 +1,22 @@
+Computer Science : Grade 10     159its tasks. We use SUB….END SUB  statement to define a sub-program. 
+SUB...END SUB statement 
+Purpose: a procedure statement that 
+marks the beginning and end of a subprogram
+Syntax:
+SUB <name> [(parameter List)] 
+<body (codes)>
+………..
+END SUBExample:
+SUB Sum (P, Q)
+ c = P + Q PRINT "Sum = "; cEND SUB
+ While defining a sub-procedure, 
+press Enter key after typing Sub <name> (Parameter List).
+ A new window will appear which 
+is called a sub-module or a sub-procedure. The body of sub-prog ram is written 
+between SUB… END SUB of this window.
+To switch between the windows:
+You can move either from sub-module to main-module or from main -module to sub-
+module by pressing SHIFT+F2 keys at the same time.
+or
+You can press only F2 key to display the list of procedures alo ng with main-module. 
+You can choose the required name of procedure from this list to  switch into it.

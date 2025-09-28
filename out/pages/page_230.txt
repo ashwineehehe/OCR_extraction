@@ -1,0 +1,17 @@
+Computer Science : Grade 10     223v) User-defined function 
+As in QBASIC, we can create different user-defined function as per our requirements.
+Output Function in C
+Output function is used to show the calculated result or output  on the screen. In C 
+language, printf() is one of the output function defined in <st dio.h> header file. 
+printf() function 
+In C Language, printf() function is used to print the valued on  the screen. It is defined in 
+<stdio.h> header file. So, the header file <stdio.h> must be ad ded to use this function. 
+Syntax: 
+printf(“format string”,argument list); 
+format string is the combination of format identifier, escape s equence or string constant. 
+Escape Sequence 
+Escape Sequence is a pair of character that is used with printf () function to display 
+non-printing character or a special character on the screen. 
+Some Examples of Escape Sequence:
+\n - new line 
+\t - tab\b - backspace \o - null character \? - question mark \\ - slash\' - single quote \” - double quote

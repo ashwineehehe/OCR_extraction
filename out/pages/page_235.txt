@@ -1,0 +1,21 @@
+228        Computer Science : Grade 10Operator Description Example Result
++ (Plus) - Addition Adds two operands A+B 30
+- (Minus) – Subtraction Subtracts second operand from 
+first operandA-B -10
+* (Asterisk) – Multiplication Multiply two operands A*B 200
+/ (Slash) – Division Divides first operand by second 
+operand B/A 2
+% (Percentage Symbol) – 
+Modulus DivisionProvides remainder when first 
+operand is divided by second operandB%A 0
+++ (Plus Plus) – Increment 
+OperatorIncreases the value of operand 
+by 1 A++ 11
+-- (Minus Minus) –  
+Decrement OperatorDecreases the value of operand 
+by 1B-- 19
+C Expression 
+An expression consists of at least one operand with one or more  operators. It is a legal 
+combination of symbols that represents a value.
+For example,  
+C=A+B

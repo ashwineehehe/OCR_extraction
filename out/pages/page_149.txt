@@ -1,0 +1,23 @@
+142        Computer Science : Grade 10Entering Data Using a Form
+After the form is created, you can enter the data simply typing  in the text box. MS-Access 
+form also contains the various control options while entering t he data. These control 
+options are, Text box, Combo box, List box, Check box, Label, C ommand button, Tab 
+control, Image, hyperlink etc. Steps to add records in form dat asheet are as follows:
+ After you open form datasheet, mouse cursor will be placed in the first field of 
+first record. Type the required data in the field.
+ Press Tab or enter to move to the next field. Or, simply place the mouse  cursor 
+in the desired field.
+ When you finish entering the all the data for the first record , MS-Access 
+automatically prompts for entering the second record and so on.
+Summary
+ Form is one of the MS-Access database objects used to view, mo dify and add 
+records.
+ The Form Wizard enables you to select the fields from a table or multiple linked 
+tables, layout, and user interface for the form.
+Exercise
+1. Answer the following questions.
+a) What is form? Mention its uses.
+b) Explain the process to create form using wizard.c) Why form is required in MS-Access?
+2. State whether thefollowing statements are 'True' or 'False'.
+a) The frame work for entering records in database is form.b) Forms can be used to enter, retrieve, and display informatio n
+c) Forms can be created without table or query.d) Data changed using form gets changed into a table.e) User interface of the form can be changed as per user's choi ce.

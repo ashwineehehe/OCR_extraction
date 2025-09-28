@@ -1,0 +1,4 @@
+Computer Science : Grade 10     241Use of Loop – Example #2
+//Series 1 2 4 8 ... upto 10th terms
+#include <stdio.h>#include <conio.h>void main(){ clrscr(); int n=1,c; for (c=1;c<=10;c++) {  printf ("%d ",n);  n=n*2; } getch();}
+Output:

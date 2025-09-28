@@ -1,0 +1,26 @@
+Computer Science : Grade 10     59system room contains servers and other devices that have 
+to do extensive processing; then we should consider installing air conditioning system in the room. The air condition system helps to reduce the room temperature.
+vii. Power protection device
+Have reliable electric system – cable, switches in the computer  
+room, checking and replacing them regularly.
+Use voltage stabilizers, spike controllers or Uninterruptible P ower 
+Supplies (UPS) to avoid irregular electric supplies like high v oltage, 
+fluctuating voltage or power cuts.
+Frequents power cuts may not only cause damage to the computer hardware but also 
+causes data loss that we are currently working. An UPS is a dev ice which has a battery 
+backup in it which is charged when there is power in the mains and automatically 
+switches to the battery power when the mains gets cut off and t hus helps to prevent the 
+computer from being turned off at the time of power cut and sav e our data that we are 
+working. It also protects accidental damage (file being corrupt ) of program or data file. 
+Summary
+ Nowadays, we can copy important data into online storage devic es which is also 
+called cloud storage. 
+ Phishing is a fake attempt to obtain sensitive information. 
+ Keylogger is hardware or software for recording the keys press ed on a keyboard.
+ A computer hacker is any skilled computer expert who uses tech nical knowledge 
+to overcome a problem. 
+ Malicious code is the kind of harmful computer code or web scr ipt designed to 
+create system vulnerabilities.
+ The authentication system is the process of identifying an ind ividual usually based 
+on a username and password. 
+ A password is a memorized secret used to confirm the identity of a user.

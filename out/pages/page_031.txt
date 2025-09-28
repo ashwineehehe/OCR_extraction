@@ -1,0 +1,28 @@
+24        Computer Science : Grade 10HTTP (HyperText Transfer Protocol). Web document includes text,  audio, video, graphic, 
+etc. embedded. It is an information space where web document an d web resources are 
+identified by URL (Uniform Resource Locators). Web based inform ation is usually 
+delivered in the form of hypertext and hypermedia using HTML.
+2. Email 
+E-mail stands for electronic mail. It is the most widely used s ervice on the Internet. E-mail 
+sends and receivs messages electronically through the Internet.   The message can 
+be exchanged around the world using e-mail. It is very easy and  quick means of 
+communication. We can write an E-Mail message in mail programs like Eudora, Outlook 
+Express, Netscape Navigator etc. and several web based programs  like Yahoo mail, Hot 
+mail, G mail and Zapak mail are also used for sending and recei ving e-mails.
+E-mail address:  Each e-mail address is identified by a unique name. For exampl e 
+sarthak1@gmail.com. It has four parts they are as follows:
+ sarthak1 : User’s name
+ @ (At the rate): A separator symbol
+ gmail : domain name
+ .com, .edu or .net : "commercial" "organization" or "network" 
+Advantages of using E-mail
+ It is the cheapest and fastest means of communication.
+ It is more reliable than postal mail.
+ E-mail can be accessed from any part of the world at any time.
+ Information can be shared globally.
+ We can send photos, songs, video clips and other file with e-m ail attachments.
+ A single mail can be sent to multiple people at a time.
+3. Telnet (Teletype Network)
+Telnet is the facility of Internet that allows user to use a re mote computer through Internet. 
+It was developed in 1969 AD. When it connects computer to the r emote computers, 
+the remote computer asks to enter user name and password. It ca n connect and interact

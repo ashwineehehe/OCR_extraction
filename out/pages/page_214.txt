@@ -1,0 +1,14 @@
+Computer Science : Grade 10     207 IF y$ = "y" THEN GOTO top
+ CLOSE #1 END
+i) Why the file is opened in output mode? ii) What will happen if the label top: is placed above the OPEN sta tement?
+b) OPEN "detail.dat" FOR INPUT AS #1 
+ OPEN "temp.dat" FOR OUTPUT AS #2 
+ INPUT "Name of the students "; s$  FOR i = 1 TO 10  INPUT #1, n$, c, a  IF s$ < > n$ THEN  WRITE #2, n$, c, a  END IF  NEXT i  CLOSE #1, #2  KILL "detail.dat"  NAME "temp.dat" AS "detail.dat"  END
+i) What is the main objective of the above program?ii) Will the program run if the statement KILL "detail.dat" is removed? 
+Why?
+Lab Activities
+Write the QBASIC code for the following problems: 
+1. Write a program to store records regarding the information o f Book number, 
+Book’s name and Writer’s name in a sequential data file called “Library.dat”.
+2. Write a program that asks students’ name, roll and class and  stores into “class.
+dat” only those records who are studying in class 10. User can supply the records

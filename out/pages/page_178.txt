@@ -1,0 +1,9 @@
+Computer Science : Grade 10     171  o r
+PRINT "Area is "; Area(L, B)
+Let’s see the whole program now:
+ DECLARE FUNCTION Area (L, B)
+ CLS INPUT "Type Length "; L INPUT "Type Breadth "; B c = Area(L, B) PRINT "Area is "; c END FUNCTION Area (P, Q)  A = P * Q  Area = A END FUNCTION
+Output:
+Type First Length ? 5Type Breadth ? 3Area is 15Main Module
+Sub ModuleReturning valueCalling Sub-procedure
+Definition partDeclaration part

@@ -1,0 +1,23 @@
+Computer Science : Grade 10     25remote host or computer to your computer. Telnet is most likely  to be used by program 
+developers and anyone who has a need to use specific applicatio ns or data located at a 
+particular host computer.
+4. FTP (File Transfer Protocol)
+File Transfer Protocol (FTP) is transmission files between comp uters on the Internet. 
+It is a client/server protocol that relies on two communication  channels between client 
+and server as command channel for controlling the conversation and data channel for 
+transmitting file content. Clients initiate conversations with servers by requesting to 
+download a file. Using FTP, a client can upload, download, dele te, and rename, move 
+and copy files on a server. A user typically needs to log on to  FTP server.
+5. Search Engine
+Search engine is the communication program that searches docume nts on the basis of 
+specified keywords and returns a list of the web links that mat ches the keywords. Google, 
+Ask, Alta Vista, Bing and Yahoo can search for files on WWW (Wo rld Wide Web). 
+Search engines utilize automated software applications (referre d to as robots, bots, or 
+spiders) that travel along the Web, following links from page t o page, site to site. The 
+information gathered by the spiders is used to create a searcha ble index of the Web.
+Nowadays, Google is the most used search engine. Google search engine available in 
+Nepali language as well.
+Search Engine
+6. IRC (Internet Relay Chat)
+IRC allows people from all over the world to communicate in rea l-time. Real-time 
+communication means communicating with people in the immediate present time. There

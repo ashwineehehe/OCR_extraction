@@ -1,0 +1,15 @@
+Computer Science : Grade 10     239Difference between while/do loop
+iii) for loop 
+The for loop can execute a block of code for a fixed number of repetitions. It is easy to 
+use and defined in a single statement. 
+while loop do loop
+Test expression (condition) is checked at first. Code is executed at first then the condition 
+is checked.
+It is also called entry-controlled loop 
+elgG5.It is also called exit-controlled loop elgG5  
+n=1
+while (n>10){ printf ("%d",n); n++;}Output: Nothingn=1
+do{ printf ("%d",n); n++;} while (n>10);Output: 1
+#include <stdio.h>
+#include <conio.h>void main(){ clrscr(); int c; for (c=1;c<=10;c++) {  printf ("%d ",c); } getch();}
+Output:

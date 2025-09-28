@@ -1,0 +1,19 @@
+118        Computer Science : Grade 10Validation expression with Boolean operators
+AND >=10 AND <=50Entered value must be within the range of 10 to 50
+OR >500 OR <100Entered value must be either greater than 500 or less 
+than 100.
+g. Validation Text
+Validation Text is the error message that appears if the data e ntered is invalid according 
+to the specified validation rule.
+Validation Rule for Section 
+Field – “A” Or “B”Validation Text Message Box
+h. Required
+You can use required property to specify whether a value is req uired in a field or not. 
+So, Yes and No are the options for required property. If this p roperty is set to Yes for a 
+field, the field must receive value during data entry. If this property is set to No for a 
+field, the field can be left blank.
+i. Indexed
+You can use the Indexed property to set an index on a field. It  speeds up searching and 
+sorting of records based on a field. For example, if you search  for specific student name 
+in a SName field, you can create an index for this field to spe ed up the search for the 
+specific name. By default, indexed property is set as No. It al so uses other two settings.

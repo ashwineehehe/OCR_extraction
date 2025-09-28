@@ -1,0 +1,9 @@
+{
+  "pdf": "D:\\OCR\\compscience10.pdf",
+  "pages": 257,
+  "pages_with_direct": 255,
+  "pages_with_ocr": 2,
+  "total_words": 47219,
+  "total_characters": 279784,
+  "output_dir": "D:\\OCR\\out"
+}

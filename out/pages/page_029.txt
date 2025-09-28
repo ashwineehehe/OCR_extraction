@@ -1,0 +1,15 @@
+22        Computer Science : Grade 10
+Ring Topology
+3. Star Topology
+It is a type of topology which connects all nodes to central de vice called hub/switch 
+through a cable. It is probably the most common topology. Switc h acts as a repeater for 
+data flow. Star topology can be used with twisted pair, optical  fiber and coaxial cable.
+Advantages of Star Topology 
+ It provides fast performance and low network traffic. 
+ It is easy to troubleshoot setup and modify.
+ The failure of one node has not affected the rest of the nodes .
+Disadvantages of Star Topology
+ Hub and more wires are required, so the cost of installation i s high.
+ The whole network is stopped when the hub fails.
+ The system crucially depends on control device switch/hub. If it fails, entire 
+network fails.

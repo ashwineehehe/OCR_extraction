@@ -1,0 +1,27 @@
+Computer Science : Grade 10     211Advantages of Structured Programming
+ Reduced Complexity
+ Easy to Code
+ Take less time
+ Easy to debug
+ Reuse of modules
+ Flow of control is clear
+C Programming 
+Introduction
+C Language is a high-level structured programming language. Nor mally this language 
+is used to develop system software. The C programming language was developed by 
+Dennis Ritchie at Bell Labs during the early 1970s. Quite unpre dictably it derived from 
+a computer language named B and from an earlier language BCPL. Initially designed 
+as a system programming language under UNIX, it expanded to hav e wide usage on 
+many different systems. 
+Features of C Language
+There are certain features of C language. They are:
+a) Structured
+C is a Structured Programming Language. Like QBASIC, we break d own a program in 
+several small modules in C. The module is called function. It m akes the programmer 
+easier to manage and debug the code
+b) Middle Level Language
+It combines elements of a high level language with some feature s of assembler. As a 
+middle level language, C language manipulates memory address. 
+c) Fast
+It is many time faster than BASIC. Due to the variety of data t ype and a list of powerful 
+operators, programs written in C are fast and efficient.

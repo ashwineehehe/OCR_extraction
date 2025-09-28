@@ -1,0 +1,17 @@
+146        Computer Science : Grade 10Summary of the chapter
+ Report is one of the MS-Access database objects used to presen t information in 
+an effective and organized format that is ready for printing.
+ The Report Wizard provides you with more flexibility such as y ou can choose 
+the tables and fields, group the data, sort the data, summarize  the data, choose a 
+layout and orientation, apply a style, and title your report.
+Exercises
+1. Answer the following questions.
+a) What is the report? 
+b) What types of work is done in MS-Access using Form and query  object?
+c) Mention the importance of creating report in database. d) List any two major differences between forms and reports.
+2. Match the following
+a.  Group A  Group B
+ a) Table  i. Graphical interface for data entry
+  Form  ii. Search and select Query  iii. Output in user's desired format   Report  iv. Primary database object  v. Formatting records
+b. Group A  Group B
+ Show final information i. Table  Data entry ii. Design view Create table structure iii. Field Each column in a table iv. Form  v. Report

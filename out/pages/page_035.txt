@@ -1,0 +1,26 @@
+28        Computer Science : Grade 10 Network software is important software which controls and mana ges computer 
+network.
+ A set of rules followed for interconnection and communication between computers 
+in a network is called protocol.
+ The main three types of computer network are LAN (Local Area N etwork), MAN 
+(Metropolitan Area Network) and WAN (Wide Area Network).
+ Network architecture defines how the computer communicates and  interacts with 
+each other on network.
+ Network topology is the inter-connected pattern of network com ponents.
+ The world wide connection of computer networks and that uses T CP/IP protocols 
+to communicate with one another using wire or wireless media as  well as network 
+devices is called Internet.
+ The main Internet services are IRC, search engine, FTP, Telnet , E-Commerce, 
+etc.
+Technical Terms
+Duplex mode : Data transmission in both directions.
+Protocol : A set of rules that are followed by computer network .
+Fiber optic cable : Made up of plastic or glass fiber to transm it data.
+Radio wave : Electromagnetic wave.Repeaters : Amplify the signal for long-distance communication in 
+microwave.
+Computer network : The interconnection of many computers to sha re information.
+Hub : Network device with multiple ports for connecting compute rs.
+Router : Network device that joins multiple wired or wireless n etworks.
+Repeater : Network connecting device that boosts the data signa ls.
+Network software : Software which controls and manages computer  network.
+Internet : Network of networks.E-mail : Sending and receiving messages electronically.

@@ -1,0 +1,9 @@
+Computer Science : Grade 10     193Program #1
+OPEN "MARKS.DAT" FOR OUTPUT AS #2
+CLSINPUT "Type Name of student "; n$INPUT "Type Address "; a$INPUT "Marks in English "; EINPUT "Marks in Math "; MINPUT "Marks in Science "; SWRITE #2, n$, a$, E, M, SCLOSE #2END
+The above program crates a new file “MARKS.DAT” and stores stud ent’s name, address, 
+English, Math and Science stored in n$, a$, E, M and S respecti vely. The program closes 
+the file after storing a record only one time. 
+Program #2
+OPEN "MARKS.DAT" FOR OUTPUT AS #2
+top:CLSINPUT "Type Name of student "; n$INPUT "Type Address "; a$INPUT "Marks in English "; EINPUT "Marks in Math "; MINPUT "Marks in Science "; SWRITE #2, n$, a$, E, M, SINPUT "More Records (y/n) "; ans$IF UCASE$(ans$) = "Y" THEN GOTO topCLOSE #2END

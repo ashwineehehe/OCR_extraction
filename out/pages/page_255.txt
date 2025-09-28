@@ -1,0 +1,22 @@
+248        Computer Science : Grade 10vi) 1
+ 2 2 333 4444 55555
+h) Write a program that asks any one integer and calculates the  sum of its 
+individual digits.
+i) Write a program that asks any one integer and displays its r everse.
+j) Write a program that asks any one integer and checks whether  it is an 
+Armstrong number or not.
+k) Write a program that asks any one integer and calculates its  factorial.
+l) Write a program that asks any one integer and displays its f actors.
+m) Write a program to check whether the supplied number is prim e or 
+composite.
+Technical Terms
+Structured Programming : A programming approach to breakdown ma in program 
+into smaller logical modules
+Top-Down Design : Process of breaking down the complex problem into 
+simpler ones
+Variable : A memory location used to hold data during run-timeFormat Specifier  : Tells the type of data stored in a variable  during input and 
+output operations  
+Identifier  : The name given to any variable, function etc.C Character Set : A group of valid characters and symbols suppo rted by C 
+language 
+Logical Calculation : A type of calculation which is performed based on one 
+or more conditions

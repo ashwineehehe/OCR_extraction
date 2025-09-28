@@ -1,0 +1,7 @@
+250        Computer Science : Grade 10 Able to add, view, edit, search and delete contacts.
+ The contact details should include name, phone no., address an d email.
+Project 3: 
+Develop a simple "Quiz Game" in QBASIC with the following featu res:
+ User will choose a random number between 1 and 10. 
+ A question will be asked with 4 options. 
+ Check the answer and award the marks.

@@ -1,0 +1,22 @@
+116        Computer Science : Grade 10b. Caption
+Caption field property is the alternative name given for any fi eld. This helps to make 
+field name more explanatory. The maximum size for this is 2048 characters. It is also 
+a label for a field when used on a form. If caption is not ente red, field name is used for 
+label for a field on a form.
+c. Default Value 
+Default Value field property is one that is displayed automatic ally for the field when 
+you add a new record to the table. 
+d. Format
+Format field property allows you to display data in a format di fferent from the way it 
+is actually stored in a table. It is also known as display layo ut for a field. Depending on 
+the type of data, the option in the Format menu will differ.
+e. Input Mask
+Input mask field property specifies the pattern of data that you wish to enter into the specific field. It is simply the control over the data entry. This field property does a couple of tasks in a field. They are:
+ It forces you to enter field values in a 
+specified pattern.
+ It can fill in constant characters like 
+dash (-), parenthesis ( ) and slash (/) and optionally store these characters as part of the field value as you do not have to enter these characters  at the time of data 
+entry.
+f. Validation Rule
+It is used to limit the values that can be entered into a field . Data validation in various 
+cases are explained in the below table.

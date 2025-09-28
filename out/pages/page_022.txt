@@ -1,0 +1,16 @@
+Computer Science : Grade 10     15 The different topology used mainly bus and ring in LAN
+ The communication quality is better in LAN, the transmission e rror rate are low 
+as compare to WAN
+LAN supports a variety of communications transmission medium su ch as an Ethernet 
+cable (thin cable, thick cable, and twisted pair), fiber and wi reless transmission.
+Local Area Network
+2. MAN (Metropolitan Area Network)
+Metropolitan Area Network (MAN) is a network within the area li ke valley, city, 
+metropolitan, etc. connected through wire or wireless technolog y or media. It covers 
+more area than LAN and less area than WAN. It has high speed da ta transfer capacity 
+than WAN and is slower than LAN. It is used in medium size orga nization having various 
+branches within city or valley. Cable TV network and telephone networks providing 
+high-speed DSL lines are examples of MAN.
+Features of MAN (Metropolitan Area Network)
+ Network size up to 50 km. It may be as small as a group of bui ldings in a campus 
+to as large as covering the whole city.

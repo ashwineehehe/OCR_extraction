@@ -1,0 +1,14 @@
+Computer Science : Grade 10     183 NEXT k
+ count = X END FUNCTION
+ i) List any two library functions used in the above program. ii) Write the use of variable ‘C’ in line 3[i.e. C = Count(R$) ] given  in 
+the above program
+c) DECLARE SUB SUM (N)
+ INPUT “ANY Numbers”; N
+ CALL SUM (N) END SUB SUM (N) S = 0 WHILE N < > 0   R = N MOD 10  S= S + R  N = N \ 10 WEND PRINT “SUM”; S END SUB
+ i) In which condition will the statements within the WHILE….WE ND 
+looping statement not be executed?
+ ii) Will the output be same if the place “\” instead of  “/” i n the above 
+program?
+d) DECALRE FUNCTION Num (N)
+ INPUT N
+ S=Num (N) PRINT S

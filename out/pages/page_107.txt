@@ -1,0 +1,28 @@
+100        Computer Science : Grade 10b. Binary to Decimal Conversion.
+ i. (1010)2 ii. (11100)2 iii. (10011)2 iv. (101110)2 v. (101011)2
+ vi. (10110111)2 vii.(110011)2  viii. (100001)2 
+ ix. (101010)2  x. (111110)2
+c. Decimal to Octal Conversion. i. (56)
+10 ii. (123)10 iii. (437)10 iv. (279)10 v. (555)10 
+ vi.(684)10 vii. (808)10 viii. (901)10 ix. (1723)10 x. (2078)10
+d. Octal to Decimal Conversion. i. (114)
+8 ii. (234)8 iii. (444)8 iv. (567)8 v. (601)8 
+ vi.(723)8 vii. (1230)8 viii. (2233)8 ix. (732)8 x. (711)8
+e. Decimal to Hexadecimal Conversion. i. (76)
+10 ii. (106)10 iii. (321)10 iv. (808)10 v. (2047)10
+ vi. (2019)10 vii. (5544)10 
+f. Hexadecimal to Decimal Conversion. i. (98)
+16 ii. (1067)16 iii. (888)16 iv. (AC5)16 v. (A02)16 
+ vi. (FED)16 vii. (1E1)16 viii. (8A0)16  
+g. Binary to Octal Conversion. i. (100)
+2 ii. (1010)2 iii. (11001)2 iv. (100100)2 v. (11100)2
+ vi. (110110)2 vii. (111110)2 viii. (11001100)2 
+h. Octal to Binary Conversion. i. (64)
+8 ii. (104)8 iii. (224)8 iv. (333)8 v. (467)8
+ vi. (524)8 vii. (667)8 viii. (7004)8
+i. Binary to Hexadecimal Conversion.  i. (100)
+2 ii. (1010)2 iii. (11100)2 iv. (110011)2 v. (101010)2
+ vi. (100110)2 vii. (11001100)2 viii.(1100111)2
+j. Hexadecimal to Binary Conversion. i. (81)
+16 ii. (105)16 iii. (981)16 iv. (1AC)16 v. (B0F)16
+ vi. (BCD)16 vii. (7BF)16 viii. (90E)16

@@ -1,0 +1,10 @@
+156        Computer Science : Grade 10h) Write a program that asks any binary number and calculates i ts decimal 
+equivalent.
+i) Write a program that asks any number and displays its factor s.
+j) Write a program that asks any number and calculates its fact orial. [Hint: 
+Factorial of 5 = 5×4×3×2×1 i.e. 120]
+k) Write a program that checks whether the supplied character i s capital 
+alphabet, small alphabet, numeric character or other symbol.
+l) Write a program that checks whether the supplied string is p alindrome or 
+not. [A string is a palindrome if it is same when spelt from re verse order 
+also. Eg. MADAM]

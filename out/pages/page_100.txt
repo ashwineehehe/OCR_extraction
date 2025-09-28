@@ -1,0 +1,16 @@
+Computer Science : Grade 10     93Examples:
+i. (110010011)2 = (?)16
+4 digits combination = 0001 1001 0011
+Hexadecimal equivalent = 1 9 3(110010011)
+2 = (193)16
+Rough
+8 4 2 1 8 4 2 1 8 4 2 10 0 0 1 1 0 0 1 0 0 1 11 8+1 2+11 9 3
+ii. (10001001100)2 = (?)16
+4 digits combination = 0100 0100 1100Hexadecimal equivalent= 4 4 C(110010011)
+2 = (193)s
+Rough
+8 4 2 1 8 4 2 1 8 4 2 10 1 0 0 0 1 0 0 1 1 0 04 4 8+41 9 12=C
+10. Hexadecimal to Binary number system conversion
+To convert hexadecimal number to binary number follows the foll owing steps:
+a. Write binary equivalent 4 digits group to each hexadecimal n umber.
+b. Give the result base 2.

@@ -1,0 +1,22 @@
+6         Computer Science : Grade 10etc. are the common connectors used in fiber optic cable.
+Fiber Optic Cable
+2. Unguided (Wireless/unbounded) Communication Media
+Unguided communication is a communication channel in which data  and information 
+transferred between two devices without using wire or cable. No wadays, wireless 
+technology is used in communication technology. It uses radio s ignal for receiving and 
+transmitting electronic data.
+Permission for the use of wireless technology is to be taken fr om Nepal government. 
+The three types of wireless communication are:
+ Radio Wave
+ Micro Wave
+ Satellite Communication 
+a. Radio Wave 
+Radio wave is an electronic magnetic wave. In Nepal, radio wave  transmission is used 
+in rural and hilly areas. The data and information can be chang ed into audio signals 
+using high frequency wave on the basis of frequency, amplitude and phase modulation. 
+The wave is modulated due to its frequency change known as FM ( Frequency 
+Modulation).
+The wave is modulated due to its amplitude change known as AM ( Amplitude 
+Modulation).
+The wave is modulated due to its phase change known as PM (Phas e Modulation).
+So, radio wave is wave or pattern received after modulation of signals.

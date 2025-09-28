@@ -1,0 +1,17 @@
+Computer Science : Grade 10     221Example of a C Program
+/* To find the product of any two numbers */
+#include <stdio.h>#include <conio.h>void main(){ int a,b,c; clrscr(); printf ("Type first number "); scanf ("%d",&a); printf ("Type second number "); scanf ("%d",&b); c=a*b; printf ("Product = %d",c); getch();}
+Note: clrscr() function is similar to CLS statement in QBASIC. It era ses the previous 
+contents of the output screen. The clrscr() function is defined  in the header file <conio.h>
+Parts of a C Program
+i) Pre-processor directives 
+As part of compilation, the C compiler runs a program called th e C pre-processor. The 
+preprocessor is able to add and remove code from your source fi le. One of the major 
+functions of C preprocessor is Tokenizing. The final step of th e preprocessor is to link 
+the resulting program with necessary programs and library.
+While writing program in C, we need to include different header  files in the beginning. 
+In the above program, printf ( ) and scanf ( ) functions are us ed for output and input 
+operation. These functions are defined in the header file <stdi o.h>. So, this header file 
+is included at the beginning of program which contains the code  of printf() and scanf() 
+functions. All the code of header files will be added to the pr ogram during compilation. Pre-processor directivesComments
+main() function

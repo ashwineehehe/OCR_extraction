@@ -1,0 +1,8 @@
+168        Computer Science : Grade 10Example #5
+REM To check palindrome word or not
+DECLARE SUB check (k$)
+CLSINPUT "Type a string "; s$CALL check(s$)END===============SUB check (n$)FOR i = 1 TO LEN(n$)        b$ = MID$(n$, i, 1) + b$NEXT iIF n$ = b$ THEN        PRINT "It is palindrome"ELSE        PRINT "It is not palindrome"END IFEND SUB
+Example #6
+REM To calcualte area and volume
+DECLARE SUB calc (l, b, h)CLSINPUT "Type length of a room "; lINPUT "Type breadth of a room "; bINPUT "Type height of a room "; hCALL calc(l, b, h)ENDNote
+Formal Parameter – n$, k$Actual Parameter jf argument – s$

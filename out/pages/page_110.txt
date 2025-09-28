@@ -1,0 +1,24 @@
+Computer Science : Grade 10     1032.1 Introduction to Database Management System
+Every organization have to maintain data concerning their activ ities, business, transaction, 
+employees etc. For example, your school maintains data regardin g a student's general 
+information, academic performance, punctuality and discipline. These data need to be 
+kept in such a way that it can be readily available and can be presented easily in desired 
+formats. The data also needs to be updated and appended regular ly. Actually, these data 
+are manually maintained in various files in most cases. 
+As you can notice in the below Table - Telephone directory, it has information distributed 
+under the headings, such as S.No. Name, Address, Telephone Numb er. Furthermore, 
+the entire information is alphabetically organized for easy ret rieval.
+Table - Telephone Directory
+S.No. Name Address Telephone No.
+1. Arjun Yadav Janakpur, Nepal 041-6345442. Hari Chaudhary Dang, Nepal 082-5209073. Bishnu Devkota Kavre, Nepal 011-543678
+Well organized information as above is database. In other words , a collection of 
+systematically organized inter-related data is called a databas e.  
+Data and Information
+Raw form of any facts, figures or entities are known as data. D ata alone does not give any 
+meaning. For example, Aaradhya, 1000, account, balance etc. are  raw data individually 
+does not give any meaning.
+The processed form of data is known as information. When the da ta becomes information 
+it gives meaningful result. For example, Aaradhya has 1000 bala nce in his bank account. 
+Here Aaradhya, 1000, account, balance all have their significan t meaning. Thus, we can 
+say that information is the organized collection of inter-relat ed data.Unit 2
+Database Management System

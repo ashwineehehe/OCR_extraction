@@ -1,0 +1,8 @@
+242        Computer Science : Grade 10Use of Loop – Example #3
+//Check PRIME or COMPOSITE
+#include <stdio.h>#include <conio.h>void main(){ clrscr(); int n,i,c=0; printf ("Type any number "); scanf ("%d",&n); for (i=2;i<=n-1;i++) {  if(n%i==0) c++; } if (c==0)  printf("The number is 
+prime. ");
+ else  printf("The number is 
+composite. ");
+ getch();
+}Output:

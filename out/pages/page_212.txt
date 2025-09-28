@@ -1,0 +1,8 @@
+Computer Science : Grade 10     2053. Re-Write the below programs after correcting the bugs.  
+a)  REM to display all the records from data file ABC.DAT
+ OPEN “ABC.DAT” FOR OUTPUT AS#1 
+ DO WHILE NOT EOF (“ABC.DAT”) INPUT # 1, N$, A PRINT N$, A CLOSE 1 END
+b) REM To print only class 10 records from “record.dat”
+ CLS OPEN "I", "record.dat" , #2 WHILE NOT EOF (#2) WRITE #2, n$, c, r IF c = 10 THEN PRINT #2, n$, c, r END IF WEND CLOSE #2 END
+c) REM To store name and age in a data file 
+ OPEN STD.DOC FOR OUT AS 1 INPUT “ENTER NAME “; N$ INPUT “ENTER AG “; A WRITE N$, A CLOSE #1 END

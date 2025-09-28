@@ -1,0 +1,29 @@
+60        Computer Science : Grade 10 Biometric verification is uniquely identified by evaluating on e or more 
+distinguishing biological traits.
+ A firewall is the network security systems that monitors and c ontrols the traffic 
+flow between the Internet and private network.
+ Cryptography is the study of secure communications techniques that allow only 
+the sender and intended recipient of a message to view its cont ents.
+ The term is derived from the Greek word “ kryptos”, which mean s hidden. 
+ Encryption is the technology to encode file or message.
+ The conversion of encrypted data into its original form is dec ryption. 
+ Malware is short for malicious software, and is a general term  used to describe 
+all of the viruses, spyware, worms, adware, trojan.
+ Spyware is any software installed on your PC that collects you r information 
+without your knowledge
+ Adware is a software application used by companies for marketi ng purposes
+ Day by day new viruses developed which has different effects a nd symptoms. 
+ Computer viruses can spread through many different source or m edia. 
+ The computer virus is a small destructive program whose intent ion is harmed 
+computer software and data.
+ Some viruses produce unnecessary messages on the screen, some virus hide files, 
+some virus corrupt files and programs, some virus reduce memory  size, etc. 
+ Computer viruses can spread from one computer to other compute rs through many 
+different media or sources.
+ To make computer system free from viruses, antivirus software is used.
+ Antivirus software is a type of program designed to detect and  remove viruses 
+from computer system.
+ Insurance is a way to get the investment whole or part of it b ack in case the 
+computer system is damaged
+ The computer room should have physical security with proper lo cking system.
+ Use voltage stabilizers, spike controllers or Uninterruptible Power Supplies (UPS)

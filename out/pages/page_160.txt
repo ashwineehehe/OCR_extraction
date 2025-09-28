@@ -1,0 +1,6 @@
+Computer Science : Grade 10     153Program #5
+Program to display the reverse of a string:
+REM To display the reverse of a supplied string
+CLSINPUT "Type any string "; s$FOR i = 1 TO LEN(s$)        b$ = MID$(s$, i, 1) + b$NEXT iPRINT "Reversed String = "; b$END
+Program #6
+Program to count the number of vowels in a word:REM To count the number of vowelsCLSINPUT "Type any string value "; A$FOR i = 1 TO LEN (A$) B$ = UCASE$(MID$(A$, i, 1)) SELECT CASE b$  CASE "A", "E", "I", "O", "U"  c = c + 1 END SELECTNEXT iPRINT "Number of V owels = "; cEND

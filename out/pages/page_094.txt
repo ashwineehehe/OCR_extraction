@@ -1,0 +1,24 @@
+Computer Science : Grade 10     87Examples:
+i. (345)10 = (?)8
+8 345 Remainder
+84 3 185 3
+05
+(345)
+10 = (531)8
+ii. (905)10 = (?)8
+8 905 Remainder
+8 113 181 4 181 6
+01
+(905)
+10 = (1611)8
+4. Octal to Decimal Number System Conversion
+To convert octal number to decimal number follows the following  steps:
+a. Multiply each octal digit with its place value ( positive po wers of two that is 80, 
+81, 82, 83, 84………)
+b. Add all the products calculated in step 1 and total number i s decimal equivalent 
+number.
+Examples:
+i. (157)8 = (?)10
+(157)8 = 1 × 82 + 5 × 81 + 7 × 80
+  = 1 × 64 + 5 × 8 + 7 × 1
+  = 64 + 40 + 7  = 111

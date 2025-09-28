@@ -1,0 +1,24 @@
+108        Computer Science : Grade 102.2 Creating Database Using Microsoft Access
+An Introduction to Microsoft Access
+MS-Access is DBMS software developed by Microsoft Corporation. This software is 
+distributed along with the Microsoft Office application package . Microsoft Access 2019 
+is the latest version available in the market. 
+The Access database consists of several different components. E ach component is called 
+an object. Access consists of seven objects. The various object s of MS-Access are Tables, 
+Queries, Forms, Reports, Pages, Macros and Modules. All objects  of a database are 
+stored in a single file, and the extension of database file is .accdb.
+Main features of MS-Access
+a) Creates sophisticated database quickly.
+b) Analyse and modified your data easily with queries.c) Creates elaborated reports from your data. d) Makes customized data entry forms.e) Presents your data dynamically on the WWW (World Wide Web).
+We will explore mainly the following four objects of MS-Access
+a) Tables
+All databases must have at least one table. Tables are the prim ary building block of 
+database. All data are stored and managed in a table. Every tab le in a database focuses 
+on one specific subject. Table stores large volume of data into  rows and column.
+b) Queries
+A query is simply the question that we ask about the data store d in the table. Query 
+is also used to perform various actions on the data. For exampl e, "Show the names of 
+students who have scored greater than or equal to 80 marks in s cience." "Update the 
+salary of employees by 10%."
+c) Forms
+Forms are the graphical interface used to enter data into the t ables or multiple linked

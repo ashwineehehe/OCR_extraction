@@ -1,0 +1,17 @@
+16        Computer Science : Grade 10 It is normally owned by single or multiple organizations.
+ It facilitates sharing of regional resources.
+ They provide uplinks for connecting LANs to WANs and Internet.
+Metropolitan Area Network
+3. WAN (Wide Area Network) 
+Wide Area Network is a network that is extended to a large area  i.e. world in 
+which computers are connected through wireless technology or me dia as satellite 
+communication. It is the largest computer network. Internet, 4G  Mobile Broadband 
+Systems and satellite communication are the best examples of WA N.
+Features of WAN (Wide Area Network)
+ It covers the whole world and cannot be restricted to any geog raphical location. 
+It uses satellite and microwave communication.
+ It is normally owned by multiple organizations.
+ Communication links are provided by public carriers like telep hone networks, 
+satellites, network providers, cable systems, etc.
+ They have low data transfer rate and high propagation delay so  they have low 
+communication speed.

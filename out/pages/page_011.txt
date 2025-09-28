@@ -1,0 +1,27 @@
+4         Computer Science : Grade 10types of communication media are:
+1. Guided (Wired/bounded) communication media
+2. Unguided (Wireless/unbounded) communication media
+1. Guided (Wired/bounded) Communication Media 
+The media which uses cable or wire to transfer data and informa tion among computers 
+are called guided communication media. This is an easy, fast an d secure way to transfer 
+data and information from one computer to another. The differen t types of wire or cable 
+are used for a computer network. The three types of wire or cab le are:
+a. Twisted pair Wire
+b. Co-Axial Cablec. Fiber Optic Cable
+a. Twisted Pair Wire
+Twisted pair wire is made of copper and a pair of wires are twi sted together and insulated 
+with plastic. It is commonly used in communication media. This is also widely used in 
+landline telephone. RJ-45 connector is the most popular connect or used in twisted-pair 
+wire. The two types of twisted pair wire are:
+i. UTP (Unshielded Twisted Pair)  
+Unshielded twisted pair cable or wire is most popular wire. Thi s is used to transfer data 
+and information in telephone connection. The cable without a sh ield is called unshielded 
+twisted pair. Its grade starts from cat1 to cat7. It is easy, c heap and can cover a distance 
+of 100 meters. The capacity of wire to transfer data from one c omputer to other is 
+called bandwidth. Unshielded twisted pair has low bandwidth and  measures in Mbps 
+(Megabits per second).
+ii. STP (Shielded Twisted Pair) 
+Shielded twisted pair is a wire woven with a copper shield. Cab ling is more difficult 
+to install and more expensive than UTP. Its bandwidth is 10 to 500 Mbps (Megabits 
+per second). RJ 45 connector is used in STP. It provides better  protection against EMI 
+(Electromagnetic Interference) than UTP.

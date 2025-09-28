@@ -1,0 +1,10 @@
+Computer Science : Grade 10     173Example #3
+REM To display the smaller number
+DECLARE FUNCTION small (a, b)CLSINPUT "Type any two numbers "; x, yPRINT "Smaller number is "; small(x, y)END===============FUNCTION small (a, b)IF a < b THEN        small = aELSE        small = bEND IFEND FUNCTION
+Example #4
+REM To count vowels
+DECLARE FUNCTION vow (a$)CLSINPUT "Type any string "; s$PRINT "No. of V owels = "; vow(s$)END===============FUNCTION vow (a$)FOR i = 1 TO LEN(a$)b$ = UCASE$(MID$(a$, i, 1))IF b$ = "A" OR b$ = "E" OR b$ = "I" OR      
+b$ = "O" OR b$ = "U" THEN c = c + 1NEXT ivow = cEND FUNCTIONNote
+We can assign the value to be returned by the function anywhere inside the definition part of function-procedure.
+Note
+There is no any symbol after the function name. So, the default return type of the function is Single Precision. The function returns Single Precision value.

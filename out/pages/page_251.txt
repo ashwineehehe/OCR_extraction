@@ -1,0 +1,20 @@
+244        Computer Science : Grade 10Exercises
+ C is a high-level Structured Programming Language. 
+ C has only 32 keywords.
+ C is a case-sensitive programming language.
+ C language is used to develop Operating System, Language Compi lers/Interface, 
+Text Editors, Network Devices, Modern Programs, DBMS, Utilities  etc. 
+ C supports two data types: Basic and Derived
+ Basic data type includes int, char, float etc.
+ Like QBASIC, C program is also written using different control  statements such 
+as if statement, looping statement.
+ C provides three looping statements: do, while and for.
+Exercises
+1. Answer the following questions.
+a) What is structured programming? Give any four examples of st ructured 
+programming language.
+b) Write the advantages of structured programming.c) Write the features of C language.d) List the data types supported by ‘C’ language.e) Explain the structure of C program.f) Differentiate between int and float data type in C.g) Explain the different looping statements used in C.
+2. Fill in the blanks.
+a) Structured Programming is also known as ……………. . b) Single-Entry, Single-Exit concept can be achieved from the … …………. 
+fundamental Control Structure.
+c) To run any program, we need memory location to store data wh ich is called

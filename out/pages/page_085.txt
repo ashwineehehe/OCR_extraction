@@ -1,0 +1,21 @@
+78        Computer Science : Grade 10such as IR, Wi-Fi, Cellular and Bluetooth.
+ii. Mobile Software:  Mobile Software is the software program which is 
+developed specifically to be run on mobile hardware.  This is usually the operating system in mobile devices. These operating systems provide features such as touchscreen, cellular connectivity, Bluetooth, Wi-Fi, GPS mobile navigation, camera, video camera, speech recognition, voice recorder, music player, near field communica tion and sensors. 
+The device sensors and other hardware components can be accesse d via the OS.
+iii. Mobile Communication:  Mobile Communication refers to the exchange of data 
+and voice using existing wireless networks. The data being tran sferred are the 
+applications including File Transfer (FT), the interconnection between Wide-
+Area-Networks (WAN), facsimile (fax), electronic mail, access t o the Internet 
+and the World Wide Web. The wireless networks utilized in commu nication 
+are IR, Bluetooth, W-LANs, Cellular, W-Packet Data networks and  satellite 
+communication system. It is the mobile communication infrastruc ture which takes 
+care of seamless and reliable communication between mobile devi ces.
+Principles of Mobile Computing
+The following factors have been identified as the Principles of  Mobile Computing.
+i. Portability:  Devices/nodes connected within the mobile computing system 
+should facilitate mobility. These devices may have limited devi ce capabilities 
+and limited power supply but should have a sufficient processin g capability and 
+physical portability to operate in a movable environment.
+ii. Connectivity:  This defines the quality of service of the network connectivit y. In 
+a mobile computing system, the network availability is expected  to be maintained 
+at a high level with the minimal amount of lag downtime without  being affected

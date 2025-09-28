@@ -1,0 +1,26 @@
+214        Computer Science : Grade 10long int 4 Bytes -2,147,483,648 to 2,147,483,647 %ld
+unsigned long int 4 Bytes 0 to 4,294,967,295 %lu
+Declaring an integer variable
+   
+In the above example, the int keyword is used to declare a and b as integer variables. 
+Likewise, we can declare integer variable in this way as well.
+Here, the type of the variable is declared as unsigned int. It takes 4 bytes of memory 
+and can hold the integers between 0 and 4,294,967,295. 
+ii)  float 
+It accepts Floating point values. 
+Data Types Storage Size RangeDigits of 
+PrecisionFormat 
+Specifier
+float 4 Bytes 1.2E-38 to 3.4E+38 6 %f
+Declaring float type variable
+float b;
+b = 1.732;
+iii) double 
+It also accepts the real numbers like float data type but its r ange is higher than float 
+data type.
+Data TypesStorage 
+SizeRangeDigits of 
+PrecisionFormat 
+Specifier
+double 8 Bytes 2.3E-308 to 1.7E+308 15 %fdint a, b;
+unsigned int d;
